@@ -1180,6 +1180,8 @@ const IC={
 const gmaps=s=>`https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}`;
 const waze=s=>`https://waze.com/ul?ll=${s.lat},${s.lng}&navigate=yes`;
 function download(name,data,type){const b=data instanceof Blob?data:new Blob([data],{type});const u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000)}
+let DLNS=null;try{if(inHost&&window.claude&&typeof window.claude.use=='function')window.claude.use('downloads').then(n=>{DLNS=n}).catch(()=>{})}catch(e){}
+async function hostSave(name,data){if(!DLNS){toast('Téléchargement indisponible dans l’aperçu Claude');return false}try{await DLNS.save({filename:name,data});return true}catch(e){const c=e&&e.code;if(c=='declined')return false;toast(c=='rate_limited'?'Un téléchargement est déjà en cours, réessaie dans un instant':c=='host_unavailable'?'Ouvre l’appli dans un navigateur pour enregistrer ce fichier':'Téléchargement indisponible dans l’aperçu Claude');return false}}
 function canShareFiles(){try{return !!navigator.canShare&&navigator.canShare({files:[new File(['x'],'x.txt',{type:'text/plain'})]})}catch(e){return false}}
 async function shareFile(name,data,type,title){try{const f=new File([data],name,{type});if(!navigator.canShare||!navigator.canShare({files:[f]}))return false;await navigator.share({files:[f],title});return true}catch(e){return e&&e.name=='AbortError'}}
 function toolsHTML(){
@@ -1626,13 +1628,13 @@ document.addEventListener('click',async e=>{
   else if(k=='candle')lightCandle(id);
   else if(k=='pw'){const w=a.getAttribute('data-w'),all=[...new Set(nameWords(BY[openId]?.he||''))],cur=new Set(prayName.split(/\s+/).filter(Boolean));cur.has(w)?cur.delete(w):cur.add(w);prayName=[...all.filter(x=>cur.has(x)),...[...cur].filter(x=>!all.includes(x))].join(' ');const inp=$('#pname');if(inp)inp.value=prayName;document.querySelectorAll('[data-do=pw]').forEach(b=>b.setAttribute('aria-pressed',cur.has(b.getAttribute('data-w'))));render119()}
   else if(k=='rem'){remSet=a.getAttribute('data-v');renderSheet()}
-  else if(k=='ics'){const t=buildICS(remList(),remName());if(inHost){toast('Téléchargement bloqué dans l’aperçu Claude');return}download('hilloulot-tsadikim.ics',t,'text/calendar');toast('Calendrier prêt : ouvre le fichier pour l’ajouter')}
+  else if(k=='ics'){const t=buildICS(remList(),remName());if(inHost){hostSave('hilloulot-tsadikim.ics',t).then(ok=>{if(ok)toast('Calendrier prêt : ouvre le fichier pour l’ajouter')});return}download('hilloulot-tsadikim.ics',t,'text/calendar');toast('Calendrier prêt : ouvre le fichier pour l’ajouter')}
   else if(k=='ics-share'){const ok=await shareFile('hilloulot-tsadikim.ics',buildICS(remList(),remName()),'text/calendar',remName());if(!ok)toast('Partage impossible ici')}
-  else if(k=='pp-save'){if(!ppBlob)return;if(inHost){toast('Appuie longuement sur l’image pour l’enregistrer');return}download('passeport-tsadikim.png',ppBlob,'image/png')}
+  else if(k=='pp-save'){if(!ppBlob)return;if(inHost){hostSave('passeport-tsadikim.png',ppBlob).then(ok=>{if(ok)toast('Passeport enregistré')});return}download('passeport-tsadikim.png',ppBlob,'image/png')}
   else if(k=='pp-share'){if(!ppBlob)return;const ok=await shareFile('passeport-tsadikim.png',ppBlob,'image/png','Mon passeport du pèlerin');if(!ok)toast('Partage impossible ici')}
   else if(k=='bk-copy'){const code=await packCode();try{await navigator.clipboard.writeText(code);bkMsg('Code copié. Garde-le précieusement, par exemple dans tes notes ou en message à toi-même.',true)}catch(_){bkMsg('Copie impossible ici. Sélectionne le code ci-dessous :');const m=$('#bk-msg');if(m){const cd=document.createElement('code');cd.className='bkc';cd.textContent=code;m.appendChild(cd)}}}
   else if(k=='bk-share'){const code=await packCode();try{await navigator.share({title:'Ma sauvegarde Tsadikim',text:code})}catch(_){}}
-  else if(k=='bk-file'){if(inHost){toast('Téléchargement bloqué dans l’aperçu Claude');return}download('tsadikim-sauvegarde-'+key(TODAY)+'.json',JSON.stringify(packData()),'application/json')}
+  else if(k=='bk-file'){if(inHost){hostSave('tsadikim-sauvegarde-'+key(TODAY)+'.json',JSON.stringify(packData())).then(ok=>{if(ok)bkMsg('Fichier enregistré. Garde-le précieusement.',true)});return}download('tsadikim-sauvegarde-'+key(TODAY)+'.json',JSON.stringify(packData()),'application/json')}
   else if(k=='bk-load'){const t=$('#bk-code')?.value||'';if(!t.trim()){bkMsg('Colle d’abord ton code.');return}restore(t)}
 });
 $('#shclose').onclick=closeSheet;
