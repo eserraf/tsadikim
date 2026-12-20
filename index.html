@@ -287,8 +287,15 @@ label.l{font-size:13.5px;font-weight:700;color:var(--mute);display:block;margin-
 .fsec .lab{font-size:13.5px;color:var(--mute);font-weight:600;margin-top:8px}
 blockquote{margin:0;padding:16px 18px;border-radius:18px;background:var(--gold-soft);font:500 18px/1.6 var(--he)}
 .links{display:flex;flex-wrap:wrap;gap:8px}
+.nophoto [data-filter=photo]{display:none}
+.photo{margin:0 0 20px;border-radius:22px;overflow:hidden;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.photo img{display:block;width:100%;height:auto;max-height:340px;object-fit:cover;background:var(--soft)}
+.photo.portrait img{object-position:center 20%}
+.photo figcaption{font-size:12.5px;color:var(--mute);padding:9px 14px 11px;line-height:1.45}
+.photo figcaption b{color:var(--ink)}
+.photo figcaption a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .prec{display:flex;flex-direction:column;gap:2px;padding:10px 14px;margin-bottom:10px;border-radius:14px;background:var(--soft);border-left:4px solid var(--mute);font-size:13.5px;line-height:1.5}
-.prec b{font-size:14px}.prec span{color:var(--mute)}
+.prec b{font-size:14px}.prec span{color:var(--mute)}.prec .w2{color:var(--ink);margin-top:4px}
 .prec.ok{border-left-color:#2e8b57}.prec.cem{border-left-color:var(--gold)}.prec.town{border-left-color:#c0392b}
 .coords{font-variant-numeric:tabular-nums;user-select:all}
 .srcs a{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:46px;padding:0 4px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:650;font-size:15.5px}
@@ -471,7 +478,7 @@ const REG={galilee:'Galilée et Carmel',jerusalem:'Jérusalem et Judée',israel:
 const REG_D={galilee:'Méron, Safed, Tibériade',jerusalem:'Mont des Oliviers, Hébron',israel:'Bnei Brak, Netivot',maghreb:'Fès, Marrakech, Djerba',europe:'Ouman, Prague, Lizensk',orient:'Bagdad, Le Caire, Iran',amerique:'New York, Montréal'};
 const REG_ORDER=['galilee','jerusalem','israel','maghreb','europe','orient','amerique'];
 const VIEWS=[['monde','Monde',null],['israel','Israël',['galilee','jerusalem','israel']],['galilee','Galilée',['galilee']],['jerusalem','Jérusalem',['jerusalem']],['maghreb','Maghreb',['maghreb']],['europe','Europe',['europe']],['orient','Orient',['orient']],['amerique','Amériques',['amerique']]];
-const FILTERS=[['all','Tous'],['todo','À visiter'],['done','Visités'],['wish','Souhaits'],['music','En musique']];
+const FILTERS=[['all','Tous'],['todo','À visiter'],['done','Visités'],['wish','Souhaits'],['music','En musique'],['photo','Avec photo']];
 const FRM={Tishri:'Tichri',Heshvan:'Heshvan',Kislev:'Kislev',Tevet:'Tevet',Shevat:'Chevat',Adar:'Adar','Adar I':'Adar I','Adar II':'Adar II',Nisan:'Nissan',Iyar:'Iyar',Sivan:'Sivan',Tamuz:'Tamouz',Av:'Av',Elul:'Eloul'};
 const HEM={Tishri:'תשרי',Heshvan:'חשון',Kislev:'כסלו',Tevet:'טבת',Shevat:'שבט',Adar:'אדר','Adar I':'אדר א׳','Adar II':'אדר ב׳',Nisan:'ניסן',Iyar:'אייר',Sivan:'סיון',Tamuz:'תמוז',Av:'אב',Elul:'אלול'};
 const PARCOURS=[
@@ -577,7 +584,7 @@ function toast(msg){const t=$('#toast');t.innerHTML=MEDAL.replace('class="md"','
 /* ---------- actions ---------- */
 function toggleVisit(id){const r=rec(id),on=!r.v;const before=setRec(id,{v:on,d:on?(r.d||key(TODAY)):r.d});refresh();announce(before)}
 function toggleWish(id){setRec(id,{w:!isW(id)});refresh()}
-function passes(s){return filter=='todo'?!isV(s.id):filter=='done'?isV(s.id):filter=='wish'?isW(s.id):filter=='music'?!!s.m:true}
+function passes(s){return filter=='todo'?!isV(s.id):filter=='done'?isV(s.id):filter=='wish'?isW(s.id):filter=='music'?!!s.m:filter=='photo'?!!s.ph:true}
 const CHECK='<svg viewBox="0 0 24 24"><path d="m5.5 12.5 4.2 4.2 8.8-9.4"/></svg>';
 const chk=id=>`<button class="chk${isV(id)?' on':''}" data-act="toggle" data-id="${esc(id)}" aria-pressed="${isV(id)}" aria-label="${isV(id)?'Visité':'Marquer comme visité'} : ${esc(BY[id].n)}">${CHECK}</button>`;
 const STAR='<svg class="star" viewBox="0 0 24 24" role="img" aria-label="Souhait"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg>';
@@ -642,10 +649,10 @@ function renderList(){
   const pool=SITES.filter(s=>passes(s)&&match(s)&&(lreg=='all'||s.r==lreg));
   const page=(k,items,step)=>{const n=more[k]||step;return items.slice(0,n).map(rowHTML).join('')+(items.length>n?`<button class="more" data-more="${k}" data-step="${step}">Afficher ${Math.min(step,items.length-n)} de plus · ${fmt(items.length-n)} restants</button>`:'')};
   let html='';
-  if(!pool.length)html=`<p class="empty">${q?'Aucun résultat pour cette recherche.':filter=='wish'?'Ajoute des souhaits depuis les fiches avec l’étoile.':filter=='done'?'Coche ton premier lieu visité.':filter=='music'?'Aucune chanson pour cette recherche.':'Tout est visité. Bravo !'}</p>`;
-  else if(q||lreg!='all'||filter=='music'){
+  if(!pool.length)html=`<p class="empty">${q?'Aucun résultat pour cette recherche.':filter=='wish'?'Ajoute des souhaits depuis les fiches avec l’étoile.':filter=='done'?'Coche ton premier lieu visité.':filter=='photo'?'Aucune photo pour cette recherche.':filter=='music'?'Aucune chanson pour cette recherche.':'Tout est visité. Bravo !'}</p>`;
+  else if(q||lreg!='all'||filter=='music'||filter=='photo'){
     const items=pool.sort((a,b)=>q?((b._k.startsWith(q)||b._k.includes(' '+q))-(a._k.startsWith(q)||a._k.includes(' '+q)))||rank(a,b):rank(a,b));
-    html=`<p class="rhead">${fmt(items.length)} lieu${items.length>1?'x':''}${filter=='music'?' avec des chansons':''}${lreg!='all'?' · '+esc(REG[lreg]):''}</p><div class="hl">${page('q',items,40)}</div>`;
+    html=`<p class="rhead">${fmt(items.length)} lieu${items.length>1?'x':''}${filter=='music'?' avec des chansons':filter=='photo'?' avec une photo':''}${lreg!='all'?' · '+esc(REG[lreg]):''}</p><div class="hl">${page('q',items,40)}</div>`;
   }else{
     for(const r of REG_ORDER){
       const all=SITES.filter(s=>s.r==r),items=pool.filter(s=>s.r==r).sort(rank);
@@ -701,9 +708,24 @@ function bioOf(s){
   if(s.b)return s.b;
   return `${s.t}${s.y?' ('+s.y+')':''}. Repose à ${place(s)}.`;
 }
+const PHK={tombe:'La tombe',tombeau:'Le tombeau',portrait:'Portrait'};
+addEventListener('error',e=>{const t=e.target;if(t&&t.tagName=='IMG'&&t.closest('.photo'))t.closest('.photo').hidden=true},true);
+// Si les photos distantes ne peuvent pas s'afficher ici (hors ligne, page intégrée), le filtre « Avec photo » disparaît.
+function probePhoto(){
+  const s=SITES.find(x=>x.ph);if(!s)return;
+  const im=new Image();im.referrerPolicy='no-referrer';
+  im.onerror=()=>{document.documentElement.classList.add('nophoto');if(filter=='photo'){filter='all';renderSeg();refresh()}};
+  im.src=s.ph.f||s.ph.r;
+}
+function photoHTML(s){
+  const p=s.ph;if(!p)return'';
+  const lic=p.lu&&/^https:\/\//.test(p.lu)?`<a href="${esc(p.lu)}" target="_blank" rel="noopener">${esc(p.l)}</a>`:esc(p.l);
+  return `<figure class="photo ${p.k}"><img src="${esc(p.f||p.r)}" referrerpolicy="no-referrer" alt="${esc(PHK[p.k]+' : '+s.n)}" width="${p.w}" height="${p.h}" loading="lazy" decoding="async"><figcaption><b>${PHK[p.k]}</b> · Photo : ${esc(p.a)} · ${lic} · <a href="${esc(p.u)}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>`;
+}
 function precHTML(s){
   const [k,l,t]=!s.a?['ok','Position précise','Les coordonnées pointent sur le lieu lui-même.']:s.an?['town','Position approximative',s.an]:['cem','Position du cimetière','La tombe exacte est à chercher sur place : demande au gardien ou à la communauté.'];
-  return `<div class="prec ${k}"><b>${l}</b><span>${esc(t)}</span></div>`;
+  const w=s.w2?'<span class="w2">Les sources citent aussi une autre sépulture, loin d’ici (transfert des restes ou récits qui divergent). Vérifie avant de partir.</span>':'';
+  return `<div class="prec ${k}"><b>${l}</b><span>${esc(t)}</span>${w}</div>`;
 }
 function renderFiche(id){
   const s=BY[id];if(!s)return;
@@ -716,7 +738,7 @@ function renderFiche(id){
   <h1>${esc(s.n)}</h1>
   <div class="ft">${esc(s.t)}</div>
   <div class="facts">${s.v?`<span class="ok">${SEAL}Fiche vérifiée</span>`:''}${s.y?`<span>${esc(s.y)}</span>`:''}<span>${esc(s.p)}</span>${s.c&&s.c!=s.p?`<span>${esc(s.c)}</span>`:''}</div>`;
-  $('#fbody').innerHTML=`
+  $('#fbody').innerHTML=`${photoHTML(s)}
   <div class="visit${r.v?' on':''}" id="fvisit">
     <button class="vbtn" id="f-visit" data-act="toggle" data-id="${esc(id)}" aria-pressed="${!!r.v}"><span class="chk${r.v?' on':''}">${CHECK}</span><span>${r.v?'J’y suis allé':'Marquer comme visité'}<small>${r.v&&r.d?'Le '+FDY.format(fromKey(r.d))+(hillLived(s)?', le jour de la hilloula':''):'Coche quand tu y es allé'}</small></span></button>
     <div class="vrow"><div ${r.v?'':'hidden'}><label class="l" for="f-date">Date de la visite</label><input type="date" id="f-date" value="${esc(r.d||'')}" max="${key(TODAY)}"></div><button class="wish" id="f-wish" data-act="wish" data-id="${esc(id)}" aria-pressed="${!!r.w}"><svg viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg>${r.w?'Dans mes souhaits':'Je veux y aller'}</button></div>
@@ -1015,7 +1037,7 @@ function start(hot){
     if(hot.tab)setTab(hot.tab);
     refresh();route();
     if(hot.open&&!openId)openFiche(hot.open,false);
-    loadMap();connect();
+    loadMap();connect();probePhoto();
   }).catch(()=>{$('#home').innerHTML='<p class="empty">Impossible de charger les données. Vérifie ta connexion puis recharge la page.</p>'});
 }
 function loadMap(){
