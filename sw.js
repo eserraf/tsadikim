@@ -1,9 +1,9 @@
 // Tsadikim : fonctionne hors ligne une fois ouvert une première fois
-const V='tsadikim-v8';
+const V='tsadikim-v9';
 const IMG='tsadikim-img-v1';     // photos des fiches (Wikimedia Commons)
 const TL='tsadikim-tiles-v1';    // plan détaillé : style, polices, et tuiles des voyages préparés
 const KEEP=[V,IMG,TL];
-const SHELL=['./','index.html','tsadikim.json','world.json','manifest.webmanifest','lib/d3.min.js','lib/topojson-client.min.js','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png','prayer.json'];
+const SHELL=['./','index.html','tsadikim.json','world.json','manifest.webmanifest','lib/d3.min.js','lib/topojson-client.min.js','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png','prayer.json','zmanim.js'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>!KEEP.includes(k)).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 

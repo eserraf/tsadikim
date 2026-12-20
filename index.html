@@ -581,6 +581,64 @@ blockquote{margin:0;padding:16px 18px;border-radius:18px;background:var(--gold-s
 @media(min-width:900px){#preview{left:20px;bottom:20px}.overlay{padding:16px 20px 0}.ctrl{right:20px}}
 @media(max-width:430px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.me{grid-template-columns:1fr;justify-items:center;text-align:center}.seg button{padding:0 10px;font-size:13.5px}nav.tabs button{font-size:11.5px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.zseg{margin-bottom:16px}
+.zbar{display:flex;gap:8px;align-items:stretch;margin-bottom:10px}
+.zpl{flex:1;display:flex;align-items:center;gap:10px;text-align:start;background:var(--card);border-radius:16px;padding:8px 14px;box-shadow:inset 0 0 0 1px var(--line);min-height:54px}
+.zpl>svg{width:22px;height:22px;flex:none;color:var(--gold-ink)}
+.zpl b{display:block;font-size:16.5px;line-height:1.2}.zpl span span{display:block;font-size:13px;color:var(--mute);line-height:1.3}
+.zib{width:54px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);display:grid;place-items:center;flex:none}.zib svg{width:22px;height:22px}
+.zban{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--gold-soft);color:var(--gold-ink);border-radius:16px;padding:10px 12px;margin-bottom:10px;font-weight:650;font-size:14.5px}
+.zban span{flex:1 1 200px}.zban button{height:36px;padding:0 12px;border-radius:10px;background:var(--card);color:var(--ink);font-weight:700;font-size:14px}
+.zhint{margin:-2px 0 10px}
+.znav{display:grid;grid-template-columns:46px minmax(0,1fr) 46px;align-items:center;gap:8px;margin:12px 0 10px}
+.znav>button{height:46px;border-radius:14px;background:var(--soft);font-size:24px;font-weight:700;line-height:1}
+.zdt{position:relative;text-align:center;display:block;cursor:pointer}
+.zdt b{display:block;font-size:18px;text-transform:capitalize;line-height:1.25}.zdt span{font-size:13.5px;color:var(--mute)}
+.zdt input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;border:0;padding:0;margin:0}
+.zwk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-bottom:14px}
+.zwk button{display:grid;justify-items:center;gap:1px;padding:7px 0 9px;border-radius:14px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);position:relative}
+.zwk small{font-size:11.5px;color:var(--mute);text-transform:capitalize}.zwk b{font-size:17px;line-height:1.15}
+.zwk .he{font-size:13px;color:var(--gold-ink);text-align:center;line-height:1.1}
+.zwk .sa{background:var(--soft)}.zwk .now{box-shadow:inset 0 0 0 2px var(--gold)}
+.zwk button[aria-pressed=true]{background:var(--blue);color:var(--cream);box-shadow:none}
+.zwk button[aria-pressed=true] small,.zwk button[aria-pressed=true] .he{color:#f3cf86}
+.zwk i{position:absolute;bottom:3px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+.zto{display:block;margin:-4px auto 12px;height:36px;padding:0 14px;border-radius:99px;background:var(--gold-soft);color:var(--gold-ink);font-weight:700;font-size:14px}
+.zhd{margin-bottom:10px}.zeve{margin:-8px 0 12px}
+.zpi{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
+.zpi span{min-height:32px;display:inline-flex;align-items:center;padding:4px 12px;border-radius:99px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font-size:14px;font-weight:600}
+.zpi .g{background:var(--gold-soft);box-shadow:none;color:var(--gold-ink)}.zpi .b{background:var(--blue);color:var(--cream);box-shadow:none}
+.zpi .fa{background:var(--soft);box-shadow:inset 0 0 0 1px var(--gold)}
+.zcard{background:var(--card);border-radius:20px;padding:16px 18px;box-shadow:inset 0 0 0 1px var(--line);margin-bottom:12px}
+.zcard .k{font-size:13.5px;font-weight:700;color:var(--gold-ink)}.zcard h3{font-size:23px;margin:4px 0 10px}
+.zcard.sh{background:var(--blue);color:var(--cream);box-shadow:none}.zcard.sh .k{color:#f3cf86}.zcard.sh .note{color:inherit;opacity:.85}
+.zkv{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px 14px;margin-top:6px}
+.zkv small{display:block;font-size:13px;opacity:.8;line-height:1.3}.zkv b{display:block;font-size:26px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.2}
+.zo{font-size:22px;line-height:1.4;margin:2px 0 4px}
+.zt{padding:0 16px}
+.zr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.zr:last-child{border-bottom:0}.zr b{font-size:15.5px;font-weight:650;display:block;line-height:1.25}.zr small{display:block;color:var(--mute);font-size:13px;line-height:1.3}
+.zr time{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums}
+.zr.pa{opacity:.45}.zr.nx{background:var(--gold-soft);margin:0 -16px;padding-inline:16px}.zr.nx time{color:var(--gold-ink)}
+.znx{margin:-4px 0 10px;font-weight:650;color:var(--gold-ink)}
+.zacts{margin-top:22px}
+.zmg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.zmg .wd{font-size:12px;color:var(--mute);text-align:center;font-weight:700;padding:2px 0}
+.zmg button{min-height:64px;border-radius:12px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);display:grid;align-content:start;justify-items:center;padding:5px 1px;gap:1px;overflow:hidden}
+.zmg b{font-size:16px;line-height:1.15}.zmg .he{font-size:12px;color:var(--gold-ink);text-align:center;line-height:1.15}
+.zmg small{font-size:9.5px;line-height:1.15;color:var(--mute);text-align:center;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;letter-spacing:-.2px;max-width:100%}
+.zmg .sa{background:var(--soft)}.zmg .yt{background:var(--gold-soft);box-shadow:none}.zmg .yt small,.zmg .ev small{color:var(--gold-ink)}
+.zmg .fa{box-shadow:inset 0 0 0 1px var(--gold)}.zmg .now{box-shadow:inset 0 0 0 2px var(--gold)}
+.zmg button[aria-pressed=true]{background:var(--blue);color:var(--cream);box-shadow:none}.zmg button[aria-pressed=true] .he,.zmg button[aria-pressed=true] small{color:#f3cf86}
+.zrt b{display:block;font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums}.zrt small{display:block;font-size:12.5px}
+.zcg{font-size:13px;font-weight:700;color:var(--mute);margin:14px 0 6px}
+.zcl{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:6px}
+.zcl button{text-align:start;padding:10px 12px;border-radius:12px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font-weight:650;font-size:15px;min-height:44px}
+.zcl button[aria-pressed=true]{background:var(--blue);color:var(--cream);box-shadow:none}
+.zhome{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;text-align:start;background:var(--card);border-radius:20px;padding:14px 16px;box-shadow:inset 0 0 0 1px var(--line);margin:-16px 0 16px}
+.zhome>svg{width:26px;height:26px;color:var(--gold-ink)}.zhome .k{display:block;font-size:13px;font-weight:700;color:var(--gold-ink)}
+.zhome b{display:block;font-size:17px}.zhome small{display:block;font-size:13.5px;color:var(--mute)}.zhome .go{font-size:26px;color:var(--mute)}
 </style>
 </head>
 <body>
@@ -661,12 +719,16 @@ blockquote{margin:0;padding:16px 18px;border-radius:18px;background:var(--gold-s
       <div class="wrap" id="list"></div>
     </section>
 
-    <section id="v-hilloulot" class="view" aria-label="Hilloulot">
+    <section id="v-hilloulot" class="view" aria-label="Calendrier">
       <div class="wrap">
-        <div class="today" id="today"></div>
-        <div id="nexth"></div>
-        <div class="seg" id="seg-h" style="margin-top:26px"></div>
-        <div id="hlist"></div>
+        <div class="seg zseg" id="seg-c"></div>
+        <div id="cal-v"></div>
+        <div id="cal-h" hidden>
+          <div class="today" id="today"></div>
+          <div id="nexth"></div>
+          <div class="seg" id="seg-h" style="margin-top:26px"></div>
+          <div id="hlist"></div>
+        </div>
       </div>
     </section>
 
@@ -678,7 +740,7 @@ blockquote{margin:0;padding:16px 18px;border-radius:18px;background:var(--gold-s
     <button data-tab="accueil" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18c3-4 6-6 9-6s6 2 9 6M3 21h18"/><circle cx="12" cy="7" r="3"/></svg>Accueil</button>
     <button data-tab="carte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M9 4 3 6.5v13.5L9 17.5l6 2.5 6-2.5V4l-6 2.5L9 4Z"/><path d="M9 4v13.5M15 6.5V20"/></svg>Carte</button>
     <button data-tab="explorer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>Explorer</button>
-    <button data-tab="hilloulot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Hilloulot</button>
+    <button data-tab="hilloulot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Calendrier</button>
     <button data-tab="parcours"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 13.8-1.5 7.2 5-2.6 5 2.6-1.5-7.2"/></svg>Parcours</button>
   </nav>
 </div>
@@ -710,6 +772,7 @@ blockquote{margin:0;padding:16px 18px;border-radius:18px;background:var(--gold-s
 <script>window.d3||document.write('<script src="lib/d3.min.js"><\/script>')</script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script>window.topojson||document.write('<script src="lib/topojson-client.min.js"><\/script>')</script>
+<script src="zmanim.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -876,8 +939,9 @@ function renderHome(){
   $('#home').innerHTML=`
   <div class="cards2">${nextCard(up)}
    ${d?`<div class="disc" data-act="open" data-id="${esc(d.id)}"><div class="k">Découverte du jour</div><div class="he" lang="he">${esc(d.he)}</div><h3>${esc(d.n)}</h3><p>${esc(d.b)}</p><div class="acts"><button class="go pri" data-act="open" data-id="${esc(d.id)}">Lire la fiche</button><button class="go" data-act="random">Au hasard</button></div></div>`:''}</div>
+  ${zHomeHTML()}
   ${toolsHTML()}
-  <h2 class="sec">Cette semaine<button data-tab="hilloulot">Tout le calendrier</button></h2>
+  <h2 class="sec">Cette semaine<button data-tab="hilloulot" data-cv="hill">Toutes les hilloulot</button></h2>
   <div class="week">${week.length?week.map(({s,e})=>`<div class="row"><div class="day"><b>${e.dt.getDate()}</b><small>${FWD.format(e.dt)}</small></div><div class="txt" data-act="open" data-id="${esc(s.id)}"><b>${esc(s.n)}${s.v?SEAL:''}</b><small>${esc(hDate(s))}${s.hn?' · '+esc(s.hn):''} · ${esc(s.p)}</small></div>${chk(s.id)}</div>`).join(''):'<p class="empty">Aucune hilloula connue cette semaine.</p>'}</div>
   ${tunes.length?`<h2 class="sec">Les tsadikim en chansons<button data-filter-go="music">Tout voir</button></h2>
   <div class="tunes">${tunes.map(s=>`<button class="tune" data-act="open" data-id="${esc(s.id)}">${NOTEI}<b>${esc(short(s.n))}</b><small>${esc([...new Set(s.m.map(t=>t[2]))].slice(0,2).join(', '))}${s.m.length>1?' · '+s.m.length+' chansons':''}</small></button>`).join('')}</div>
@@ -999,7 +1063,7 @@ function renderFiche(id){
   ${s.q?`<div class="fsec"><h3>Citation et récit</h3><blockquote>${esc(s.q)}</blockquote></div>`:''}
   ${s.s?`<div class="fsec"><h3>Sur place</h3><p>${esc(s.s)}</p></div>`:''}
   ${tomb?`<div class="fsec prayc"><h3>Coin prière</h3><p>On récite des Tehilim, les versets du Psaume 119 qui forment le nom du tsadik et le mot <span class="he" lang="he">נשמה</span>, puis la Hachkava ou El Malé Ra’hamim. En sortant du cimetière, on se lave les mains.</p><div class="links"><button class="btn pri" data-sheet="priere">Ouvrir le coin prière</button><button class="btn" data-do="candle" data-id="${esc(id)}"${lit.has(id)?' disabled':''}>${IC.candle}${lit.has(id)?'Bougie allumée':'Allumer une bougie'}</button></div></div>`:''}
-  <div class="fsec"><h3>Y aller</h3>${precHTML(s)}${ME?`<p class="note" style="margin:0 0 10px">À ${km(dist(ME,s))} de ta position, à vol d’oiseau.</p>`:''}${sunLine(s)}<div class="links"><a class="btn pri" href="https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}" target="_blank" rel="noopener">Google Maps</a><a class="btn" href="https://waze.com/ul?ll=${s.lat},${s.lng}&navigate=yes" target="_blank" rel="noopener">Waze</a><a class="btn" href="https://maps.apple.com/?daddr=${s.lat},${s.lng}&dirflg=d" target="_blank" rel="noopener">Plans</a><button class="btn" data-act="copy" data-id="${esc(id)}" id="f-copy">Copier la position</button><button class="btn" data-do="trip" data-id="${esc(id)}">${IC.route}${inTrip(id)?'Dans mon voyage':'Ajouter à mon voyage'}</button><button class="btn" data-do="plan" data-id="${esc(id)}">${IC.layers}Plan détaillé</button><button class="btn" data-do="cp-site" data-id="${esc(id)}">${IC2.compass}Boussole</button></div><p class="note coords">${s.lat.toFixed(5)}, ${s.lng.toFixed(5)}</p></div>
+  <div class="fsec"><h3>Y aller</h3>${precHTML(s)}${ME?`<p class="note" style="margin:0 0 10px">À ${km(dist(ME,s))} de ta position, à vol d’oiseau.</p>`:''}${sunLine(s)}<div class="links"><a class="btn pri" href="https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}" target="_blank" rel="noopener">Google Maps</a><a class="btn" href="https://waze.com/ul?ll=${s.lat},${s.lng}&navigate=yes" target="_blank" rel="noopener">Waze</a><a class="btn" href="https://maps.apple.com/?daddr=${s.lat},${s.lng}&dirflg=d" target="_blank" rel="noopener">Plans</a><button class="btn" data-act="copy" data-id="${esc(id)}" id="f-copy">Copier la position</button><button class="btn" data-do="trip" data-id="${esc(id)}">${IC.route}${inTrip(id)?'Dans mon voyage':'Ajouter à mon voyage'}</button><button class="btn" data-do="plan" data-id="${esc(id)}">${IC.layers}Plan détaillé</button><button class="btn" data-do="cp-site" data-id="${esc(id)}">${IC2.compass}Boussole</button><button class="btn" data-do="zm-site" data-id="${esc(id)}">${IC2.sun}Horaires sur place</button></div><p class="note coords">${s.lat.toFixed(5)}, ${s.lng.toFixed(5)}</p></div>
   <div class="fsec"><h3>Sources</h3><div class="srcs">${(s.src||[]).map(([l,u])=>/^https:\/\//.test(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}${EXT}</a>`:'').join('')}</div></div>
   <div class="fsec"><h3>À proximité</h3><div class="hl">${near.map(({o,d})=>`<div class="row">${chk(o.id)}<div class="txt" data-act="open" data-id="${esc(o.id)}"><b>${esc(o.n)}${o.v?SEAL:''}</b><small>${esc(o.p)}</small></div><span class="rt">${km(d)}</span></div>`).join('')}</div></div>`;
 }
@@ -1083,11 +1147,13 @@ function stopMusic(){
 const TABS=['accueil','carte','explorer','hilloulot','parcours'];
 function setTab(t){
   if(t=='liste')t='explorer';
+  if(t=='calendrier'||t=='zmanim')t='hilloulot';
   if(!TABS.includes(t))return;
   tab=t;
   document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id=='v-'+t));
   document.querySelectorAll('nav.tabs button').forEach(b=>b.getAttribute('data-tab')==t?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
   if(t=='carte'){ensureFit();requestAnimationFrame(draw)}
+  if(t=='hilloulot')renderCal();
 }
 function route(){
   const raw=location.hash.slice(1);let h=raw;try{h=decodeURIComponent(raw)}catch(e){}
@@ -1232,7 +1298,7 @@ document.addEventListener('click',e=>{
   const fg=e.target.closest('[data-filter-go]');if(fg){filter=fg.getAttribute('data-filter-go');renderSeg();refresh();setTab('explorer');if(location.hash!='#explorer')location.hash='explorer';return}
   const tr=e.target.closest('[data-track]');if(tr&&openId){stopSpeak();setTrack(BY[openId],+tr.getAttribute('data-track'),true);return}
   if(e.target.closest('#m-auto')){mSetAuto(!mAuto());return}
-  const t=e.target.closest('[data-tab]');if(t){if(openId){openId=null;$('#fiche').hidden=true;stopMusic()}setTab(t.getAttribute('data-tab'));if(location.hash!='#'+tab)location.hash=tab;return}
+  const t=e.target.closest('[data-tab]');if(t){if(openId){openId=null;$('#fiche').hidden=true;stopMusic()}if(t.hasAttribute('data-cv')){cv=t.getAttribute('data-cv');if(cv=='jour')zFollow=true}setTab(t.getAttribute('data-tab'));if(location.hash!='#'+tab)location.hash=tab;return}
   if(e.target.closest('#h-search')){setTab('explorer');if(location.hash!='#explorer')location.hash='explorer';$('#q').focus();return}
   if(e.target.closest('#copy')){
     const txt=visitedList().map(s=>'✓ '+s.n+' ('+s.p+')'+(rec(s.id).d?' · '+FDY.format(fromKey(rec(s.id).d)):'')).join('\n')||'Aucune visite pour l’instant.';
@@ -1260,7 +1326,7 @@ function patchFiche(){
   }
   const y=$('#fiche').scrollTop;renderFiche(id);$('#fiche').scrollTop=y;
 }
-function refresh(soft){renderHeader();renderHome();renderList();renderHill();renderProg();renderPreview();draw();if(!soft)patchFiche();if(sheetK=='autour'||sheetK=='voyage'||sheetK=='rappels')renderSheet()}
+function refresh(soft){renderHeader();renderHome();renderList();renderHill();renderCal();renderProg();renderPreview();draw();if(!soft)patchFiche();if(sheetK=='autour'||sheetK=='voyage'||sheetK=='rappels')renderSheet()}
 
 /* ---------- installation ---------- */
 let deferred=null;
@@ -1337,6 +1403,7 @@ function renderSheet(){
   else if(k=='installer')b.innerHTML=installHTML();
   else if(k=='partage')renderShare();
   else if(k=='recu')b.innerHTML=recvHTML();
+  else if(ZSH[k])b.innerHTML=ZSH[k]();
 }
 
 /* autour de moi */
@@ -1948,8 +2015,8 @@ function settingsHTML(){
   <label class="l" style="margin-top:18px">Taille du texte</label><div class="seg"><button data-do="fs" data-v="1" aria-pressed="${z==1}">Normale</button><button data-do="fs" data-v="1.12" aria-pressed="${z==1.12}">Grande</button><button data-do="fs" data-v="1.25" aria-pressed="${z==1.25}">Très grande</button></div>
   <div class="setp"><b>Rabbi Chimon bar Yohaï</b><span>Repose à Méron. Sa hilloula, Lag BaOmer, rassemble chaque année des centaines de milliers de personnes.</span></div>
   <h3 class="sh3">L’appli</h3>
-  <div class="links"><button class="btn" data-sheet="installer">${IC2.phone}Installer l’appli</button><button class="btn" data-do="app-share">${IC2.share}Partager l’appli</button><button class="btn" data-sheet="sauvegarde">${IC.save}Sauvegarde</button><button class="btn" data-do="welcome">Revoir la présentation</button></div>
-  <p class="note">Tsadikim · version 7 · ${fmt(SITES.length)} lieux. Les mises à jour arrivent toutes seules.</p>`;
+  <div class="links"><button class="btn" data-sheet="zreg">${IC2.sun}Horaires et calendrier</button><button class="btn" data-sheet="installer">${IC2.phone}Installer l’appli</button><button class="btn" data-do="app-share">${IC2.share}Partager l’appli</button><button class="btn" data-sheet="sauvegarde">${IC.save}Sauvegarde</button><button class="btn" data-do="welcome">Revoir la présentation</button></div>
+  <p class="note">Tsadikim · version 8 · ${fmt(SITES.length)} lieux. Les mises à jour arrivent toutes seules.</p>`;
 }
 
 /* installation guidée */
@@ -2192,6 +2259,385 @@ function toolsHTML(){
     ['rappels',IC.bell,'Rappels','Les hilloulot'],standalone||inHost?['sauvegarde',IC.save,'Sauvegarde','Garde tes données']:['installer',IC2.phone,'Installer','Sur ton écran'],['reglages',IC2.gear,'Réglages','Thème et texte']];
   return `<div class="tools">${T.map(([k,ic,b,s])=>`<button class="tool" data-sheet="${k}">${ic}<b>${b}</b><span>${s}</span></button>`).join('')}</div>`;
 }
+
+/* ---------- calendrier : date hébraïque, zmanim, Chabbat et fêtes ---------- */
+const ZM=window.ZM;
+const ZLK='tsadikim.zloc.v1',ZMK='tsadikim.zmeth.v1',ZCK='tsadikim.zcand.v1',ZIK='tsadikim.zil.v1',ZAK='tsadikim.zalarm.v1';
+// [ville, pays, latitude, longitude, fuseau, minutes d'allumage avant le coucher du soleil]
+const ZC=[
+ ['Jérusalem','Israël',31.7683,35.2137,'Asia/Jerusalem',40],['Tel Aviv','Israël',32.0853,34.7818,'Asia/Jerusalem',18],['Bné Brak','Israël',32.0807,34.8338,'Asia/Jerusalem',18],
+ ['Haïfa','Israël',32.794,34.9896,'Asia/Jerusalem',30],['Netanya','Israël',32.3215,34.8532,'Asia/Jerusalem',18],['Achdod','Israël',31.8014,34.6435,'Asia/Jerusalem',18],
+ ['Ashkelon','Israël',31.6688,34.5743,'Asia/Jerusalem',18],['Rishon LeZion','Israël',31.973,34.7925,'Asia/Jerusalem',18],['Petah Tikva','Israël',32.084,34.8878,'Asia/Jerusalem',20],
+ ['Raanana','Israël',32.1848,34.8713,'Asia/Jerusalem',18],['Modiin','Israël',31.8969,35.0095,'Asia/Jerusalem',18],['Beit Shemesh','Israël',31.747,34.9881,'Asia/Jerusalem',18],
+ ['Beer-Sheva','Israël',31.2518,34.7913,'Asia/Jerusalem',18],['Netivot','Israël',31.4206,34.5889,'Asia/Jerusalem',18],['Tibériade','Israël',32.7959,35.531,'Asia/Jerusalem',18],
+ ['Safed','Israël',32.9646,35.496,'Asia/Jerusalem',18],['Méron','Israël',32.9814,35.4416,'Asia/Jerusalem',18],['Eilat','Israël',29.5577,34.9519,'Asia/Jerusalem',18],
+ ['Paris','France',48.8566,2.3522,'Europe/Paris',18],['Sarcelles','France',48.9973,2.3797,'Europe/Paris',18],['Créteil','France',48.7904,2.4556,'Europe/Paris',18],
+ ['Marseille','France',43.2965,5.3698,'Europe/Paris',18],['Lyon','France',45.764,4.8357,'Europe/Paris',18],['Nice','France',43.7102,7.262,'Europe/Paris',18],
+ ['Toulouse','France',43.6047,1.4442,'Europe/Paris',18],['Strasbourg','France',48.5734,7.7521,'Europe/Paris',18],['Bordeaux','France',44.8378,-0.5792,'Europe/Paris',18],
+ ['Montpellier','France',43.6108,3.8767,'Europe/Paris',18],['Lille','France',50.6292,3.0573,'Europe/Paris',18],['Metz','France',49.1193,6.1757,'Europe/Paris',18],
+ ['Grenoble','France',45.1885,5.7245,'Europe/Paris',18],['Bruxelles','Belgique',50.8503,4.3517,'Europe/Brussels',18],['Anvers','Belgique',51.2194,4.4025,'Europe/Brussels',18],
+ ['Genève','Suisse',46.2044,6.1432,'Europe/Zurich',18],['Zurich','Suisse',47.3769,8.5417,'Europe/Zurich',18],['Luxembourg','Luxembourg',49.6116,6.1319,'Europe/Luxembourg',18],
+ ['Monaco','Monaco',43.7384,7.4246,'Europe/Monaco',18],['Londres','Royaume-Uni',51.5074,-0.1278,'Europe/London',18],['Manchester','Royaume-Uni',53.4808,-2.2426,'Europe/London',18],
+ ['Amsterdam','Pays-Bas',52.3676,4.9041,'Europe/Amsterdam',18],['Berlin','Allemagne',52.52,13.405,'Europe/Berlin',18],['Rome','Italie',41.9028,12.4964,'Europe/Rome',18],
+ ['Milan','Italie',45.4642,9.19,'Europe/Rome',18],['Madrid','Espagne',40.4168,-3.7038,'Europe/Madrid',18],['Barcelone','Espagne',41.3874,2.1686,'Europe/Madrid',18],
+ ['Vienne','Autriche',48.2082,16.3738,'Europe/Vienna',18],['Prague','Tchéquie',50.0755,14.4378,'Europe/Prague',18],['Budapest','Hongrie',47.4979,19.0402,'Europe/Budapest',18],
+ ['Cracovie','Pologne',50.0647,19.945,'Europe/Warsaw',18],['Ouman','Ukraine',48.7484,30.2219,'Europe/Kiev',18],['Moscou','Russie',55.7558,37.6173,'Europe/Moscow',18],
+ ['Istanbul','Turquie',41.0082,28.9784,'Europe/Istanbul',18],['Athènes','Grèce',37.9838,23.7275,'Europe/Athens',18],
+ ['Casablanca','Maroc',33.5731,-7.5898,'Africa/Casablanca',18],['Marrakech','Maroc',31.6295,-7.9811,'Africa/Casablanca',18],['Fès','Maroc',34.0181,-5.0078,'Africa/Casablanca',18],
+ ['Meknès','Maroc',33.8935,-5.5473,'Africa/Casablanca',18],['Rabat','Maroc',34.0209,-6.8416,'Africa/Casablanca',18],['Tanger','Maroc',35.7595,-5.834,'Africa/Casablanca',18],
+ ['Essaouira','Maroc',31.5085,-9.7595,'Africa/Casablanca',18],['Agadir','Maroc',30.4278,-9.5981,'Africa/Casablanca',18],['Ouarzazate','Maroc',30.9335,-6.937,'Africa/Casablanca',18],
+ ['Tunis','Tunisie',36.8065,10.1815,'Africa/Tunis',18],['Djerba','Tunisie',33.8076,10.8451,'Africa/Tunis',18],
+ ['New York','États-Unis',40.7128,-74.006,'America/New_York',18],['Brooklyn','États-Unis',40.6782,-73.9442,'America/New_York',18],['Miami','États-Unis',25.7617,-80.1918,'America/New_York',18],
+ ['Chicago','États-Unis',41.8781,-87.6298,'America/Chicago',18],['Los Angeles','États-Unis',34.0522,-118.2437,'America/Los_Angeles',18],
+ ['Montréal','Canada',45.5017,-73.5673,'America/Toronto',18],['Toronto','Canada',43.6532,-79.3832,'America/Toronto',18],['Mexico','Mexique',19.4326,-99.1332,'America/Mexico_City',18],
+ ['Panama','Panama',8.9824,-79.5199,'America/Panama',18],['São Paulo','Brésil',-23.5505,-46.6333,'America/Sao_Paulo',18],['Buenos Aires','Argentine',-34.6037,-58.3816,'America/Argentina/Buenos_Aires',18],
+ ['Johannesburg','Afrique du Sud',-26.2041,28.0473,'Africa/Johannesburg',18],['Dubaï','Émirats arabes unis',25.2048,55.2708,'Asia/Dubai',18],
+ ['Melbourne','Australie',-37.8136,144.9631,'Australia/Melbourne',18],['Sydney','Australie',-33.8688,151.2093,'Australia/Sydney',18]
+];
+// horaires du tableau, dans l'ordre de la journée
+const ZK=[
+ ['alot','Aube','Alot ha-Cha’har','עלות השחר'],['mish','Talith et Téfilines','Michéyakir','משיכיר'],['netz','Lever du soleil','Nets ha-’Hama','הנץ החמה'],
+ ['shemaMGA','Fin du Chéma','Maguen Avraham','סוף זמן ק״ש מג״א'],['shemaGRA','Fin du Chéma','Gaon de Vilna','סוף זמן ק״ש גר״א'],
+ ['tefMGA','Fin de la Téfila','Maguen Avraham','סוף זמן תפילה מג״א'],['tefGRA','Fin de la Téfila','Gaon de Vilna','סוף זמן תפילה גר״א'],
+ ['hatsot','Milieu du jour','’Hatsot','חצות היום'],['mgd','Min’ha Guedola','Le plus tôt pour Min’ha','מנחה גדולה'],['mk','Min’ha Ketana','','מנחה קטנה'],
+ ['plag','Plag ha-Min’ha','','פלג המנחה'],['shkia','Coucher du soleil','Chkia','שקיעה'],['tzeit','Sortie des étoiles','Tsèt ha-Kokhavim','צאת הכוכבים'],
+ ['rt','Rabbénou Tam','','רבנו תם'],['hatsotL','Minuit','’Hatsot de la nuit','חצות הלילה']
+];
+let cv='jour',zdn=null,zFollow=true,zTmp=null,zMon=null,zHAll=false,zFAll=false,zQ='',HIX=null;
+const zNorm=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const inIL=(lat,lng)=>lat>29.4&&lat<33.4&&lng>34.2&&lng<35.95;
+function zNear(lat,lng){let b=null,bd=1e9;for(const c of ZC){const d=dist({lat,lng},{lat:c[2],lng:c[3]});if(d<bd){bd=d;b=c}}return{c:b,d:bd}}
+const zNearCm=(lat,lng)=>{const n=zNear(lat,lng);return n.d<15?n.c[5]:18};
+function zCity(n){const c=ZC.find(c=>c[0]==n);return c?{k:'c',n:c[0],sub:c[1],lat:c[2],lng:c[3],tz:c[4],il:c[1]=='Israël',cm:c[5]}:null}
+function zBase(){
+  const L=lsGet(ZLK,null);
+  if(L&&L.k=='g'&&isFinite(L.lat)&&isFinite(L.lng))return{k:'g',n:'Ma position',sub:L.near?'près de '+L.near:'',lat:L.lat,lng:L.lng,tz:L.tz||MYTZ||'UTC',il:L.tz=='Asia/Jerusalem'||inIL(L.lat,L.lng),cm:zNearCm(L.lat,L.lng)};
+  if(L&&L.k=='c'){const c=zCity(L.n);if(c)return c}
+  const d=ZC.find(c=>c[4]==MYTZ);return{...zCity(d?d[0]:'Jérusalem'),auto:true};
+}
+function zPlace(){
+  const s=zTmp&&BY[zTmp];
+  if(s)return{k:'s',id:s.id,n:s.p||s.c,sub:short(s.n),lat:s.lat,lng:s.lng,tz:tzOf(s)||MYTZ||'UTC',il:s.c=='Israël'||s.c=='Cisjordanie'||inIL(s.lat,s.lng),cm:zNearCm(s.lat,s.lng)};
+  return zBase();
+}
+const zMeth=()=>{const m=lsGet(ZMK,'cl');return ZM&&ZM.METH[m]?m:'cl'};
+const zIl=P=>{const v=lsGet(ZIK,'auto');return v=='il'?true:v=='dia'?false:!!P.il};
+const zCm=P=>{const v=lsGet(ZCK,'auto');return v=='auto'?P.cm:(+v||18)};
+const ZTC=new Map();
+function zT(dn,P,mk){const k=dn+'|'+P.lat+'|'+P.lng+'|'+mk;let t=ZTC.get(k);if(!t){t=ZM.times(dn,P.lat,P.lng,mk);if(ZTC.size>900)ZTC.clear();ZTC.set(k,t)}return t}
+const zr=(k,ms)=>ms==null||!isFinite(ms)?null:ZM.roundZ(k,ms);
+const ZFC={};
+function zFmt(tz,o){const k=(tz||'')+'|'+JSON.stringify(o);if(!ZFC[k]){try{ZFC[k]=new Intl.DateTimeFormat('fr-FR',{...o,timeZone:tz||undefined})}catch(e){ZFC[k]=new Intl.DateTimeFormat('fr-FR',o)}}return ZFC[k]}
+const zt=(ms,tz)=>ms==null?'—':zFmt(tz,{hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(ms);
+function zDnAt(ms,tz){const p=zFmt(tz,{year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(ms),g=t=>+p.find(x=>x.type==t).value;return ZM.dnOf(g('year'),g('month'),g('day'))}
+const ZDU=o=>new Intl.DateTimeFormat('fr',{...o,timeZone:'UTC'});
+const ZDL=ZDU({weekday:'long',day:'numeric',month:'long'}),ZDY=ZDU({year:'numeric'}),ZWD=ZDU({weekday:'short'}),ZWL=ZDU({weekday:'long'}),ZMY=ZDU({month:'long',year:'numeric'}),ZDM=ZDU({day:'numeric',month:'long'}),ZDF=ZDU({weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const zD=dn=>new Date(dn*864e5);
+const zYmd=dn=>{const c=ZM.civil(dn);return c.y+'-'+pad(c.m)+'-'+pad(c.d)};
+function zHd(dn){const h=ZM.toH(dn),k=ZM.mKey(h.y,h.m);return{h,k,he:ZM.gem(h.d)+' '+ZM.MHE[k]+' '+ZM.gem(h.y),fr:h.d+' '+ZM.MFR[k]+' '+h.y,dm:h.d+' '+ZM.MFR[k]}}
+const zOrd=n=>n==1?'1er':n+'e';
+const zHM=ms=>{const m=Math.floor(ms/6e4+1e-9);return Math.floor(m/60)+':'+pad(m%60)};
+const zIn=ms=>{const m=Math.max(1,Math.ceil(ms/6e4));return m<60?'dans '+m+' min':'dans '+Math.floor(m/60)+' h '+pad(m%60)};
+const FAMRE=/ · (\d+(er|e) jour|’Hol Hamoèd)$/;
+const zYTn=(d,il)=>{const e=ZM.events(d,il).find(e=>e.t=='yt'||e.t=='F');return e?e.n.replace(FAMRE,''):''};
+// tsadikim dont la hilloula tombe à la date hébraïque du jour dn (le 30 d'un mois de 29 jours passe au 29)
+function hillOn(dn){
+  if(!SITES.length)return[];
+  if(!HIX){HIX=new Map();for(const s of SITES)if(s.hd){const k=s.hm+'|'+s.hd;if(!HIX.has(k))HIX.set(k,[]);HIX.get(k).push(s)}}
+  const h=ZM.toH(dn),k=ZM.mKey(h.y,h.m),ms=k=='Adar'?['Adar','Adar I','Adar II']:k=='Adar II'?['Adar II','Adar']:[k],ds=h.d==29&&h.ml==29?[29,30]:[h.d],out=[];
+  for(const m of ms)for(const d of ds)for(const s of HIX.get(m+'|'+d)||[])out.push(s);
+  return out.sort(rank);
+}
+// le Chabbat de la semaine de dn (le samedi même si dn est un samedi)
+function zShab(dn,P,il,mk,cm){
+  const s=dn+(6-ZM.dow(dn)),fr=s-1,Tf=zT(fr,P,mk),Ts=zT(s,P,mk),p=ZM.parasha(s,il);
+  return{s,fr,p,title:p&&!p.chag?'Chabbat '+p.n:'Chabbat'+(zYTn(s,il)?' · '+zYTn(s,il):''),
+    cand:Tf.polar?null:zr('c',Tf.shkia-cm*6e4),sortie:Ts.polar?null:zr('sortie',Ts.sortie),rt:Ts.polar?null:zr('rt',Ts.rt),after:ZM.rest(s+1,il)};
+}
+// Birkat haLevana : de 7 jours après le molad jusqu'au milieu du mois lunaire
+function zLevana(dn,P,mk){
+  const h=ZM.toH(dn),md=ZM.molad(h.y,h.m),part=1e4/3;
+  const t0=md.dn*864e5+(md.h*60+md.min)*6e4+md.ch*part-140.94*6e4;
+  const a=t0+7*864e5,b=t0+(14*24+18)*36e5+396.5*part;
+  const s=zDnAt(a-6*36e5,P.tz);let e=zDnAt(b,P.tz);const Te=zT(e,P,mk);if(Te.polar||!(Te.tzeit<b))e--;
+  return{s,e};
+}
+const zCard=(k,rows,note,cls)=>`<div class="zcard${cls?' '+cls:''}"><div class="k">${k}</div><div class="zkv">${rows.map(([l,v])=>`<div><small>${l}</small><b>${v}</b></div>`).join('')}</div>${note?`<p class="note">${note}</p>`:''}</div>`;
+function zHillRows(list,more){
+  const n=zHAll?list.length:Math.min(list.length,5);
+  return `<div class="hl">${list.slice(0,n).map(s=>`<div class="row">${chk(s.id)}<div class="txt" data-act="open" data-id="${esc(s.id)}"><b>${esc(s.n)}${s.v?SEAL:''}</b><small>${esc(place(s))}</small></div><span></span></div>`).join('')}</div>${list.length>n&&more?`<button class="more" data-do="zm-hall">Voir les ${list.length} hilloulot</button>`:''}`;
+}
+function zSeg(){return [['jour','Jour'],['mois','Mois'],['fetes','Fêtes'],['hill','Hilloulot']].map(([k,l])=>`<button data-do="zm-cv" data-v="${k}" aria-pressed="${cv==k}">${l}</button>`).join('')}
+function renderCal(){
+  const sc=$('#seg-c'),box=$('#cal-v');if(!sc||!box)return;
+  sc.innerHTML=zSeg();$('#cal-h').hidden=cv!='hill';box.hidden=cv=='hill';
+  if(cv=='hill')return;
+  if(!ZM){box.innerHTML='<p class="empty">Le calendrier n’a pas pu se charger. Recharge la page.</p>';return}
+  const P=zPlace(),today=ZM.todayIn(P.tz);if(zdn==null||zFollow)zdn=today;
+  try{box.innerHTML=cv=='mois'?zMonthHTML(P,today):cv=='fetes'?zFetesHTML(P,today):zDayHTML(P,today)}catch(e){console.error(e);box.innerHTML='<p class="empty">Calcul impossible pour cette date.</p>'}
+}
+function zPlaceBar(P){
+  const B=zBase(),s=P.k=='s'&&BY[P.id],nh=s&&nextHill(s);
+  const sub=[P.sub,P.tz&&P.tz!=MYTZ?'heure locale':''].filter(Boolean).join(' · ');
+  return `<div class="zbar"><button class="zpl" data-sheet="zlieu">${IC.loc}<span><b>${esc(P.n)}</b><span>${esc(sub||'Touche pour changer de lieu')}</span></span></button><button class="zib" data-sheet="zreg" aria-label="Réglages des horaires">${IC2.gear}</button></div>
+  ${s?`<div class="zban"><span>Horaires sur place, au tombeau de ${esc(short(s.n))}.</span>${nh?`<button data-do="zm-go" data-v="${ZM.dnOf(nh.dt.getFullYear(),nh.dt.getMonth()+1,nh.dt.getDate())}">Jour de la hilloula</button>`:''}<button data-do="zm-untmp">Revenir à ${esc(B.n)}</button></div>`:''}
+  ${P.auto&&!s?`<p class="note zhint">Lieu choisi d’après l’heure de ton téléphone. Touche « ${esc(P.n)} » pour choisir ta ville ou ta position.</p>`:''}`;
+}
+function zDayHTML(P,today){
+  const dn=zdn,mk=zMeth(),me=ZM.METH[mk],il=zIl(P),cm=zCm(P),tz=P.tz,w=ZM.dow(dn),T=zT(dn,P,mk),hd=zHd(dn),ev=ZM.events(dn,il),now=Date.now(),isT=dn==today;
+  const R=k=>T.polar?null:zr(k,T[k]),f=ms=>zt(ms,tz);
+  let h=zPlaceBar(P);
+  h+=`<div class="znav"><button data-do="zm-d" data-v="-1" aria-label="Jour précédent">‹</button><label class="zdt"><b>${ZDL.format(zD(dn))}</b><span>${ZDY.format(zD(dn))}${isT?' · aujourd’hui':''}</span><input type="date" id="zj-date" value="${zYmd(dn)}" aria-label="Choisir une date"></label><button data-do="zm-d" data-v="1" aria-label="Jour suivant">›</button></div>`;
+  const ws=dn-w;h+='<div class="zwk">';
+  for(let i=0;i<7;i++){const d=ws+i,e=ZM.events(d,il),hh=ZM.toH(d),mark=e.some(x=>x.t!='erev');
+    h+=`<button data-do="zm-go" data-v="${d}" aria-pressed="${d==dn}" class="${[d==today?'now':'',i==6?'sa':''].join(' ').trim()}" aria-label="${ZDL.format(zD(d))}"><small>${ZWD.format(zD(d)).replace('.','')}</small><b>${ZM.civil(d).d}</b><span class="he" lang="he">${ZM.gem(hh.d)}</span>${mark?'<i></i>':''}</button>`}
+  h+='</div>';
+  if(!isT)h+=`<button class="zto" data-do="zm-today">Revenir à aujourd’hui</button>`;
+  h+=`<div class="today zhd"><bdi class="he" dir="rtl" lang="he">${hd.he}</bdi><span>${hd.fr}</span></div>`;
+  if(isT&&!T.polar&&now>T.shkia)h+=`<p class="note zeve">Depuis le coucher du soleil, on est déjà le ${esc(zHd(dn+1).fr)}.</p>`;
+  // pastilles
+  const ch=[];
+  for(const e of ev)ch.push(`<span class="${/^(f|f2|F)$/.test(e.t)?'fa':e.t=='erev'?'':'g'}">${esc(e.n)}</span>`);
+  const p=ZM.parasha(dn,il);
+  if(p&&w==6)ch.push(`<span class="b">${p.chag?'Lecture de fête':'Paracha '+esc(p.n)}</span>`);
+  else if(p&&!p.chag)ch.push(`<span>Paracha ${esc(p.n)}</span>`);
+  if(w==6)for(const n of ZM.shabbatName(dn,il))if(n!='Chabbat Roch ’Hodech'||!ev.some(e=>e.t=='rh'))ch.push(`<span class="g">${esc(n)}</span>`);
+  const om=ZM.omer(dn);if(om)ch.push(`<span>Omer : ${zOrd(om)} jour</span>`);
+  const df=ZM.daf(dn);if(df)ch.push(`<span>Daf Yomi : ${esc(df.n)} ${df.p}</span>`);
+  if(!T.polar){const lv=zLevana(dn,P,mk);if(dn>=lv.s&&dn<=lv.e)ch.push(`<span>Birkat haLevana ${dn==lv.e?'ce soir, dernière nuit':'jusqu’au '+ZDM.format(zD(lv.e))+' (nuit incluse)'}</span>`)}
+  h+=`<div class="zpi">${ch.join('')}</div>`;
+  // cartes du jour
+  const top=[],si=ZM.shabbatInfo(dn,il),fa=ev.find(e=>/^(f|f2|F)$/.test(e.t)),kip=fa&&fa.t=='F'&&hd.h.m==7;
+  const sb=zShab(dn,P,il,mk,cm);
+  const shCard=`<div class="zcard sh"><div class="k">${w==5?'Ce soir':w==6?'Aujourd’hui':'Ce Chabbat'}</div><h3>${esc(sb.title)}</h3><div class="zkv"><div><small>Allumage · ${ZWL.format(zD(sb.fr))} ${ZDM.format(zD(sb.fr))}</small><b>${f(sb.cand)}</b></div><div><small>Fin · samedi</small><b>${f(sb.sortie)}</b></div><div><small>Rabbénou Tam</small><b>${f(sb.rt)}</b></div></div>${sb.after?`<p class="note">Une fête commence à la sortie du Chabbat : on allume après ${f(sb.sortie)}.</p>`:''}</div>`;
+  if(!T.polar){
+    if(w==5||w==6)top.push(shCard);
+    if(si.cl&&w!=5){const n=zYTn(dn+1,il)||(ZM.dow(dn+1)==6?'Chabbat':'');
+      top.push(si.cl=='avant'?zCard('Ce soir'+(n?' · '+esc(n):''),[['Allumage des bougies',f(zr('c',T.shkia-cm*6e4))],['Coucher du soleil',f(R('shkia'))]],ZM.events(dn+1,il).some(e=>e.t=='F')?'Le jeûne commence au coucher du soleil.':'')
+        :zCard('Ce soir'+(n?' · '+esc(n):''),[['Allumage des bougies','après '+f(R('sortie'))]],'Avec une flamme allumée avant la fête.'))}
+    if(si.hav&&w!=6&&!kip)top.push(zCard('Fin de '+esc(zYTn(dn,il)||'la fête'),[['Fin de la fête',f(R('sortie'))],['Rabbénou Tam',f(R('rt'))]]));
+    if(fa){if(fa.t=='F'){const Tp=zT(dn-1,P,mk);top.push(zCard(esc(fa.n),[['Début, la veille',Tp.polar?'—':f(zr('shkia',Tp.shkia))],['Fin du jeûne',f(kip?R('sortie'):R('tzeit'))],...(kip?[['Rabbénou Tam',f(R('rt'))]]:[])]))}
+      else top.push(zCard(esc(fa.n),[['Début du jeûne',f(R('alot'))],['Fin du jeûne',f(R('tzeit'))]],fa.t=='f2'?'Jeûne des premiers-nés, souvent remplacé par un siyoum le matin.':''))}
+    if(ev.some(e=>e.t=='erev'&&/Tich/.test(e.n)))top.push(zCard('Ce soir commence Tich’a BeAv',[['Début du jeûne',f(R('shkia'))]]));
+    const hk=ZM.hanukkahTonight(dn);
+    if(hk)top.push(zCard('Hanoucca · ce soir',[[hk+' bougie'+(hk>1?'s':'')+' et le chamach',w==5?'avant '+f(sb.cand):w==6?'après '+f(R('sortie')):f(R('tzeit'))]],w==5?'Le vendredi, on allume Hanoucca avant les bougies de Chabbat.':w==6?'Le samedi soir, après la fin du Chabbat.':'À la tombée de la nuit ; certains allument dès le coucher du soleil.'));
+    const on=ZM.omer(dn+1);
+    if(on){const o=ZM.omerText(on,lsGet(NUK,'sf')=='ak');top.push(`<div class="zcard"><div class="k">Ce soir, compte du Omer · après ${f(w==6||si.hav?R('sortie'):R('tzeit'))}</div><h3>${zOrd(on)} jour</h3><p class="he zo" lang="he" dir="rtl">${esc(o.he)}</p><p class="note">${esc(o.fr)} <bdi lang="he">${esc(o.sefira)}</bdi></p></div>`)}
+  }
+  h+=top.join('');
+  // tableau des horaires
+  if(T.polar)h+=`<p class="empty">Ici, ce jour-là, le soleil ne se lève pas ou ne se couche pas : les horaires ne se calculent pas.</p>`;
+  else{
+    let nx=null;if(isT)for(const z of ZK){const v=R(z[0]);if(v!=null&&v>now){nx=[z,v];break}}
+    h+=`<h3 class="sh3">Horaires du jour</h3>${nx?`<p class="note znx">Prochain horaire : ${esc(nx[0][1])}${nx[0][2]&&nx[0][1]!='Minuit'?' ('+esc(nx[0][2])+')':''} à ${f(nx[1])}, ${zIn(nx[1]-now)}.</p>`:''}`;
+    h+=`<div class="hl zt">${ZK.map(([k,l,s,he])=>{const v=R(k),pa=isT&&v!=null&&v<=now;return `<div class="zr${pa?' pa':''}${nx&&nx[0][0]==k?' nx':''}"><div><b>${l}</b><small>${s?esc(s)+' · ':''}<bdi lang="he">${he}</bdi></small></div><time>${f(v)}</time></div>`}).join('')}</div>`;
+    h+=`<p class="note">Heure zmanit : ${zHM(T.sh)} selon le Gaon de Vilna, ${zHM(T.shM)} selon le Maguen Avraham.</p>`;
+  }
+  if(!T.polar&&w!=5&&w!=6)h+=shCard;
+  const mv=w==6&&ZM.mevarchim(dn);
+  if(mv){const two=ZM.toH(mv.first).d==30,days=two?[mv.first,mv.first+1]:[mv.first],m=mv.molad;
+    h+=`<div class="zcard"><div class="k">Chabbat Mevarekhim</div><h3>Roch ’Hodech ${esc(mv.fr)}</h3><p>${days.map(d=>ZDL.format(zD(d))).join(' et ')}</p><p class="note">Molad : ${ZWL.format(zD(m.dn))} ${m.h} h ${m.min} min et ${m.ch} ’halakim (heure de Jérusalem).</p></div>`}
+  // hilloulot du jour
+  const hT=hillOn(dn),hN=hillOn(dn+1).filter(s=>!hT.includes(s));
+  if(hT.length||hN.length){
+    h+=`<h3 class="sh3">Hilloulot</h3>`;
+    if(hT.length)h+=`<p class="note">Aujourd’hui, ${esc(hd.dm)}</p>${zHillRows(hT,true)}`;
+    if(hN.length)h+=`<p class="note">Ce soir commence le ${esc(zHd(dn+1).dm)}</p>${zHillRows(hN,true)}`;
+  }
+  h+=`<div class="links zacts"><button class="btn pri" data-sheet="zchab">${IC.bell}Rappel Chabbat</button><button class="btn" data-do="zm-share">${IC2.share}Partager les horaires</button><button class="btn" data-sheet="zreg">${IC2.gear}Réglages</button></div>`;
+  h+=`<p class="note">Méthode « ${esc(me.n)} » : ${esc(me.d)} Allumage ${cm} minutes avant le coucher du soleil. ${il?'Fêtes et paracha d’Israël.':'Fêtes et paracha de la diaspora.'} Horaires calculés au niveau de la mer : garde quelques minutes de marge.</p>`;
+  return h;
+}
+function zMonthHTML(P,today){
+  const il=zIl(P),mk=zMeth(),cm=zCm(P),f=ms=>zt(ms,P.tz);
+  if(!zMon){const c=ZM.civil(zdn);zMon={y:c.y,m:c.m}}
+  const first=ZM.dnOf(zMon.y,zMon.m,1),nd=new Date(Date.UTC(zMon.y,zMon.m,0)).getUTCDate(),last=first+nd-1,off=ZM.dow(first),a=zHd(first),b=zHd(last);
+  const heR=a.k==b.k?ZM.MFR[a.k]+' '+a.h.y:ZM.MFR[a.k]+(a.h.y!=b.h.y?' '+a.h.y:'')+' – '+ZM.MFR[b.k]+' '+b.h.y;
+  let h=zPlaceBar(P);
+  h+=`<div class="znav"><button data-do="zm-m" data-v="-1" aria-label="Mois précédent">‹</button><div class="zdt"><b>${ZMY.format(zD(first))}</b><span>${esc(heR)}</span></div><button data-do="zm-m" data-v="1" aria-label="Mois suivant">›</button></div>`;
+  h+=`<div class="zmg">${['dim','lun','mar','mer','jeu','ven','sam'].map(x=>`<span class="wd">${x}</span>`).join('')}`;
+  for(let i=0;i<off;i++)h+='<span></span>';
+  const evl=[];
+  for(let d=first;d<=last;d++){
+    const e=ZM.events(d,il),hh=ZM.toH(d),w=ZM.dow(d),k=e.find(x=>x.t!='erev');
+    const cls=[w==6?'sa':'',e.some(x=>x.t=='yt'||x.t=='F')?'yt':e.some(x=>x.t=='f'||x.t=='f2')?'fa':k?'ev':'',d==today?'now':''].filter(Boolean).join(' ');
+    const hs=hh.d==1?ZM.gem(1)+' '+ZM.MHE[ZM.mKey(hh.y,hh.m)]:ZM.gem(hh.d);
+    h+=`<button data-do="zm-go" data-v="${d}" class="${cls}" aria-pressed="${d==zdn}" aria-label="${ZDL.format(zD(d))}${k?', '+esc(k.n):''}"><b>${ZM.civil(d).d}</b><span class="he" lang="he">${hs}</span>${k?`<small>${esc(k.n.replace(FAMRE,'').replace('Roch ’Hodech','R. ’Hodech'))}</small>`:''}</button>`;
+    if(e.some(x=>x.t!='erev'))evl.push([d,e.filter(x=>x.t!='erev')]);
+  }
+  h+='</div>';
+  let sh='';
+  for(let s=first+(6-off);s<=last;s+=7){const z=zShab(s,P,il,mk,cm),nm=ZM.shabbatName(s,il);
+    sh+=`<div class="row"><div class="day"><b>${ZM.civil(s).d}</b><small>sam.</small></div><div class="txt" data-do="zm-go" data-v="${s}"><b>${esc(z.title)}</b><small>${esc([zHd(s).dm,...nm].join(' · '))}</small></div><div class="rt zrt"><b>${f(z.cand)}</b><small>fin ${f(z.sortie)}</small></div></div>`}
+  h+=`<h3 class="sh3">Chabbatot du mois</h3><p class="note">Allumage le vendredi et fin du Chabbat le samedi, à ${esc(P.n)}.</p><div class="hl">${sh}</div>`;
+  if(evl.length)h+=`<h3 class="sh3">Fêtes et jours particuliers</h3><div class="hl">${evl.map(([d,e])=>`<div class="row"><div class="day"><b>${ZM.civil(d).d}</b><small>${ZWD.format(zD(d)).replace('.','')}</small></div><div class="txt" data-do="zm-go" data-v="${d}"><b>${esc(e.map(x=>x.n).join(' · '))}</b><small>${esc(zHd(d).dm)} · <bdi lang="he">${esc(e[0].he)}</bdi></small></div><span></span></div>`).join('')}</div>`;
+  return h;
+}
+function zGroups(from,to,il,all){
+  const out=[],open={};
+  for(let d=from;d<=to;d++)for(const e of ZM.events(d,il)){
+    if(e.t=='erev')continue;
+    if(!all&&(e.t=='rh'||e.t=='mod'||e.t=='f2'||/Katan|Chouchan|Chéni|Tou BeAv/.test(e.n)))continue;
+    const fam=e.n.replace(FAMRE,'');let g=open[fam];
+    if(g&&g.b==d-1){g.b=d;g.t.add(e.t)}else{g={fam,a:d,b:d,he:e.he,t:new Set([e.t])};open[fam]=g;out.push(g)}
+  }
+  return out;
+}
+function zFetesHTML(P,today){
+  const il=zIl(P),mk=zMeth(),cm=zCm(P),f=ms=>zt(ms,P.tz),G=zGroups(today,today+384,il,zFAll);
+  let h=zPlaceBar(P)+`<div class="seg" style="margin-bottom:6px"><button data-do="zm-fall" data-v="0" aria-pressed="${!zFAll}">Les principales</button><button data-do="zm-fall" data-v="1" aria-pressed="${zFAll}">Toutes, avec Roch ’Hodech</button></div>
+  <p class="note">Les douze prochains mois, ${il?'selon le calendrier d’Israël':'selon le calendrier de la diaspora'}, avec les horaires de ${esc(P.n)}.</p>`;
+  let cur='';
+  for(const g of G){
+    const m=ZMY.format(zD(g.a));if(m!=cur){h+=(cur?'</div>':'')+`<div class="mon">${m}</div><div class="hl">`;cur=m}
+    const ha=zHd(g.a),hb=zHd(g.b),range=g.a==g.b?ZDL.format(zD(g.a)):'du '+ZDM.format(zD(g.a))+' au '+ZDM.format(zD(g.b));
+    const hr=g.a==g.b?ha.dm:ha.k==hb.k?ha.h.d+'–'+hb.h.d+' '+ZM.MFR[ha.k]:ha.dm+' – '+hb.dm;
+    let tm='';
+    if(g.t.has('yt')||g.t.has('F')){let r=g.a;while(r<=g.b&&!ZM.rest(r,il))r++;let e=r;while(ZM.rest(e+1,il))e++;
+      const Te=zT(r-1,P,mk),Tl=zT(e,P,mk);if(!Te.polar&&!Tl.polar)tm=`<div class="rt zrt"><b>${f(zr('c',Te.shkia-cm*6e4))}</b><small>fin ${f(zr('sortie',Tl.sortie))}</small></div>`}
+    else if(g.t.has('f')||g.t.has('f2')){const T=zT(g.a,P,mk);if(!T.polar)tm=`<div class="rt zrt"><b>${f(zr('alot',T.alot))}</b><small>fin ${f(zr('tzeit',T.tzeit))}</small></div>`}
+    h+=`<div class="row"><div class="day"><b>${ZM.civil(g.a).d}</b><small>${ZWD.format(zD(g.a)).replace('.','')}</small></div><div class="txt" data-do="zm-go" data-v="${g.a}"><b>${esc(g.fam)}</b><small>${esc(range)} · ${esc(hr)} · <bdi lang="he">${esc(g.he)}</bdi></small></div>${tm||'<span></span>'}</div>`;
+  }
+  if(cur)h+='</div>';
+  h+=`<p class="note">À droite : l’allumage des bougies la veille et la fin de la fête, ou le début et la fin du jeûne.</p>`;
+  return h;
+}
+function zGo(dn){if(!isFinite(dn))return;zdn=dn;zHAll=false;zFollow=dn==ZM.todayIn(zPlace().tz);if(cv=='mois'){const c=ZM.civil(dn);zMon={y:c.y,m:c.m}}renderCal()}
+function zSetPlace(){ZTC.clear();zFollow=true;zMon=null;renderCal();renderHome()}
+/* feuilles du calendrier */
+Object.assign(SHEETS,{zlieu:'Lieu des horaires',zreg:'Réglages des horaires',zchab:'Rappel Chabbat'});
+function zCityList(){
+  const q=zNorm(zQ),B=zBase(),g=new Map();
+  for(const c of ZC){if(q&&!zNorm(c[0]+' '+c[1]).includes(q))continue;if(!g.has(c[1]))g.set(c[1],[]);g.get(c[1]).push(c)}
+  if(!g.size)return '<p class="empty">Aucune ville trouvée. Utilise ta position.</p>';
+  return [...g].map(([k,l])=>`<div class="zcg">${esc(k)}</div><div class="zcl">${l.map(c=>`<button data-do="zm-city" data-v="${esc(c[0])}" aria-pressed="${B.k=='c'&&!B.auto&&B.n==c[0]}">${esc(c[0])}</button>`).join('')}</div>`).join('');
+}
+function zLieuHTML(){
+  const B=zBase(),s=zTmp&&BY[zTmp];
+  return `<p class="lead">Les horaires changent d’une ville à l’autre. Choisis où tu es.</p>
+  ${s?`<div class="zban"><span>En ce moment : au tombeau de ${esc(short(s.n))}.</span><button data-do="zm-untmp">Revenir à ${esc(B.n)}</button></div>`:''}
+  <div class="links"><button class="btn pri" data-do="zm-gps"${geoBusy?' disabled':''}>${IC.loc}${geoBusy?'Recherche de ta position…':'Utiliser ma position'}</button></div>
+  ${geoErr&&!geoBusy?`<p class="note">${esc(geoErr)}</p>`:''}
+  ${B.k=='g'?`<p class="note">Lieu actuel : ta position${B.sub?', '+esc(B.sub):''}. Touche le bouton pour la mettre à jour.</p>`:''}
+  <label class="l" for="zl-q" style="margin-top:18px">Ou choisis une ville</label>
+  <input id="zl-q" class="pin2" type="search" placeholder="Paris, Casablanca, Jérusalem…" value="${esc(zQ)}" autocomplete="off">
+  <div id="zl-list">${zCityList()}</div>`;
+}
+function zRegHTML(){
+  const mk=zMeth(),c=String(lsGet(ZCK,'auto')),i=lsGet(ZIK,'auto'),B=zBase(),nu=lsGet(NUK,'sf');
+  return `<p class="lead">Les horaires se calculent sur ton téléphone, même sans réseau. Si ta communauté suit un autre calendrier, règle-les ici.</p>
+  <label class="l">Méthode de calcul</label>
+  <div class="seg">${Object.entries(ZM.METH).map(([k,m])=>`<button data-do="zm-meth" data-v="${k}" aria-pressed="${mk==k}">${esc(m.n.replace(/ \(.*\)/,''))}</button>`).join('')}</div>
+  <p class="note"><b>${esc(ZM.METH[mk].n)}</b> : ${esc(ZM.METH[mk].d)}</p>
+  <label class="l" for="zm-cand" style="margin-top:18px">Allumage des bougies</label>
+  <select class="sel" id="zm-cand">${[['auto','Selon la ville ('+B.cm+' min à '+B.n+')'],...[15,18,20,22,25,30,40].map(v=>[String(v),v+' minutes avant le coucher du soleil'])].map(([v,l])=>`<option value="${v}"${c==v?' selected':''}>${esc(l)}</option>`).join('')}</select>
+  <p class="note">Selon la ville : 40 minutes à Jérusalem, 30 à Haïfa, 20 à Petah Tikva, 18 ailleurs.</p>
+  <label class="l" style="margin-top:18px">Fêtes et paracha</label>
+  <div class="seg"><button data-do="zm-il" data-v="auto" aria-pressed="${i=='auto'}">Selon le lieu</button><button data-do="zm-il" data-v="il" aria-pressed="${i=='il'}">Israël</button><button data-do="zm-il" data-v="dia" aria-pressed="${i=='dia'}">Diaspora</button></div>
+  <label class="l" style="margin-top:18px">Compte du Omer</label>
+  <div class="seg"><button data-do="zm-nus" data-v="sf" aria-pressed="${nu!='ak'}">Séfarade</button><button data-do="zm-nus" data-v="ak" aria-pressed="${nu=='ak'}">Achkénaze</button></div>
+  <div class="links" style="margin-top:20px"><button class="btn" data-sheet="zlieu">${IC.loc}Lieu : ${esc(B.n)}</button><button class="btn" data-sheet="zchab">${IC.bell}Rappel Chabbat</button></div>
+  <p class="note">Les horaires sont calculés au niveau de la mer. Le relief et l’altitude peuvent les décaler de quelques minutes : garde une marge, surtout pour l’allumage et la fin du Chabbat. En cas de doute, suis le calendrier de ta communauté.</p>`;
+}
+// blocs de jours chômés (Chabbat et fêtes) qui commencent dans les six prochains mois
+function zBlocks(P,il,from,days){
+  const out=[];
+  for(let d=from;d<from+days;d++){if(!ZM.rest(d,il)||ZM.rest(d-1,il))continue;let e=d;while(ZM.rest(e+1,il))e++;out.push([d,e]);d=e}
+  return out;
+}
+function zBlockName(a,b,il){
+  const fam=[];let sh=false;
+  for(let d=a;d<=b;d++){if(ZM.dow(d)==6)sh=true;const n=zYTn(d,il);if(n&&!fam.includes(n))fam.push(n)}
+  if(!fam.length){const p=ZM.parasha(b,il);return 'Chabbat'+(p&&!p.chag?' '+p.n:'')}
+  return (sh?'Chabbat · ':'')+fam.join(' · ');
+}
+function zICS(){
+  const P=zPlace(),il=zIl(P),mk=zMeth(),cm=zCm(P),tz=P.tz,al=+lsGet(ZAK,30)||30,u=siteURL(),t0=ZM.todayIn(tz);
+  const utc=ms=>new Date(ms).toISOString().replace(/[-:]/g,'').replace(/\.\d+/,''),stamp=utc(Date.now()),f=ms=>zt(ms,tz);
+  const slug=zNorm(P.n).replace(/[^a-z0-9]+/g,'-');
+  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Tsadikim//Chabbat//FR','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:'+icsEsc('Chabbat et fêtes · '+P.n)];
+  let n=0;
+  for(const [a,b] of zBlocks(P,il,t0+1,183)){
+    const Te=zT(a-1,P,mk),Tl=zT(b,P,mk);if(Te.polar||Tl.polar)continue;
+    const st=zr('c',Te.shkia-cm*6e4),en=zr('sortie',Tl.sortie),nm=zBlockName(a,b,il),lines=['Allumage des bougies '+ZWL.format(zD(a-1))+' '+ZDM.format(zD(a-1))+' à '+f(st)+'.'];
+    for(let d=a;d<b;d++){const si=ZM.shabbatInfo(d,il),T=zT(d,P,mk);if(si.cl&&!T.polar)lines.push('Allumage '+ZWL.format(zD(d))+' soir : '+(si.cl=='avant'?'à '+f(zr('c',T.shkia-cm*6e4)):'après '+f(zr('sortie',T.sortie)))+'.')}
+    lines.push('Fin '+ZWL.format(zD(b))+' à '+f(en)+', Rabbénou Tam '+f(zr('rt',Tl.rt))+'.','Horaires de '+P.n+', méthode « '+ZM.METH[mk].n+' ».');
+    if(u)lines.push(u+'#hilloulot');
+    L.push('BEGIN:VEVENT','UID:chabbat-'+zYmd(a).replace(/-/g,'')+'-'+slug+'@tsadikim','DTSTAMP:'+stamp,'DTSTART:'+utc(st),'DTEND:'+utc(en),'SUMMARY:'+icsEsc(nm+' · '+f(st)),
+      'DESCRIPTION:'+icsEsc(lines.join('\n')),'LOCATION:'+icsEsc(P.n),'TRANSP:OPAQUE','BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+icsEsc('Allumage des bougies à '+f(st)),'TRIGGER:-PT'+al+'M','END:VALARM','END:VEVENT');
+    n++;
+  }
+  L.push('END:VCALENDAR');return{t:L.map(icsFold).join('\r\n')+'\r\n',n,name:'chabbat-'+slug+'.ics'};
+}
+function zChabHTML(){
+  const P=zPlace(),al=+lsGet(ZAK,30)||30,mk=zMeth(),cm=zCm(P),n=zBlocks(P,zIl(P),ZM.todayIn(P.tz)+1,183).length;
+  return `<p class="lead">Ajoute à ton calendrier l’allumage des bougies et la fin du Chabbat et des fêtes à <b>${esc(P.n)}</b>, pour les six prochains mois, avec une alerte avant l’allumage.</p>
+  <label class="l">Alerte avant l’allumage</label>
+  <div class="seg">${[15,30,60,120].map(v=>`<button data-do="zm-al" data-v="${v}" aria-pressed="${al==v}">${v<60?v+' min':v/60+' h'}</button>`).join('')}</div>
+  <div class="links" style="margin-top:16px"><button class="btn pri" data-do="zm-ics">${IC.bell}Ajouter à mon calendrier</button>${canShareFiles()?'<button class="btn" data-do="zm-ics-share">Partager le fichier</button>':''}</div>
+  <p class="note">${n} Chabbatot et fêtes. Méthode « ${esc(ZM.METH[mk].n)} », allumage ${cm} minutes avant le coucher du soleil. Si tu changes de ville, refais le fichier depuis ici.</p>
+  <div class="links" style="margin-top:12px"><button class="btn" data-sheet="zlieu">${IC.loc}Changer de lieu</button></div>`;
+}
+const ZSH={zlieu:zLieuHTML,zreg:zRegHTML,zchab:zChabHTML};
+// carte « horaires » de l'accueil
+function zHomeHTML(){
+  try{
+    if(!ZM)return '';
+    const P=zBase(),mk=zMeth(),il=zIl(P),cm=zCm(P),today=ZM.todayIn(P.tz),T=zT(today,P,mk),now=Date.now(),w=ZM.dow(today),f=ms=>zt(ms,P.tz);
+    if(T.polar)return '';
+    let nx=null;for(const z of ZK){const v=zr(z[0],T[z[0]]);if(v!=null&&v>now){nx=[z,v];break}}
+    const si=ZM.shabbatInfo(today,il);let line;
+    if(si.cl=='avant'&&w!=5)line='Ce soir'+(zYTn(today+1,il)?', '+zYTn(today+1,il):'')+' : allumage '+f(zr('c',T.shkia-cm*6e4));
+    else{let sb=zShab(today,P,il,mk,cm);if(w==6&&sb.sortie!=null&&now>sb.sortie)sb=zShab(today+1,P,il,mk,cm);line=sb.title+' : ven. '+f(sb.cand)+' – sam. '+f(sb.sortie)}
+    const hd=zHd(today);
+    return `<button class="zhome" id="zhome" data-tab="hilloulot" data-cv="jour">${IC2.sun}<span><span class="k">Horaires · ${esc(P.n)} · ${esc(hd.dm)}</span><b>${nx?esc(nx[0][1])+' à '+f(nx[1]):'Les horaires du jour'}</b><small>${esc(line)}</small></span><span class="go" aria-hidden="true">›</span></button>`;
+  }catch(e){return ''}
+}
+async function zShare(){
+  const P=zPlace(),mk=zMeth(),il=zIl(P),cm=zCm(P),T=zT(zdn,P,mk),hd=zHd(zdn),f=ms=>zt(ms,P.tz);if(T.polar)return;
+  const sb=zShab(zdn,P,il,mk,cm),u=siteURL();
+  const text=[`Horaires du ${ZDF.format(zD(zdn))} à ${P.n}`,`${hd.fr} · ${hd.he}`,'',...ZK.map(([k,l,s])=>`${f(zr(k,T[k]))}  ${l}${s&&l!='Minuit'?' ('+s+')':''}`),'',`${sb.title} : allumage ${f(sb.cand)}, fin ${f(sb.sortie)}`,'',`Méthode « ${ZM.METH[mk].n} » · appli Tsadikim${u?' · '+u:''}`].join('\n');
+  try{if(navigator.share){await navigator.share({text});return}}catch(e){if(e&&e.name=='AbortError')return}
+  try{await navigator.clipboard.writeText(text);toast('Horaires copiés : colle-les où tu veux')}catch(e){toast('Partage impossible ici')}
+}
+function zGps(){
+  locate(()=>{if(!ME)return;const n=zNear(ME.lat,ME.lng);
+    lsSet(ZLK,{k:'g',lat:Math.round(ME.lat*1e4)/1e4,lng:Math.round(ME.lng*1e4)/1e4,tz:MYTZ||'UTC',near:n.d<40?n.c[0]:''});
+    zTmp=null;if(sheetK=='zlieu')closeSheet();zSetPlace();toast('Horaires calculés pour ta position')});
+}
+document.addEventListener('click',async e=>{
+  if(e.target.id=='zj-date'&&!matchMedia('(pointer:coarse)').matches){try{e.target.showPicker()}catch(x){}return}
+  const a=e.target.closest('[data-do^="zm-"]');if(!a)return;
+  const k=a.getAttribute('data-do'),v=a.getAttribute('data-v');
+  if(k=='zm-cv'){cv=v;zMon=null;renderCal();if(cv=='hill')renderHill();$('#v-hilloulot').scrollTop=0}
+  else if(k=='zm-d')zGo(zdn+(+v));
+  else if(k=='zm-go'){const was=cv;cv='jour';zGo(+v);if(was!='jour')$('#v-hilloulot').scrollTop=0}
+  else if(k=='zm-today'){zFollow=true;zHAll=false;renderCal()}
+  else if(k=='zm-m'){if(!zMon){const c=ZM.civil(zdn);zMon={y:c.y,m:c.m}}const m=zMon.m-1+(+v);zMon={y:zMon.y+Math.floor(m/12),m:((m%12)+12)%12+1};renderCal()}
+  else if(k=='zm-meth'){lsSet(ZMK,v);ZTC.clear();renderSheet();renderCal();renderHome()}
+  else if(k=='zm-il'){lsSet(ZIK,v);renderSheet();renderCal();renderHome()}
+  else if(k=='zm-nus'){lsSet(NUK,v);renderSheet();renderCal()}
+  else if(k=='zm-city'){zTmp=null;zQ='';lsSet(ZLK,{k:'c',n:v});if(sheetK=='zlieu')closeSheet();zSetPlace();toast('Horaires de '+v)}
+  else if(k=='zm-gps')zGps();
+  else if(k=='zm-untmp'){zTmp=null;if(sheetK=='zlieu')closeSheet();zSetPlace()}
+  else if(k=='zm-site'){const id=a.getAttribute('data-id');if(!BY[id])return;zTmp=id;cv='jour';zFollow=true;zHAll=false;ZTC.clear();
+    if(openId){openId=null;$('#fiche').hidden=true;stopMusic()}setTab('hilloulot');$('#v-hilloulot').scrollTop=0;if(location.hash!='#hilloulot')location.hash='hilloulot'}
+  else if(k=='zm-al'){lsSet(ZAK,+v);renderSheet()}
+  else if(k=='zm-ics'){const r=zICS();if(inHost){hostSave(r.name,r.t).then(ok=>{if(ok)toast('Calendrier prêt : ouvre le fichier pour l’ajouter')});return}download(r.name,r.t,'text/calendar');toast('Calendrier prêt : ouvre le fichier pour l’ajouter')}
+  else if(k=='zm-ics-share'){const r=zICS(),ok=await shareFile(r.name,r.t,'text/calendar','Chabbat et fêtes');if(!ok)toast('Partage impossible ici')}
+  else if(k=='zm-share')zShare();
+  else if(k=='zm-hall'){zHAll=true;renderCal()}
+  else if(k=='zm-fall'){zFAll=v=='1';renderCal()}
+});
+document.addEventListener('change',e=>{
+  const t=e.target;
+  if(t.id=='zj-date'){const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(t.value);if(m)zGo(ZM.dnOf(+m[1],+m[2],+m[3]))}
+  else if(t.id=='zm-cand'){lsSet(ZCK,t.value);renderCal();renderHome();renderSheet()}
+});
+document.addEventListener('input',e=>{if(e.target.id=='zl-q'){zQ=e.target.value;const l=$('#zl-list');if(l)l.innerHTML=zCityList()}});
+// les horaires avancent avec l'heure
+setInterval(()=>{if(document.hidden||!ZM)return;if(tab=='hilloulot'&&cv=='jour'&&zFollow&&!sheetK)renderCal();if(tab=='accueil'){const z=$('#zhome');if(z)z.outerHTML=zHomeHTML()}},6e4);
+document.addEventListener('visibilitychange',()=>{if(document.hidden||!ZM)return;if(tab=='hilloulot')renderCal();if(tab=='accueil'){const z=$('#zhome');if(z)z.outerHTML=zHomeHTML()}});
 
 /* clics des nouveautés 2 */
 document.addEventListener('click',async e=>{
