@@ -305,6 +305,7 @@ blockquote{margin:0;padding:16px 18px;border-radius:18px;background:var(--gold-s
 .photo{margin:0 0 20px;border-radius:22px;overflow:hidden;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
 .photo img{display:block;width:100%;height:auto;max-height:340px;object-fit:cover;background:var(--soft)}
 .photo.portrait img{object-position:center 20%}
+.photo.oeuvre img{object-fit:contain}
 .photo figcaption{font-size:12.5px;color:var(--mute);padding:9px 14px 11px;line-height:1.45}
 .photo figcaption b{color:var(--ink)}
 .photo figcaption a{color:inherit;text-decoration:underline;text-underline-offset:2px}
@@ -956,7 +957,7 @@ function bioOf(s){
   if(s.b)return s.b;
   return `${s.t}${s.y?' ('+s.y+')':''}. Repose à ${place(s)}.`;
 }
-const PHK={tombe:'La tombe',tombeau:'Le tombeau',portrait:'Portrait'};
+const PHK={tombe:'La tombe',tombeau:'Le tombeau',portrait:'Portrait',cimetiere:'Le cimetière',lieu:'Le lieu',oeuvre:'Son œuvre'};
 addEventListener('error',e=>{const t=e.target;if(t&&t.tagName=='IMG'&&t.closest('.photo'))t.closest('.photo').hidden=true},true);
 // Si les photos distantes ne peuvent pas s'afficher ici (hors ligne, page intégrée), le filtre « Avec photo » disparaît.
 function probePhoto(){
