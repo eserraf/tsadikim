@@ -287,6 +287,10 @@ label.l{font-size:13.5px;font-weight:700;color:var(--mute);display:block;margin-
 .fsec .lab{font-size:13.5px;color:var(--mute);font-weight:600;margin-top:8px}
 blockquote{margin:0;padding:16px 18px;border-radius:18px;background:var(--gold-soft);font:500 18px/1.6 var(--he)}
 .links{display:flex;flex-wrap:wrap;gap:8px}
+.prec{display:flex;flex-direction:column;gap:2px;padding:10px 14px;margin-bottom:10px;border-radius:14px;background:var(--soft);border-left:4px solid var(--mute);font-size:13.5px;line-height:1.5}
+.prec b{font-size:14px}.prec span{color:var(--mute)}
+.prec.ok{border-left-color:#2e8b57}.prec.cem{border-left-color:var(--gold)}.prec.town{border-left-color:#c0392b}
+.coords{font-variant-numeric:tabular-nums;user-select:all}
 .srcs a{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:46px;padding:0 4px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:650;font-size:15.5px}
 .srcs a svg{width:16px;height:16px;flex:none;stroke:var(--mute)}
 .fhead{padding-bottom:0}
@@ -464,7 +468,7 @@ const fmt=n=>n.toLocaleString('fr');
 
 /* ---------- tables ---------- */
 const REG={galilee:'Galilée et Carmel',jerusalem:'Jérusalem et Judée',israel:'Centre et sud d’Israël',maghreb:'Maroc et Maghreb',europe:'Europe',orient:'Orient et Asie',amerique:'Amériques'};
-const REG_D={galilee:'Méron, Safed, Tibériade',jerusalem:'Mont des Oliviers, Hébron',israel:'Bnei Brak, Netivot',maghreb:'Fès, Ouezzane, Tinghir',europe:'Ouman, Prague, Lizensk',orient:'Bagdad, Le Caire, Iran',amerique:'New York, Montréal'};
+const REG_D={galilee:'Méron, Safed, Tibériade',jerusalem:'Mont des Oliviers, Hébron',israel:'Bnei Brak, Netivot',maghreb:'Fès, Marrakech, Djerba',europe:'Ouman, Prague, Lizensk',orient:'Bagdad, Le Caire, Iran',amerique:'New York, Montréal'};
 const REG_ORDER=['galilee','jerusalem','israel','maghreb','europe','orient','amerique'];
 const VIEWS=[['monde','Monde',null],['israel','Israël',['galilee','jerusalem','israel']],['galilee','Galilée',['galilee']],['jerusalem','Jérusalem',['jerusalem']],['maghreb','Maghreb',['maghreb']],['europe','Europe',['europe']],['orient','Orient',['orient']],['amerique','Amériques',['amerique']]];
 const FILTERS=[['all','Tous'],['todo','À visiter'],['done','Visités'],['wish','Souhaits'],['music','En musique']];
@@ -477,6 +481,13 @@ const PARCOURS=[
  {id:'jerusalem',n:'Jérusalem, ville des justes',d:'Du mont Sion au mont des Oliviers et au mont des Répits.',ids:['kever-david','shmuel','shimon-hatsadik','or-hahaim','rav-kook','rashash','hida','rav-ovadia','rav-eliyahou','rav-elyashiv','rav-feinstein','rav-auerbach']},
  {id:'avot',n:'Patriarches et prophètes',d:'Les tombeaux de la Bible, d’Hébron à la Perse.',ids:['machpela','rachel','kever-yossef','yehoshua','kalev','kever-david','shmuel','eliyahou-cave','yehezkel','ezra','nahum','daniel','esther']},
  {id:'maroc',n:'Les saints du Maroc',d:'Les grandes hilloulot du judaïsme marocain, au Maroc et en Israël.',ids:['haim-pinto','amram-ben-diwan','david-ou-moshe','solika','ben-attar-fes','ankaoua','baba-sali','yaakov-abuhatzeira','david-ben-baroukh','itshak-abehssera','yahia-assouline','or-hahaim']},
+ {id:'fes-sefrou',n:'Fès et Sefrou',d:'Le cimetière qui compte le plus de saints au Maroc, et la petite Jérusalem du Maroc.',ids:['solika','ben-attar-fes','q6119534','q16128983','ma-shlomo-ibn-danan','ma-ben-naim','ma-vidal-hatsarfati','ma-raphael-moshe-elbaz','ma-yehouda-elbaz','ma-amor-abitbol','ma-shaoul-abitbol']},
+ {id:'meknes',n:'Meknès et le Nord',d:'L’ange Raphaël, le poète David ben Hassine, et les saints de Tanger, Tétouan et Ouezzane.',ids:['ma-raphael-berdugo','ma-david-ben-hassine','ma-david-boussidan','ma-haim-messas','ma-yaakov-berdugo','amram-ben-diwan','ma-ben-walid','ma-mordekhai-bengio','ma-yehouda-jabali']},
+ {id:'marrakech',n:'Marrakech et le Haut Atlas',d:'De la Miâara aux tombeaux des montagnes : Ourika, Aït Ourir, Moulay Ighi, Agouim.',ids:['q92387950','ma-pinhas-hacohen','ma-hanania-hacohen','ma-elazar-halevi','ma-habib-mizrahi','ma-shlomo-belhench','ma-moul-lma','ma-moulay-ighi','ma-haim-ben-diwan','ma-david-draa','david-ou-moshe']},
+ {id:'atlantique',n:'La côte atlantique',d:'De Salé à Essaouira : Rabat, Casablanca, Azemmour, El Jadida, Safi.',ids:['ankaoua','ma-eliezer-davila','ma-shalom-zaoui','ma-eliyahou-hacohen-casa','ma-haim-pinto-hakatan','ma-moul-ness','yahia-assouline','ma-ben-zmirou','ma-awrioual','ma-yahia-lakhdar','haim-pinto','ma-david-elkayam']},
+ {id:'tafilalet',n:'Le Tafilalet des Abehssera',d:'Rissani, Erfoud, Toulal et Boudnib, berceau de la famille du Baba Salé.',ids:['ma-messod-abehssera','ma-david-abehssera','ma-shmuel-abehssera','ma-eliyahou-abehssera','itshak-abehssera','ma-abba-abehssera','ma-yahia-lahlou','ma-aharon-abehssera']},
+ {id:'souss',n:'Souss, Drâa et Anti-Atlas',d:'Taroudant, Ifrane, Ouarzazate et la vallée du Drâa.',ids:['david-ben-baroukh','ma-baroukh-hacohen','ma-baba-dodo','ma-khalifa-ben-malka','ma-ifrane-martyrs','ma-abraham-wazana','ma-abraham-tourjman','ma-oulad-dayan','ma-david-ben-yamin']},
+ {id:'tunisie-algerie-libye',n:'Tunisie, Algérie et Libye',d:'La Ghriba de Djerba, Tunis, Testour, Tlemcen, Alger et Tripoli.',ids:['ghriba','q3128910','tn-fraji-chaouat','tn-maarabi','tn-shlomo-dana','q85991903','enkaoua-tlemcen','dz-rivash','dz-rashbats','ly-shimon-lavi']},
  {id:'hassidout',n:'La route hassidique',d:'Du Baal Chem Tov à l’Ohel de New York.',ids:['besht','maggid','zusha','nahman','berditchev','elimelekh','hoze-lublin','alter-rebbe','sanz','shmelke','ohel','rayats','satmar']},
  {id:'halakha',n:'Les maîtres de la halakha',d:'Ceux qui ont fixé la loi, du Rambam au Rav Ovadia.',ids:['rambam','beit-yossef','rema','maharal','hatam-sofer','gra','volozhin','hafets-haim','bnei-brak-hazon-ish','steipler','rav-feinstein','rav-auerbach','rav-elyashiv','rav-ovadia','ben-ish-hai']}
 ];
@@ -690,12 +701,16 @@ function bioOf(s){
   if(s.b)return s.b;
   return `${s.t}${s.y?' ('+s.y+')':''}. Repose à ${place(s)}.`;
 }
+function precHTML(s){
+  const [k,l,t]=!s.a?['ok','Position précise','Les coordonnées pointent sur le lieu lui-même.']:s.an?['town','Position approximative',s.an]:['cem','Position du cimetière','La tombe exacte est à chercher sur place : demande au gardien ou à la communauté.'];
+  return `<div class="prec ${k}"><b>${l}</b><span>${esc(t)}</span></div>`;
+}
 function renderFiche(id){
   const s=BY[id];if(!s)return;
   const r=rec(id),nh=nextHill(s),tomb=s.k!='lieu';
   const near=SITES.filter(o=>o.id!=id).map(o=>({o,d:dist(s,o)})).sort((a,b)=>a.d-b.d||rank(a.o,b.o)).slice(0,5);
   const gcal=nh?'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Hilloula : '+s.n)+'&dates='+key(nh.dt).replace(/-/g,'')+'/'+key(new Date(nh.dt.getFullYear(),nh.dt.getMonth(),nh.dt.getDate()+1)).replace(/-/g,'')+'&details='+encodeURIComponent(hDate(s)+' · '+place(s)):'';
-  const bioLab=s.v?'':s.b?(s.bl=='en'?'Résumé de Wikipédia en anglais, licence CC BY-SA 4.0.':'Résumé de Wikipédia, licence CC BY-SA 4.0.'):'Pas encore de biographie détaillée : les sources ci-dessous mènent aux articles de référence.';
+  const bioLab=s.v?'':s.b?(s.bl=='src'?'Fiche courte, rédigée d’après les sources ci-dessous.':s.bl=='en'?'Résumé de Wikipédia en anglais, licence CC BY-SA 4.0.':'Résumé de Wikipédia, licence CC BY-SA 4.0.'):'Pas encore de biographie détaillée : les sources ci-dessous mènent aux articles de référence.';
   $('#fhe').textContent=s.he;
   $('#fhead').innerHTML=`
   <h1>${esc(s.n)}</h1>
@@ -713,7 +728,7 @@ function renderFiche(id){
   ${s.q?`<div class="fsec"><h3>Citation et récit</h3><blockquote>${esc(s.q)}</blockquote></div>`:''}
   ${s.s?`<div class="fsec"><h3>Sur place</h3><p>${esc(s.s)}</p></div>`:''}
   ${tomb?`<div class="fsec"><h3>Coutumes au tombeau</h3><p>On récite des Tehilim, puis les versets du Psaume 119 qui forment le nom du tsadik et le mot <span class="he">נשמה</span>. En sortant du cimetière, on se lave les mains.</p></div>`:''}
-  <div class="fsec"><h3>Y aller</h3><div class="links"><a class="btn pri" href="https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lng}" target="_blank" rel="noopener">Google Maps</a><a class="btn" href="https://waze.com/ul?ll=${s.lat},${s.lng}&navigate=yes" target="_blank" rel="noopener">Waze</a></div>${s.an?`<p class="note">${esc(s.an)}</p>`:s.a?'<p class="note">Emplacement indicatif dans le cimetière : renseigne-toi sur place pour trouver la tombe.</p>':''}</div>
+  <div class="fsec"><h3>Y aller</h3>${precHTML(s)}<div class="links"><a class="btn pri" href="https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}" target="_blank" rel="noopener">Google Maps</a><a class="btn" href="https://waze.com/ul?ll=${s.lat},${s.lng}&navigate=yes" target="_blank" rel="noopener">Waze</a><a class="btn" href="https://maps.apple.com/?daddr=${s.lat},${s.lng}&dirflg=d" target="_blank" rel="noopener">Plans</a><button class="btn" data-act="copy" data-id="${esc(id)}" id="f-copy">Copier la position</button></div><p class="note coords">${s.lat.toFixed(5)}, ${s.lng.toFixed(5)}</p></div>
   <div class="fsec"><h3>Sources</h3><div class="srcs">${(s.src||[]).map(([l,u])=>/^https:\/\//.test(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}${EXT}</a>`:'').join('')}</div></div>
   <div class="fsec"><h3>À proximité</h3><div class="hl">${near.map(({o,d})=>`<div class="row">${chk(o.id)}<div class="txt" data-act="open" data-id="${esc(o.id)}"><b>${esc(o.n)}${o.v?SEAL:''}</b><small>${esc(o.p)}</small></div><span class="rt">${km(d)}</span></div>`).join('')}</div></div>`;
 }
@@ -924,6 +939,7 @@ document.addEventListener('click',e=>{
     if(act=='toggle'){e.stopPropagation();toggleVisit(id)}
     else if(act=='wish')toggleWish(id);
     else if(act=='open')openFiche(id);
+    else if(act=='copy'){const o=BY[id],t=o.lat.toFixed(5)+', '+o.lng.toFixed(5),done=()=>{a.textContent='Position copiée'};try{navigator.clipboard.writeText(t).then(done,()=>{a.textContent=t})}catch(_){a.textContent=t}}
     else if(act=='random')openFiche(randomSite().id);
     else if(act=='unsel'){sel=null;cluster=null;renderPreview();draw()}
     else if(act=='cmore'){cmore+=25;renderPreview()}
