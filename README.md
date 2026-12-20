@@ -10,6 +10,7 @@ Application web installable (PWA) pour découvrir les tombeaux de tsadikim et le
 - **Hilloulot** : calendrier des hilloulot des douze prochains mois, avec ajout à Google Agenda.
 - **Parcours** : niveaux, badges et huit parcours thématiques.
 - **Fiches** : vie, œuvres, citation, informations sur place, sources, itinéraire Google Maps ou Waze, carnet de visite personnel.
+- **Musique** : onze tsadikim ont leurs chansons (Itsik Chriqui et Benjamin Bouzaglo en priorité, puis d'autres chanteurs). Le lecteur Spotify en haut de la fiche lance la chanson à l'ouverture sur ordinateur ; sur téléphone, il faut toucher ▶. Sans compte Spotify connecté, le lecteur joue un extrait de 30 secondes. Le filtre « En musique » les regroupe sur la carte et dans Explorer.
 
 La progression est enregistrée dans le navigateur (localStorage). L'app fonctionne hors ligne après une première visite.
 
@@ -23,7 +24,8 @@ Pour tester en local : `python3 -m http.server` dans ce dossier, puis ouvrir htt
 
 ## Données et licences
 
-- `tsadikim.json` : 74 fiches rédigées et vérifiées à partir des sources citées dans chaque fiche, plus environ 970 lieux issus de [Wikidata](https://www.wikidata.org) (CC0). Les résumés biographiques de ces lieux viennent de Wikipédia et sont sous licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr) ; chaque fiche renvoie vers l'article source.
+- `tsadikim.json` : 77 fiches rédigées et vérifiées à partir des sources citées dans chaque fiche, plus environ 970 lieux issus de [Wikidata](https://www.wikidata.org) (CC0). Les résumés biographiques de ces lieux viennent de Wikipédia et sont sous licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr) ; chaque fiche renvoie vers l'article source.
+- Chansons : le champ `m` de `tsadikim.json` liste les morceaux (identifiant Spotify, titre, artiste). Ils sont joués par le lecteur officiel de Spotify et appartiennent à leurs artistes.
 - `world.json` : frontières issues de [Natural Earth](https://www.naturalearthdata.com) via world-atlas (domaine public).
 - Bibliothèques : [D3](https://d3js.org) et [topojson-client](https://github.com/topojson/topojson-client) (licence ISC), copiées dans `lib/` pour le mode hors ligne.
 
