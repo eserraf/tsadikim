@@ -2018,7 +2018,7 @@ function settingsHTML(){
   <div class="setp"><b>Rabbi Chimon bar Yohaï</b><span>Repose à Méron. Sa hilloula, Lag BaOmer, rassemble chaque année des centaines de milliers de personnes.</span></div>
   <h3 class="sh3">L’appli</h3>
   <div class="links"><button class="btn" data-sheet="zreg">${IC2.sun}Horaires et calendrier</button><button class="btn" data-sheet="installer">${IC2.phone}Installer l’appli</button><button class="btn" data-do="app-share">${IC2.share}Partager l’appli</button><button class="btn" data-sheet="sauvegarde">${IC.save}Sauvegarde</button><button class="btn" data-do="welcome">Revoir la présentation</button></div>
-  <p class="note">Tsadikim · version 10 · ${fmt(SITES.length)} lieux. Les mises à jour arrivent toutes seules.</p>`;
+  <p class="note">Tsadikim · version 11 · ${fmt(SITES.length)} lieux. Les mises à jour arrivent toutes seules.</p>`;
 }
 
 /* installation guidée */
@@ -2650,7 +2650,9 @@ function hkRe(){const z=$('#hkhome');if(z)z.outerHTML=hkHomeHTML();if(tab=='hill
 function hkYear(y){let a=HKY.get(y);if(a)return a;const r=ZM.rh(y),n=ZM.ylen(y);a=new Array(n).fill(null);
   for(const g of HK.s){const m=g.m=='Adar'?(ZM.leap(y)?13:12):HMN[g.m],st=m&&ZM.fromH(y,m,g.d);if(st==null)continue;
     g.h.forEach((x,i)=>{const j=st-r+i;if(j>=0&&j<n&&!a[j])a[j]=x})}
-  const G=HK.g,L=G.length;let k=0;for(let j=0;j<n;j++)a[j]=[a[j]||G[k++%L],G[k++%L]];
+  const G=HK.g,L=G.length,SC=HK.s.reduce((t,g)=>t+g.h.length,0);let k=0;
+  if(y>=5787)for(let i=5787;i<y;i++)k+=2*ZM.ylen(i)-SC;else for(let i=y;i<5787;i++)k-=2*ZM.ylen(i)-SC;
+  k=((k%L)+L)%L;for(let j=0;j<n;j++)a[j]=[a[j]||G[k++%L],G[k++%L]];
   HKY.set(y,a);return a}
 function hkOf(dn){if(!HK||!ZM){hkLoad();return null}const y=ZM.toH(dn).y;return hkYear(y)[dn-ZM.rh(y)]||null}
 function hkCard(dn,home){const x=hkOf(dn);if(!x)return '';

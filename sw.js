@@ -1,5 +1,5 @@
 // Tsadikim : fonctionne hors ligne une fois ouvert une première fois
-const V='tsadikim-v11';
+const V='tsadikim-v12';
 const IMG='tsadikim-img-v1';     // photos des fiches (Wikimedia Commons)
 const TL='tsadikim-tiles-v1';    // plan détaillé : style, polices, et tuiles des voyages préparés
 const KEEP=[V,IMG,TL];
