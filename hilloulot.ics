@@ -1,0 +1,5989 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tsadikim//Hilloulot//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grandes hilloulot
+X-WR-CALDESC:Les hilloulot des tsadikim les plus connus\, d’après l’ap
+ pli Tsadikim.
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:rashbi-20270525@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Hilloula · Rabbi Chimon bar Yohaï
+DESCRIPTION:18 Iyar · Lag BaOmer · Méron\, Israël. La hilloula commence
+  la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#rash
+ bi
+LOCATION:Méron\, Israël
+GEO:32.98088;35.44064
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Chimon bar Yohaï
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rashbi-20280514@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:Hilloula · Rabbi Chimon bar Yohaï
+DESCRIPTION:18 Iyar · Lag BaOmer · Méron\, Israël. La hilloula commence
+  la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#rash
+ bi
+LOCATION:Méron\, Israël
+GEO:32.98088;35.44064
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Chimon bar Yohaï
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yonatan-20270701@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Hilloula · Rabbi Yonathan ben Ouziel
+DESCRIPTION:26 Sivan · Amouka\, Israël. La hilloula commence la veille au
+  coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#yonatan
+LOCATION:Amouka\, Israël
+GEO:32.99808;35.52481
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yonathan ben Ouziel
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yonatan-20280620@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280620
+DTEND;VALUE=DATE:20280621
+SUMMARY:Hilloula · Rabbi Yonathan ben Ouziel
+DESCRIPTION:26 Sivan · Amouka\, Israël. La hilloula commence la veille au
+  coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#yonatan
+LOCATION:Amouka\, Israël
+GEO:32.99808;35.52481
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yonathan ben Ouziel
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rambam-20261230@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Hilloula · Rabbi Moché ben Maïmon
+DESCRIPTION:20 Tevet · Tibériade\, Israël. La hilloula commence la veill
+ e au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#rambam
+LOCATION:Tibériade\, Israël
+GEO:32.7887;35.5376
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Moché ben Maïmon
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rambam-20280119@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:Hilloula · Rabbi Moché ben Maïmon
+DESCRIPTION:20 Tevet · Tibériade\, Israël. La hilloula commence la veill
+ e au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#rambam
+LOCATION:Tibériade\, Israël
+GEO:32.7887;35.5376
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Moché ben Maïmon
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shelah-20270418@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Hilloula · Rabbi Yechaya HaLévi Horowitz
+DESCRIPTION:11 Nissan · Tibériade\, Israël. La hilloula commence la veil
+ le au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#shelah
+LOCATION:Tibériade\, Israël
+GEO:32.789;35.5371
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yechaya HaLévi Horowitz
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shelah-20280407@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280407
+DTEND;VALUE=DATE:20280408
+SUMMARY:Hilloula · Rabbi Yechaya HaLévi Horowitz
+DESCRIPTION:11 Nissan · Tibériade\, Israël. La hilloula commence la veil
+ le au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#shelah
+LOCATION:Tibériade\, Israël
+GEO:32.789;35.5371
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yechaya HaLévi Horowitz
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:meir-20270521@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Hilloula · Rabbi Meïr Baal HaNess
+DESCRIPTION:14 Iyar · Pessah Chéni · Tibériade\, Israël. La hilloula c
+ ommence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadiki
+ m/#meir
+LOCATION:Tibériade\, Israël
+GEO:32.76621;35.54982
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Meïr Baal HaNess
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:meir-20280510@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280510
+DTEND;VALUE=DATE:20280511
+SUMMARY:Hilloula · Rabbi Meïr Baal HaNess
+DESCRIPTION:14 Iyar · Pessah Chéni · Tibériade\, Israël. La hilloula c
+ ommence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadiki
+ m/#meir
+LOCATION:Tibériade\, Israël
+GEO:32.76621;35.54982
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Meïr Baal HaNess
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ramhal-20270602@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Hilloula · Rabbi Moché Haïm Luzzatto
+DESCRIPTION:26 Iyar · Tibériade\, Israël. La hilloula commence la veille
+  au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#ramhal
+LOCATION:Tibériade\, Israël
+GEO:32.788648;35.528592
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Moché Haïm Luzzatto
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ramhal-20280522@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280522
+DTEND;VALUE=DATE:20280523
+SUMMARY:Hilloula · Rabbi Moché Haïm Luzzatto
+DESCRIPTION:26 Iyar · Tibériade\, Israël. La hilloula commence la veille
+  au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#ramhal
+LOCATION:Tibériade\, Israël
+GEO:32.788648;35.528592
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Moché Haïm Luzzatto
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yehouda-hanassi-20271215@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Hilloula · Rabbi Yehouda HaNassi
+DESCRIPTION:15 Kislev · Beit Shéarim\, Israël. La hilloula commence la v
+ eille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#yehouda-h
+ anassi
+LOCATION:Beit Shéarim\, Israël
+GEO:32.7023;35.1277
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yehouda HaNassi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yehouda-hanassi-20281203@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281203
+DTEND;VALUE=DATE:20281204
+SUMMARY:Hilloula · Rabbi Yehouda HaNassi
+DESCRIPTION:15 Kislev · Beit Shéarim\, Israël. La hilloula commence la v
+ eille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#yehouda-h
+ anassi
+LOCATION:Beit Shéarim\, Israël
+GEO:32.7023;35.1277
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yehouda HaNassi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ari-20270808@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Hilloula · Rabbi Itshak Louria
+DESCRIPTION:5 Av · Safed\, Israël. La hilloula commence la veille au couc
+ her du soleil.\nhttps://eserraf.github.io/tsadikim/#ari
+LOCATION:Safed\, Israël
+GEO:32.9655;35.493
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Itshak Louria
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ari-20280728@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280728
+DTEND;VALUE=DATE:20280729
+SUMMARY:Hilloula · Rabbi Itshak Louria
+DESCRIPTION:5 Av · Safed\, Israël. La hilloula commence la veille au couc
+ her du soleil.\nhttps://eserraf.github.io/tsadikim/#ari
+LOCATION:Safed\, Israël
+GEO:32.9655;35.493
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Itshak Louria
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beit-yossef-20270420@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Hilloula · Rabbi Yossef Karo
+DESCRIPTION:13 Nissan · Safed\, Israël. La hilloula commence la veille au
+  coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#beit-yossef
+LOCATION:Safed\, Israël
+GEO:32.9661;35.4936
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yossef Karo
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beit-yossef-20280409@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280409
+DTEND;VALUE=DATE:20280410
+SUMMARY:Hilloula · Rabbi Yossef Karo
+DESCRIPTION:13 Nissan · Safed\, Israël. La hilloula commence la veille au
+  coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#beit-yossef
+LOCATION:Safed\, Israël
+GEO:32.9661;35.4936
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yossef Karo
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ramak-20270728@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Hilloula · Rabbi Moché Cordovero
+DESCRIPTION:23 Tamouz · Safed\, Israël. La hilloula commence la veille au
+  coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#ramak
+LOCATION:Safed\, Israël
+GEO:32.9652;35.4926
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Moché Cordovero
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ramak-20280717@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280717
+DTEND;VALUE=DATE:20280718
+SUMMARY:Hilloula · Rabbi Moché Cordovero
+DESCRIPTION:23 Tamouz · Safed\, Israël. La hilloula commence la veille au
+  coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#ramak
+LOCATION:Safed\, Israël
+GEO:32.9652;35.4926
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Moché Cordovero
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bnei-brak-hazon-ish-20271115@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Hilloula · Rabbi Avraham Yechaya Karelitz
+DESCRIPTION:15 Heshvan · Bnei Brak\, Israël. La hilloula commence la veil
+ le au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#bnei-brak-ha
+ zon-ish
+LOCATION:Bnei Brak\, Israël
+GEO:32.07242;34.83388
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Avraham Yechaya Karelitz
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bnei-brak-hazon-ish-20281104@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281104
+DTEND;VALUE=DATE:20281105
+SUMMARY:Hilloula · Rabbi Avraham Yechaya Karelitz
+DESCRIPTION:15 Heshvan · Bnei Brak\, Israël. La hilloula commence la veil
+ le au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#bnei-brak-ha
+ zon-ish
+LOCATION:Bnei Brak\, Israël
+GEO:32.07242;34.83388
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Avraham Yechaya Karelitz
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:steipler-20270826@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Hilloula · Rabbi Yaakov Israël Kanievsky
+DESCRIPTION:23 Av · Bnei Brak\, Israël. La hilloula commence la veille au
+  coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#steipler
+LOCATION:Bnei Brak\, Israël
+GEO:32.07236;34.83394
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yaakov Israël Kanievsky
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:steipler-20280815@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280815
+DTEND;VALUE=DATE:20280816
+SUMMARY:Hilloula · Rabbi Yaakov Israël Kanievsky
+DESCRIPTION:23 Av · Bnei Brak\, Israël. La hilloula commence la veille au
+  coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#steipler
+LOCATION:Bnei Brak\, Israël
+GEO:32.07236;34.83394
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yaakov Israël Kanievsky
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:baba-sali-20270112@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Hilloula · Rabbi Israël Abouhatseira
+DESCRIPTION:4 Chevat · Netivot\, Israël. La hilloula commence la veille a
+ u coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#baba-sali
+LOCATION:Netivot\, Israël
+GEO:31.43035;34.58551
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Israël Abouhatseira
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:baba-sali-20280201@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280201
+DTEND;VALUE=DATE:20280202
+SUMMARY:Hilloula · Rabbi Israël Abouhatseira
+DESCRIPTION:4 Chevat · Netivot\, Israël. La hilloula commence la veille a
+ u coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#baba-sali
+LOCATION:Netivot\, Israël
+GEO:31.43035;34.58551
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Israël Abouhatseira
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:haim-houri-20270601@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Hilloula · Rabbi Haïm Houri
+DESCRIPTION:25 Iyar · Beer-Sheva\, Israël. La hilloula commence la veille
+  au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#haim-houri
+LOCATION:Beer-Sheva\, Israël
+GEO:31.247;34.793
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Haïm Houri
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:haim-houri-20280521@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280521
+DTEND;VALUE=DATE:20280522
+SUMMARY:Hilloula · Rabbi Haïm Houri
+DESCRIPTION:25 Iyar · Beer-Sheva\, Israël. La hilloula commence la veille
+  au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#haim-houri
+LOCATION:Beer-Sheva\, Israël
+GEO:31.247;34.793
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Haïm Houri
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rachel-20271111@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Hilloula · Rachel Iménou
+DESCRIPTION:11 Heshvan · Bethléem\, Israël. La hilloula commence la veil
+ le au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#rachel
+LOCATION:Bethléem\, Israël
+GEO:31.7219;35.20306
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rachel Iménou
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rachel-20281031@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281031
+DTEND;VALUE=DATE:20281101
+SUMMARY:Hilloula · Rachel Iménou
+DESCRIPTION:11 Heshvan · Bethléem\, Israël. La hilloula commence la veil
+ le au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#rachel
+LOCATION:Bethléem\, Israël
+GEO:31.7219;35.20306
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rachel Iménou
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kever-david-20270611@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Hilloula · Tombeau du roi David
+DESCRIPTION:6 Sivan · Chavouot · Mont Sion\, Jérusalem\, Israël. La hil
+ loula commence la veille au coucher du soleil.\nhttps://eserraf.github.io/
+ tsadikim/#kever-david
+LOCATION:Mont Sion\, Jérusalem\, Israël
+GEO:31.77164;35.22901
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Tombeau du roi David
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kever-david-20280531@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280531
+DTEND;VALUE=DATE:20280601
+SUMMARY:Hilloula · Tombeau du roi David
+DESCRIPTION:6 Sivan · Chavouot · Mont Sion\, Jérusalem\, Israël. La hil
+ loula commence la veille au coucher du soleil.\nhttps://eserraf.github.io/
+ tsadikim/#kever-david
+LOCATION:Mont Sion\, Jérusalem\, Israël
+GEO:31.77164;35.22901
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Tombeau du roi David
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shmuel-20270604@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Hilloula · Le prophète Samuel
+DESCRIPTION:28 Iyar · Nabi Samouïl\, Israël. La hilloula commence la vei
+ lle au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#shmuel
+LOCATION:Nabi Samouïl\, Israël
+GEO:31.8333;35.1817
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Le prophète Samuel
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shmuel-20280524@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280524
+DTEND;VALUE=DATE:20280525
+SUMMARY:Hilloula · Le prophète Samuel
+DESCRIPTION:28 Iyar · Nabi Samouïl\, Israël. La hilloula commence la vei
+ lle au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#shmuel
+LOCATION:Nabi Samouïl\, Israël
+GEO:31.8333;35.1817
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Le prophète Samuel
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shimon-hatsadik-20270525@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Hilloula · Chimon HaTsadik
+DESCRIPTION:18 Iyar · Lag BaOmer · Jérusalem\, Israël. La hilloula comm
+ ence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#
+ shimon-hatsadik
+LOCATION:Jérusalem\, Israël
+GEO:31.791889;35.230949
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Chimon HaTsadik
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shimon-hatsadik-20280514@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:Hilloula · Chimon HaTsadik
+DESCRIPTION:18 Iyar · Lag BaOmer · Jérusalem\, Israël. La hilloula comm
+ ence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#
+ shimon-hatsadik
+LOCATION:Jérusalem\, Israël
+GEO:31.791889;35.230949
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Chimon HaTsadik
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:or-hahaim-20270720@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Hilloula · Rabbi Haïm Ben Attar
+DESCRIPTION:15 Tamouz · Mont des Oliviers\, Jérusalem\, Israël. La hillo
+ ula commence la veille au coucher du soleil.\nhttps://eserraf.github.io/ts
+ adikim/#or-hahaim
+LOCATION:Mont des Oliviers\, Jérusalem\, Israël
+GEO:31.778;35.2445
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Haïm Ben Attar
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:or-hahaim-20280709@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280709
+DTEND;VALUE=DATE:20280710
+SUMMARY:Hilloula · Rabbi Haïm Ben Attar
+DESCRIPTION:15 Tamouz · Mont des Oliviers\, Jérusalem\, Israël. La hillo
+ ula commence la veille au coucher du soleil.\nhttps://eserraf.github.io/ts
+ adikim/#or-hahaim
+LOCATION:Mont des Oliviers\, Jérusalem\, Israël
+GEO:31.778;35.2445
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Haïm Ben Attar
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rav-kook-20270905@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Hilloula · Rav Avraham Itshak HaCohen Kook
+DESCRIPTION:3 Eloul · Mont des Oliviers\, Jérusalem\, Israël. La hilloul
+ a commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsad
+ ikim/#rav-kook
+LOCATION:Mont des Oliviers\, Jérusalem\, Israël
+GEO:31.7774;35.2439
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rav Avraham Itshak HaCohen Kook
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rav-kook-20280825@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280825
+DTEND;VALUE=DATE:20280826
+SUMMARY:Hilloula · Rav Avraham Itshak HaCohen Kook
+DESCRIPTION:3 Eloul · Mont des Oliviers\, Jérusalem\, Israël. La hilloul
+ a commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsad
+ ikim/#rav-kook
+LOCATION:Mont des Oliviers\, Jérusalem\, Israël
+GEO:31.7774;35.2439
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rav Avraham Itshak HaCohen Kook
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rashash-20270118@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Hilloula · Rabbi Chalom Charabi
+DESCRIPTION:10 Chevat · Mont des Oliviers\, Jérusalem\, Israël. La hillo
+ ula commence la veille au coucher du soleil.\nhttps://eserraf.github.io/ts
+ adikim/#rashash
+LOCATION:Mont des Oliviers\, Jérusalem\, Israël
+GEO:31.7783;35.2448
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Chalom Charabi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rashash-20280207@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280207
+DTEND;VALUE=DATE:20280208
+SUMMARY:Hilloula · Rabbi Chalom Charabi
+DESCRIPTION:10 Chevat · Mont des Oliviers\, Jérusalem\, Israël. La hillo
+ ula commence la veille au coucher du soleil.\nhttps://eserraf.github.io/ts
+ adikim/#rashash
+LOCATION:Mont des Oliviers\, Jérusalem\, Israël
+GEO:31.7783;35.2448
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Chalom Charabi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hida-20270320@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Hilloula · Rabbi Haïm Yossef David Azoulaï
+DESCRIPTION:11 Adar · Har HaMenouhot\, Jérusalem\, Israël. La hilloula c
+ ommence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadiki
+ m/#hida
+LOCATION:Har HaMenouhot\, Jérusalem\, Israël
+GEO:31.79813;35.17773
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Haïm Yossef David Azoula
+ ï
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hida-20280309@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280309
+DTEND;VALUE=DATE:20280310
+SUMMARY:Hilloula · Rabbi Haïm Yossef David Azoulaï
+DESCRIPTION:11 Adar · Har HaMenouhot\, Jérusalem\, Israël. La hilloula c
+ ommence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadiki
+ m/#hida
+LOCATION:Har HaMenouhot\, Jérusalem\, Israël
+GEO:31.79813;35.17773
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Haïm Yossef David Azoula
+ ï
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rav-ovadia-20271103@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Hilloula · Rav Ovadia Yossef
+DESCRIPTION:3 Heshvan · Sanhédria\, Jérusalem\, Israël. La hilloula com
+ mence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/
+ #rav-ovadia
+LOCATION:Sanhédria\, Jérusalem\, Israël
+GEO:31.797;35.221
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rav Ovadia Yossef
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rav-ovadia-20281023@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281023
+DTEND;VALUE=DATE:20281024
+SUMMARY:Hilloula · Rav Ovadia Yossef
+DESCRIPTION:3 Heshvan · Sanhédria\, Jérusalem\, Israël. La hilloula com
+ mence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/
+ #rav-ovadia
+LOCATION:Sanhédria\, Jérusalem\, Israël
+GEO:31.797;35.221
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rav Ovadia Yossef
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rav-eliyahou-20270630@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Hilloula · Rav Mordekhaï Éliyahou
+DESCRIPTION:25 Sivan · Har HaMenouhot\, Jérusalem\, Israël. La hilloula 
+ commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadik
+ im/#rav-eliyahou
+LOCATION:Har HaMenouhot\, Jérusalem\, Israël
+GEO:31.79813;35.17773
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rav Mordekhaï Éliyahou
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rav-eliyahou-20280619@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280619
+DTEND;VALUE=DATE:20280620
+SUMMARY:Hilloula · Rav Mordekhaï Éliyahou
+DESCRIPTION:25 Sivan · Har HaMenouhot\, Jérusalem\, Israël. La hilloula 
+ commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadik
+ im/#rav-eliyahou
+LOCATION:Har HaMenouhot\, Jérusalem\, Israël
+GEO:31.79813;35.17773
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rav Mordekhaï Éliyahou
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rav-elyashiv-20270802@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Hilloula · Rav Yossef Chalom Elyachiv
+DESCRIPTION:28 Tamouz · Har HaMenouhot\, Jérusalem\, Israël. La hilloula
+  commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadi
+ kim/#rav-elyashiv
+LOCATION:Har HaMenouhot\, Jérusalem\, Israël
+GEO:31.79813;35.17773
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rav Yossef Chalom Elyachiv
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rav-elyashiv-20280722@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280722
+DTEND;VALUE=DATE:20280723
+SUMMARY:Hilloula · Rav Yossef Chalom Elyachiv
+DESCRIPTION:28 Tamouz · Har HaMenouhot\, Jérusalem\, Israël. La hilloula
+  commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadi
+ kim/#rav-elyashiv
+LOCATION:Har HaMenouhot\, Jérusalem\, Israël
+GEO:31.79813;35.17773
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rav Yossef Chalom Elyachiv
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rav-feinstein-20270322@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Hilloula · Rav Moché Feinstein
+DESCRIPTION:13 Adar · Har HaMenouhot\, Jérusalem\, Israël. La hilloula c
+ ommence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadiki
+ m/#rav-feinstein
+LOCATION:Har HaMenouhot\, Jérusalem\, Israël
+GEO:31.79813;35.17773
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rav Moché Feinstein
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rav-feinstein-20280311@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280311
+DTEND;VALUE=DATE:20280312
+SUMMARY:Hilloula · Rav Moché Feinstein
+DESCRIPTION:13 Adar · Har HaMenouhot\, Jérusalem\, Israël. La hilloula c
+ ommence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadiki
+ m/#rav-feinstein
+LOCATION:Har HaMenouhot\, Jérusalem\, Israël
+GEO:31.79813;35.17773
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rav Moché Feinstein
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rav-auerbach-20270329@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Hilloula · Rav Chlomo Zalman Auerbach
+DESCRIPTION:20 Adar · Har HaMenouhot\, Jérusalem\, Israël. La hilloula c
+ ommence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadiki
+ m/#rav-auerbach
+LOCATION:Har HaMenouhot\, Jérusalem\, Israël
+GEO:31.79813;35.17773
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rav Chlomo Zalman Auerbach
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rav-auerbach-20280318@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280318
+DTEND;VALUE=DATE:20280319
+SUMMARY:Hilloula · Rav Chlomo Zalman Auerbach
+DESCRIPTION:20 Adar · Har HaMenouhot\, Jérusalem\, Israël. La hilloula c
+ ommence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadiki
+ m/#rav-auerbach
+LOCATION:Har HaMenouhot\, Jérusalem\, Israël
+GEO:31.79813;35.17773
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rav Chlomo Zalman Auerbach
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yehoshua-20270503@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Hilloula · Yehochoua bin Noun
+DESCRIPTION:26 Nissan · Kifl Hares\, Cisjordanie. La hilloula commence la 
+ veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#yehoshua
+LOCATION:Kifl Hares\, Cisjordanie
+GEO:32.1178;35.1567
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yehochoua bin Noun
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yehoshua-20280422@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280422
+DTEND;VALUE=DATE:20280423
+SUMMARY:Hilloula · Yehochoua bin Noun
+DESCRIPTION:26 Nissan · Kifl Hares\, Cisjordanie. La hilloula commence la 
+ veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#yehoshua
+LOCATION:Kifl Hares\, Cisjordanie
+GEO:32.1178;35.1567
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yehochoua bin Noun
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yaakov-abuhatzeira-20261230@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Hilloula · Rabbi Yaakov Abouhatseira
+DESCRIPTION:20 Tevet · Damanhour\, Égypte. La hilloula commence la veille
+  au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#yaakov-abuhatz
+ eira
+LOCATION:Damanhour\, Égypte
+GEO:31.036;30.468
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yaakov Abouhatseira
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yaakov-abuhatzeira-20280119@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:Hilloula · Rabbi Yaakov Abouhatseira
+DESCRIPTION:20 Tevet · Damanhour\, Égypte. La hilloula commence la veille
+  au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#yaakov-abuhatz
+ eira
+LOCATION:Damanhour\, Égypte
+GEO:31.036;30.468
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yaakov Abouhatseira
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:haim-pinto-20270928@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:Hilloula · Rabbi Haïm Pinto
+DESCRIPTION:26 Eloul · Essaouira\, Maroc. La hilloula commence la veille a
+ u coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#haim-pinto
+LOCATION:Essaouira\, Maroc
+GEO:31.51742;-9.76434
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Haïm Pinto
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:haim-pinto-20280917@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280917
+DTEND;VALUE=DATE:20280918
+SUMMARY:Hilloula · Rabbi Haïm Pinto
+DESCRIPTION:26 Eloul · Essaouira\, Maroc. La hilloula commence la veille a
+ u coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#haim-pinto
+LOCATION:Essaouira\, Maroc
+GEO:31.51742;-9.76434
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Haïm Pinto
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:amram-ben-diwan-20270525@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Hilloula · Rabbi Amram ben Diwan
+DESCRIPTION:18 Iyar · Lag BaOmer · Asjen\, près d'Ouezzane\, Maroc. La h
+ illoula commence la veille au coucher du soleil.\nhttps://eserraf.github.i
+ o/tsadikim/#amram-ben-diwan
+LOCATION:Asjen\, près d'Ouezzane\, Maroc
+GEO:34.827;-5.608
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Amram ben Diwan
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:amram-ben-diwan-20280514@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:Hilloula · Rabbi Amram ben Diwan
+DESCRIPTION:18 Iyar · Lag BaOmer · Asjen\, près d'Ouezzane\, Maroc. La h
+ illoula commence la veille au coucher du soleil.\nhttps://eserraf.github.i
+ o/tsadikim/#amram-ben-diwan
+LOCATION:Asjen\, près d'Ouezzane\, Maroc
+GEO:34.827;-5.608
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Amram ben Diwan
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:david-ou-moshe-20271101@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Hilloula · Rabbi David ou Moché
+DESCRIPTION:1 Heshvan · Roch Hodech Heshvan · Agouim\, Haut Atlas\, Maroc
+ . La hilloula commence la veille au coucher du soleil.\nhttps://eserraf.gi
+ thub.io/tsadikim/#david-ou-moshe
+LOCATION:Agouim\, Haut Atlas\, Maroc
+GEO:31.173;-7.445
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi David ou Moché
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:david-ou-moshe-20281021@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281021
+DTEND;VALUE=DATE:20281022
+SUMMARY:Hilloula · Rabbi David ou Moché
+DESCRIPTION:1 Heshvan · Roch Hodech Heshvan · Agouim\, Haut Atlas\, Maroc
+ . La hilloula commence la veille au coucher du soleil.\nhttps://eserraf.gi
+ thub.io/tsadikim/#david-ou-moshe
+LOCATION:Agouim\, Haut Atlas\, Maroc
+GEO:31.173;-7.445
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi David ou Moché
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:david-ben-baroukh-20280102@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280102
+DTEND;VALUE=DATE:20280103
+SUMMARY:Hilloula · Rabbi David ben Baroukh
+DESCRIPTION:3 Tevet · Aghzou N’Bahamou\, commune de Tinzert (Taroudant)\
+ , Maroc. La hilloula commence la veille au coucher du soleil.\nhttps://ese
+ rraf.github.io/tsadikim/#david-ben-baroukh
+LOCATION:Aghzou N’Bahamou\, commune de Tinzert (Taroudant)\, Maroc
+GEO:30.60306;-8.42528
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi David ben Baroukh
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itshak-abehssera-20270122@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Hilloula · Rabbi Its’hak Abehssera
+DESCRIPTION:14 Chevat · Toulal\, commune de Gourrama (Midelt)\, Maroc. La 
+ hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github.
+ io/tsadikim/#itshak-abehssera
+LOCATION:Toulal\, commune de Gourrama (Midelt)\, Maroc
+GEO:32.3375;-4.07611
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Its’hak Abehssera
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itshak-abehssera-20280211@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280211
+DTEND;VALUE=DATE:20280212
+SUMMARY:Hilloula · Rabbi Its’hak Abehssera
+DESCRIPTION:14 Chevat · Toulal\, commune de Gourrama (Midelt)\, Maroc. La 
+ hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github.
+ io/tsadikim/#itshak-abehssera
+LOCATION:Toulal\, commune de Gourrama (Midelt)\, Maroc
+GEO:32.3375;-4.07611
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Its’hak Abehssera
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-attar-fes-20270624@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Hilloula · Rabbi Yehouda ben Attar
+DESCRIPTION:19 Sivan · Fès\, Maroc. La hilloula commence la veille au cou
+ cher du soleil.\nhttps://eserraf.github.io/tsadikim/#ben-attar-fes
+LOCATION:Fès\, Maroc
+GEO:34.05127;-4.99309
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yehouda ben Attar
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-attar-fes-20280613@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280613
+DTEND;VALUE=DATE:20280614
+SUMMARY:Hilloula · Rabbi Yehouda ben Attar
+DESCRIPTION:19 Sivan · Fès\, Maroc. La hilloula commence la veille au cou
+ cher du soleil.\nhttps://eserraf.github.io/tsadikim/#ben-attar-fes
+LOCATION:Fès\, Maroc
+GEO:34.05127;-4.99309
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yehouda ben Attar
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ankaoua-20270807@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Hilloula · Rabbi Raphaël Ankaoua
+DESCRIPTION:4 Av · Salé\, Maroc. La hilloula commence la veille au couche
+ r du soleil.\nhttps://eserraf.github.io/tsadikim/#ankaoua
+LOCATION:Salé\, Maroc
+GEO:34.03701;-6.80789
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Raphaël Ankaoua
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ankaoua-20280727@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280727
+DTEND;VALUE=DATE:20280728
+SUMMARY:Hilloula · Rabbi Raphaël Ankaoua
+DESCRIPTION:4 Av · Salé\, Maroc. La hilloula commence la veille au couche
+ r du soleil.\nhttps://eserraf.github.io/tsadikim/#ankaoua
+LOCATION:Salé\, Maroc
+GEO:34.03701;-6.80789
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Raphaël Ankaoua
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:enkaoua-tlemcen-20270525@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Hilloula · Rabbi Éphraïm Enkaoua
+DESCRIPTION:18 Iyar · Pèlerinage de Lag BaOmer · Tlemcen\, Algérie. La 
+ hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github.
+ io/tsadikim/#enkaoua-tlemcen
+LOCATION:Tlemcen\, Algérie
+GEO:34.882;-1.32
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Éphraïm Enkaoua
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:enkaoua-tlemcen-20280514@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:Hilloula · Rabbi Éphraïm Enkaoua
+DESCRIPTION:18 Iyar · Pèlerinage de Lag BaOmer · Tlemcen\, Algérie. La 
+ hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github.
+ io/tsadikim/#enkaoua-tlemcen
+LOCATION:Tlemcen\, Algérie
+GEO:34.882;-1.32
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Éphraïm Enkaoua
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ghriba-20270525@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Hilloula · Synagogue de la Ghriba
+DESCRIPTION:18 Iyar · Lag BaOmer · Djerba\, Tunisie. La hilloula commence
+  la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#ghri
+ ba
+LOCATION:Djerba\, Tunisie
+GEO:33.813;10.859
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Synagogue de la Ghriba
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ghriba-20280514@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:Hilloula · Synagogue de la Ghriba
+DESCRIPTION:18 Iyar · Lag BaOmer · Djerba\, Tunisie. La hilloula commence
+  la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#ghri
+ ba
+LOCATION:Djerba\, Tunisie
+GEO:33.813;10.859
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Synagogue de la Ghriba
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esther-20270323@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Hilloula · Esther et Mordekhaï
+DESCRIPTION:14 Adar · Pourim · Hamadan\, Iran. La hilloula commence la ve
+ ille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#esther
+LOCATION:Hamadan\, Iran
+GEO:34.79803;48.51286
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Esther et Mordekhaï
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esther-20280312@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280312
+DTEND;VALUE=DATE:20280313
+SUMMARY:Hilloula · Esther et Mordekhaï
+DESCRIPTION:14 Adar · Pourim · Hamadan\, Iran. La hilloula commence la ve
+ ille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#esther
+LOCATION:Hamadan\, Iran
+GEO:34.79803;48.51286
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Esther et Mordekhaï
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-ish-hai-20270915@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Hilloula · Rabbi Yossef Haïm
+DESCRIPTION:13 Eloul · Bagdad\, Irak. La hilloula commence la veille au co
+ ucher du soleil.\nhttps://eserraf.github.io/tsadikim/#ben-ish-hai
+LOCATION:Bagdad\, Irak
+GEO:33.34;44.4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yossef Haïm
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-ish-hai-20280904@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280904
+DTEND;VALUE=DATE:20280905
+SUMMARY:Hilloula · Rabbi Yossef Haïm
+DESCRIPTION:13 Eloul · Bagdad\, Irak. La hilloula commence la veille au co
+ ucher du soleil.\nhttps://eserraf.github.io/tsadikim/#ben-ish-hai
+LOCATION:Bagdad\, Irak
+GEO:33.34;44.4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yossef Haïm
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:besht-20270611@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Hilloula · Rabbi Israël Baal Chem Tov
+DESCRIPTION:6 Sivan · Chavouot · Medjybij\, Ukraine. La hilloula commence
+  la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#besh
+ t
+LOCATION:Medjybij\, Ukraine
+GEO:49.4385;27.4135
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Israël Baal Chem Tov
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:besht-20280531@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280531
+DTEND;VALUE=DATE:20280601
+SUMMARY:Hilloula · Rabbi Israël Baal Chem Tov
+DESCRIPTION:6 Sivan · Chavouot · Medjybij\, Ukraine. La hilloula commence
+  la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#besh
+ t
+LOCATION:Medjybij\, Ukraine
+GEO:49.4385;27.4135
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Israël Baal Chem Tov
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nahman-20271019@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:Hilloula · Rabbi Nahman de Breslev
+DESCRIPTION:18 Tichri · Pèlerinage de Roch Hachana · Ouman\, Ukraine. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#nahman
+LOCATION:Ouman\, Ukraine
+GEO:48.747;30.23431
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Nahman de Breslev
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nahman-20281008@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281008
+DTEND;VALUE=DATE:20281009
+SUMMARY:Hilloula · Rabbi Nahman de Breslev
+DESCRIPTION:18 Tichri · Pèlerinage de Roch Hachana · Ouman\, Ukraine. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#nahman
+LOCATION:Ouman\, Ukraine
+GEO:48.747;30.23431
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Nahman de Breslev
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:berditchev-20271026@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Hilloula · Rabbi Lévi Itshak de Berditchev
+DESCRIPTION:25 Tichri · Berdytchiv\, Ukraine. La hilloula commence la veil
+ le au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#berditchev
+LOCATION:Berdytchiv\, Ukraine
+GEO:49.9054;28.5774
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Lévi Itshak de Berditche
+ v
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:berditchev-20281015@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281015
+DTEND;VALUE=DATE:20281016
+SUMMARY:Hilloula · Rabbi Lévi Itshak de Berditchev
+DESCRIPTION:25 Tichri · Berdytchiv\, Ukraine. La hilloula commence la veil
+ le au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#berditchev
+LOCATION:Berdytchiv\, Ukraine
+GEO:49.9054;28.5774
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Lévi Itshak de Berditche
+ v
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maggid-20271219@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Hilloula · Rabbi Dov Ber de Mezritch
+DESCRIPTION:19 Kislev · Hannopil\, Ukraine. La hilloula commence la veille
+  au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#maggid
+LOCATION:Hannopil\, Ukraine
+GEO:50.45429;26.90519
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Dov Ber de Mezritch
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maggid-20281207@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281207
+DTEND;VALUE=DATE:20281208
+SUMMARY:Hilloula · Rabbi Dov Ber de Mezritch
+DESCRIPTION:19 Kislev · Hannopil\, Ukraine. La hilloula commence la veille
+  au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#maggid
+LOCATION:Hannopil\, Ukraine
+GEO:50.45429;26.90519
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Dov Ber de Mezritch
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zusha-20270110@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Hilloula · Rabbi Zoucha d'Hannopil
+DESCRIPTION:2 Chevat · Hannopil\, Ukraine. La hilloula commence la veille 
+ au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#zusha
+LOCATION:Hannopil\, Ukraine
+GEO:50.45432;26.90525
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Zoucha d'Hannopil
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zusha-20280130@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280130
+DTEND;VALUE=DATE:20280131
+SUMMARY:Hilloula · Rabbi Zoucha d'Hannopil
+DESCRIPTION:2 Chevat · Hannopil\, Ukraine. La hilloula commence la veille 
+ au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#zusha
+LOCATION:Hannopil\, Ukraine
+GEO:50.45432;26.90525
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Zoucha d'Hannopil
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:alter-rebbe-20270103@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Hilloula · Rabbi Chnéour Zalman de Liadi
+DESCRIPTION:24 Tevet · Hadiatch\, Ukraine. La hilloula commence la veille 
+ au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#alter-rebbe
+LOCATION:Hadiatch\, Ukraine
+GEO:50.37;33.99
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Chnéour Zalman de Liadi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:alter-rebbe-20280123@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280123
+DTEND;VALUE=DATE:20280124
+SUMMARY:Hilloula · Rabbi Chnéour Zalman de Liadi
+DESCRIPTION:24 Tevet · Hadiatch\, Ukraine. La hilloula commence la veille 
+ au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#alter-rebbe
+LOCATION:Hadiatch\, Ukraine
+GEO:50.37;33.99
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Chnéour Zalman de Liadi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:elimelekh-20270330@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Hilloula · Rabbi Elimelekh de Lizensk
+DESCRIPTION:21 Adar · Leżajsk\, Pologne. La hilloula commence la veille a
+ u coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#elimelekh
+LOCATION:Leżajsk\, Pologne
+GEO:50.261;22.418
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Elimelekh de Lizensk
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:elimelekh-20280319@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280319
+DTEND;VALUE=DATE:20280320
+SUMMARY:Hilloula · Rabbi Elimelekh de Lizensk
+DESCRIPTION:21 Adar · Leżajsk\, Pologne. La hilloula commence la veille a
+ u coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#elimelekh
+LOCATION:Leżajsk\, Pologne
+GEO:50.261;22.418
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Elimelekh de Lizensk
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hoze-lublin-20270812@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Hilloula · Rabbi Yaakov Itshak de Lublin
+DESCRIPTION:9 Av · Lublin\, Pologne. La hilloula commence la veille au cou
+ cher du soleil.\nhttps://eserraf.github.io/tsadikim/#hoze-lublin
+LOCATION:Lublin\, Pologne
+GEO:51.25222;22.57944
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yaakov Itshak de Lublin
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hoze-lublin-20280801@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280801
+DTEND;VALUE=DATE:20280802
+SUMMARY:Hilloula · Rabbi Yaakov Itshak de Lublin
+DESCRIPTION:9 Av · Lublin\, Pologne. La hilloula commence la veille au cou
+ cher du soleil.\nhttps://eserraf.github.io/tsadikim/#hoze-lublin
+LOCATION:Lublin\, Pologne
+GEO:51.25222;22.57944
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yaakov Itshak de Lublin
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sanz-20270502@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Hilloula · Rabbi Haïm Halberstam de Sanz
+DESCRIPTION:25 Nissan · Nowy Sącz\, Pologne. La hilloula commence la veil
+ le au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#sanz
+LOCATION:Nowy Sącz\, Pologne
+GEO:49.625;20.695
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Haïm Halberstam de Sanz
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sanz-20280421@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280421
+DTEND;VALUE=DATE:20280422
+SUMMARY:Hilloula · Rabbi Haïm Halberstam de Sanz
+DESCRIPTION:25 Nissan · Nowy Sącz\, Pologne. La hilloula commence la veil
+ le au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#sanz
+LOCATION:Nowy Sącz\, Pologne
+GEO:49.625;20.695
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Haïm Halberstam de Sanz
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shmelke-20270508@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Hilloula · Rabbi Chmelké de Nikolsburg
+DESCRIPTION:1 Iyar · Mikulov\, Tchéquie. La hilloula commence la veille a
+ u coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#shmelke
+LOCATION:Mikulov\, Tchéquie
+GEO:48.81056;16.63686
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Chmelké de Nikolsburg
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shmelke-20280427@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280427
+DTEND;VALUE=DATE:20280428
+SUMMARY:Hilloula · Rabbi Chmelké de Nikolsburg
+DESCRIPTION:1 Iyar · Mikulov\, Tchéquie. La hilloula commence la veille a
+ u coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#shmelke
+LOCATION:Mikulov\, Tchéquie
+GEO:48.81056;16.63686
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Chmelké de Nikolsburg
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rema-20270525@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Hilloula · Rabbi Moché Isserlès
+DESCRIPTION:18 Iyar · Lag BaOmer · Cracovie\, Pologne. La hilloula commen
+ ce la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#re
+ ma
+LOCATION:Cracovie\, Pologne
+GEO:50.0526;19.9483
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Moché Isserlès
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rema-20280514@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:Hilloula · Rabbi Moché Isserlès
+DESCRIPTION:18 Iyar · Lag BaOmer · Cracovie\, Pologne. La hilloula commen
+ ce la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#re
+ ma
+LOCATION:Cracovie\, Pologne
+GEO:50.0526;19.9483
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Moché Isserlès
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maharal-20270920@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Hilloula · Rabbi Yehouda Loew
+DESCRIPTION:18 Eloul · Prague\, Tchéquie. La hilloula commence la veille 
+ au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#maharal
+LOCATION:Prague\, Tchéquie
+GEO:50.0902;14.4171
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yehouda Loew
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maharal-20280909@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280909
+DTEND;VALUE=DATE:20280910
+SUMMARY:Hilloula · Rabbi Yehouda Loew
+DESCRIPTION:18 Eloul · Prague\, Tchéquie. La hilloula commence la veille 
+ au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#maharal
+LOCATION:Prague\, Tchéquie
+GEO:50.0902;14.4171
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yehouda Loew
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hatam-sofer-20271026@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Hilloula · Rabbi Moché Sofer
+DESCRIPTION:25 Tichri · Bratislava\, Slovaquie. La hilloula commence la ve
+ ille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#hatam-sofe
+ r
+LOCATION:Bratislava\, Slovaquie
+GEO:48.1426;17.1004
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Moché Sofer
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hatam-sofer-20281015@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281015
+DTEND;VALUE=DATE:20281016
+SUMMARY:Hilloula · Rabbi Moché Sofer
+DESCRIPTION:25 Tichri · Bratislava\, Slovaquie. La hilloula commence la ve
+ ille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#hatam-sofe
+ r
+LOCATION:Bratislava\, Slovaquie
+GEO:48.1426;17.1004
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Moché Sofer
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gra-20271020@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Hilloula · Rabbi Éliyahou de Vilna
+DESCRIPTION:19 Tichri · Vilnius\, Lituanie. La hilloula commence la veille
+  au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#gra
+LOCATION:Vilnius\, Lituanie
+GEO:54.7105;25.237
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Éliyahou de Vilna
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gra-20281009@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281009
+DTEND;VALUE=DATE:20281010
+SUMMARY:Hilloula · Rabbi Éliyahou de Vilna
+DESCRIPTION:19 Tichri · Vilnius\, Lituanie. La hilloula commence la veille
+  au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#gra
+LOCATION:Vilnius\, Lituanie
+GEO:54.7105;25.237
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Éliyahou de Vilna
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:volozhin-20270619@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Hilloula · Rabbi Haïm de Volozhin
+DESCRIPTION:14 Sivan · Valojyn\, Biélorussie. La hilloula commence la vei
+ lle au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#volozhin
+LOCATION:Valojyn\, Biélorussie
+GEO:54.087;26.526
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Haïm de Volozhin
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:volozhin-20280608@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280608
+DTEND;VALUE=DATE:20280609
+SUMMARY:Hilloula · Rabbi Haïm de Volozhin
+DESCRIPTION:14 Sivan · Valojyn\, Biélorussie. La hilloula commence la vei
+ lle au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#volozhin
+LOCATION:Valojyn\, Biélorussie
+GEO:54.087;26.526
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Haïm de Volozhin
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hafets-haim-20270926@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Hilloula · Rabbi Israël Méïr Kagan
+DESCRIPTION:24 Eloul · Radoun\, Biélorussie. La hilloula commence la veil
+ le au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#hafets-haim
+LOCATION:Radoun\, Biélorussie
+GEO:54.048;24.997
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Israël Méïr Kagan
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hafets-haim-20280915@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280915
+DTEND;VALUE=DATE:20280916
+SUMMARY:Hilloula · Rabbi Israël Méïr Kagan
+DESCRIPTION:24 Eloul · Radoun\, Biélorussie. La hilloula commence la veil
+ le au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#hafets-haim
+LOCATION:Radoun\, Biélorussie
+GEO:54.048;24.997
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Israël Méïr Kagan
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ohel-20270708@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:Hilloula · Rabbi Menahem Mendel Schneerson
+DESCRIPTION:3 Tamouz · Queens\, New York\, États-Unis. La hilloula commen
+ ce la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#oh
+ el
+LOCATION:Queens\, New York\, États-Unis
+GEO:40.6862;-73.7371
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Menahem Mendel Schneerson
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ohel-20280627@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280627
+DTEND;VALUE=DATE:20280628
+SUMMARY:Hilloula · Rabbi Menahem Mendel Schneerson
+DESCRIPTION:3 Tamouz · Queens\, New York\, États-Unis. La hilloula commen
+ ce la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#oh
+ el
+LOCATION:Queens\, New York\, États-Unis
+GEO:40.6862;-73.7371
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Menahem Mendel Schneerson
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rayats-20270118@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Hilloula · Rabbi Yossef Itshak Schneerson
+DESCRIPTION:10 Chevat · Queens\, New York\, États-Unis. La hilloula comme
+ nce la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#r
+ ayats
+LOCATION:Queens\, New York\, États-Unis
+GEO:40.68625;-73.73705
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yossef Itshak Schneerson
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rayats-20280207@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280207
+DTEND;VALUE=DATE:20280208
+SUMMARY:Hilloula · Rabbi Yossef Itshak Schneerson
+DESCRIPTION:10 Chevat · Queens\, New York\, États-Unis. La hilloula comme
+ nce la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#r
+ ayats
+LOCATION:Queens\, New York\, États-Unis
+GEO:40.68625;-73.73705
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yossef Itshak Schneerson
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:satmar-20270829@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Hilloula · Rabbi Yoël Teitelbaum
+DESCRIPTION:26 Av · Kiryas Joel\, États-Unis. La hilloula commence la vei
+ lle au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#satmar
+LOCATION:Kiryas Joel\, États-Unis
+GEO:41.34322;-74.17517
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yoël Teitelbaum
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:satmar-20280818@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280818
+DTEND;VALUE=DATE:20280819
+SUMMARY:Hilloula · Rabbi Yoël Teitelbaum
+DESCRIPTION:26 Av · Kiryas Joel\, États-Unis. La hilloula commence la vei
+ lle au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#satmar
+LOCATION:Kiryas Joel\, États-Unis
+GEO:41.34322;-74.17517
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yoël Teitelbaum
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2760338-20270324@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Hilloula · Chaim Kanievsky
+DESCRIPTION:15 Adar II · Bnei Brak\, Israël. La hilloula commence la veil
+ le au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q2760338
+LOCATION:Bnei Brak\, Israël
+GEO:32.08074;34.8338
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Chaim Kanievsky
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2760338-20280313@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280313
+DTEND;VALUE=DATE:20280314
+SUMMARY:Hilloula · Chaim Kanievsky
+DESCRIPTION:15 Adar II · Bnei Brak\, Israël. La hilloula commence la veil
+ le au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q2760338
+LOCATION:Bnei Brak\, Israël
+GEO:32.08074;34.8338
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Chaim Kanievsky
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q78287-20270108@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Hilloula · Nathan Marcus Adler
+DESCRIPTION:29 Tevet · cimetière juif de Willesden\, Royaume-Uni. La hill
+ oula commence la veille au coucher du soleil.\nhttps://eserraf.github.io/t
+ sadikim/#q78287
+LOCATION:cimetière juif de Willesden\, Royaume-Uni
+GEO:51.5447;-0.23934
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Nathan Marcus Adler
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q78287-20280128@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280128
+DTEND;VALUE=DATE:20280129
+SUMMARY:Hilloula · Nathan Marcus Adler
+DESCRIPTION:29 Tevet · cimetière juif de Willesden\, Royaume-Uni. La hill
+ oula commence la veille au coucher du soleil.\nhttps://eserraf.github.io/t
+ sadikim/#q78287
+LOCATION:cimetière juif de Willesden\, Royaume-Uni
+GEO:51.5447;-0.23934
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Nathan Marcus Adler
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1610507-20270727@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Hilloula · Hermann Adler
+DESCRIPTION:22 Tamouz · cimetière juif de Willesden\, Royaume-Uni. La hil
+ loula commence la veille au coucher du soleil.\nhttps://eserraf.github.io/
+ tsadikim/#q1610507
+LOCATION:cimetière juif de Willesden\, Royaume-Uni
+GEO:51.5441;-0.23981
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Hermann Adler
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1610507-20280716@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280716
+DTEND;VALUE=DATE:20280717
+SUMMARY:Hilloula · Hermann Adler
+DESCRIPTION:22 Tamouz · cimetière juif de Willesden\, Royaume-Uni. La hil
+ loula commence la veille au coucher du soleil.\nhttps://eserraf.github.io/
+ tsadikim/#q1610507
+LOCATION:cimetière juif de Willesden\, Royaume-Uni
+GEO:51.5441;-0.23981
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Hermann Adler
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q374965-20270425@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Hilloula · Joseph Soloveitchik
+DESCRIPTION:18 Nissan · Cimetières juifs de Baker Street\, Chicago\, Éta
+ ts-Unis. La hilloula commence la veille au coucher du soleil.\nhttps://ese
+ rraf.github.io/tsadikim/#q374965
+LOCATION:Cimetières juifs de Baker Street\, Chicago\, États-Unis
+GEO:42.293;-71.177
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Joseph Soloveitchik
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q374965-20280414@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Hilloula · Joseph Soloveitchik
+DESCRIPTION:18 Nissan · Cimetières juifs de Baker Street\, Chicago\, Éta
+ ts-Unis. La hilloula commence la veille au coucher du soleil.\nhttps://ese
+ rraf.github.io/tsadikim/#q374965
+LOCATION:Cimetières juifs de Baker Street\, Chicago\, États-Unis
+GEO:42.293;-71.177
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Joseph Soloveitchik
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1337389-20270420@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Hilloula · Menachem Mendel Schneersohn
+DESCRIPTION:13 Nissan · Cimetière juif de Loubavitch\, Russie. La hilloul
+ a commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsad
+ ikim/#q1337389
+LOCATION:Cimetière juif de Loubavitch\, Russie
+GEO:54.83367;30.95707
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Menachem Mendel Schneersohn
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1337389-20280409@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280409
+DTEND;VALUE=DATE:20280410
+SUMMARY:Hilloula · Menachem Mendel Schneersohn
+DESCRIPTION:13 Nissan · Cimetière juif de Loubavitch\, Russie. La hilloul
+ a commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsad
+ ikim/#q1337389
+LOCATION:Cimetière juif de Loubavitch\, Russie
+GEO:54.83367;30.95707
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Menachem Mendel Schneersohn
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q357304-20270820@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Hilloula · Adin Steinsaltz
+DESCRIPTION:17 Av · mont des Oliviers\, Israël. La hilloula commence la v
+ eille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q357304
+LOCATION:mont des Oliviers\, Israël
+GEO:31.77795;35.2461
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Adin Steinsaltz
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q357304-20280809@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280809
+DTEND;VALUE=DATE:20280810
+SUMMARY:Hilloula · Adin Steinsaltz
+DESCRIPTION:17 Av · mont des Oliviers\, Israël. La hilloula commence la v
+ eille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q357304
+LOCATION:mont des Oliviers\, Israël
+GEO:31.77795;35.2461
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Adin Steinsaltz
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q8053869-20271118@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Hilloula · Israël Ber Odesser
+DESCRIPTION:18 Heshvan · mont des Répits\, Israël. La hilloula commence 
+ la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q8053
+ 869
+LOCATION:mont des Répits\, Israël
+GEO:31.79896;35.17768
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Israël Ber Odesser
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q8053869-20281107@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281107
+DTEND;VALUE=DATE:20281108
+SUMMARY:Hilloula · Israël Ber Odesser
+DESCRIPTION:18 Heshvan · mont des Répits\, Israël. La hilloula commence 
+ la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q8053
+ 869
+LOCATION:mont des Répits\, Israël
+GEO:31.79896;35.17768
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Israël Ber Odesser
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q6816386-20270426@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Hilloula · Menachem Ziemba
+DESCRIPTION:19 Nissan · mont des Répits\, Israël. La hilloula commence l
+ a veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q68163
+ 86
+LOCATION:mont des Répits\, Israël
+GEO:31.79757;35.17804
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Menachem Ziemba
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q6816386-20280415@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280415
+DTEND;VALUE=DATE:20280416
+SUMMARY:Hilloula · Menachem Ziemba
+DESCRIPTION:19 Nissan · mont des Répits\, Israël. La hilloula commence l
+ a veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q68163
+ 86
+LOCATION:mont des Répits\, Israël
+GEO:31.79757;35.17804
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Menachem Ziemba
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q6816376-20270430@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Hilloula · Menachem Mendel Taub
+DESCRIPTION:23 Nissan · mont des Répits\, Israël. La hilloula commence l
+ a veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q68163
+ 76
+LOCATION:mont des Répits\, Israël
+GEO:31.79874;35.17796
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Menachem Mendel Taub
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q6816376-20280419@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280419
+DTEND;VALUE=DATE:20280420
+SUMMARY:Hilloula · Menachem Mendel Taub
+DESCRIPTION:23 Nissan · mont des Répits\, Israël. La hilloula commence l
+ a veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q68163
+ 76
+LOCATION:mont des Répits\, Israël
+GEO:31.79874;35.17796
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Menachem Mendel Taub
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q5362050-20270425@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Hilloula · Eliahou Bakshi-Doron
+DESCRIPTION:18 Nissan · mont des Répits\, Israël. La hilloula commence l
+ a veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q53620
+ 50
+LOCATION:mont des Répits\, Israël
+GEO:31.79806;35.17725
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Eliahou Bakshi-Doron
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q5362050-20280414@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Hilloula · Eliahou Bakshi-Doron
+DESCRIPTION:18 Nissan · mont des Répits\, Israël. La hilloula commence l
+ a veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q53620
+ 50
+LOCATION:mont des Répits\, Israël
+GEO:31.79806;35.17725
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Eliahou Bakshi-Doron
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q3055713-20271003@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Hilloula · Ephraim Oshry
+DESCRIPTION:2 Tichri · mont des Répits\, Israël. La hilloula commence la
+  veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q305571
+ 3
+LOCATION:mont des Répits\, Israël
+GEO:31.79779;35.17705
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Ephraim Oshry
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q3055713-20280922@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280922
+DTEND;VALUE=DATE:20280923
+SUMMARY:Hilloula · Ephraim Oshry
+DESCRIPTION:2 Tichri · mont des Répits\, Israël. La hilloula commence la
+  veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q305571
+ 3
+LOCATION:mont des Répits\, Israël
+GEO:31.79779;35.17705
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Ephraim Oshry
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2915710-20271107@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Hilloula · Meir Shapiro
+DESCRIPTION:7 Heshvan · mont des Répits\, Israël. La hilloula commence l
+ a veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q29157
+ 10
+LOCATION:mont des Répits\, Israël
+GEO:31.79789;35.17818
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Meir Shapiro
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2915710-20281027@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281027
+DTEND;VALUE=DATE:20281028
+SUMMARY:Hilloula · Meir Shapiro
+DESCRIPTION:7 Heshvan · mont des Répits\, Israël. La hilloula commence l
+ a veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q29157
+ 10
+LOCATION:mont des Répits\, Israël
+GEO:31.79789;35.17818
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Meir Shapiro
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q6587520-20270126@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Hilloula · Yitzchok Scheiner
+DESCRIPTION:18 Chevat · mont des Répits\, Israël. La hilloula commence l
+ a veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q65875
+ 20
+LOCATION:mont des Répits\, Israël
+GEO:31.79872;35.17724
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yitzchok Scheiner
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q6587520-20280215@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280215
+DTEND;VALUE=DATE:20280216
+SUMMARY:Hilloula · Yitzchok Scheiner
+DESCRIPTION:18 Chevat · mont des Répits\, Israël. La hilloula commence l
+ a veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q65875
+ 20
+LOCATION:mont des Répits\, Israël
+GEO:31.79872;35.17724
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yitzchok Scheiner
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2896274-20270126@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Hilloula · Meshoulam David Soloveitchik
+DESCRIPTION:18 Chevat · mont des Répits\, Israël. La hilloula commence l
+ a veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q28962
+ 74
+LOCATION:mont des Répits\, Israël
+GEO:31.7986;35.17758
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Meshoulam David Soloveitchik
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2896274-20280215@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280215
+DTEND;VALUE=DATE:20280216
+SUMMARY:Hilloula · Meshoulam David Soloveitchik
+DESCRIPTION:18 Chevat · mont des Répits\, Israël. La hilloula commence l
+ a veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q28962
+ 74
+LOCATION:mont des Répits\, Israël
+GEO:31.7986;35.17758
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Meshoulam David Soloveitchik
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q358282-20271108@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Hilloula · Léon Ashkenazi
+DESCRIPTION:8 Heshvan · mont des Répits\, Israël. La hilloula commence l
+ a veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q35828
+ 2
+LOCATION:mont des Répits\, Israël
+GEO:31.79739;35.17762
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Léon Ashkenazi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q358282-20281028@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281028
+DTEND;VALUE=DATE:20281029
+SUMMARY:Hilloula · Léon Ashkenazi
+DESCRIPTION:8 Heshvan · mont des Répits\, Israël. La hilloula commence l
+ a veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q35828
+ 2
+LOCATION:mont des Répits\, Israël
+GEO:31.79739;35.17762
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Léon Ashkenazi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q214136-20270111@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Hilloula · Yechiel Yaakov Weinberg
+DESCRIPTION:3 Chevat · mont des Répits\, Israël. La hilloula commence la
+  veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q214136
+LOCATION:mont des Répits\, Israël
+GEO:31.79862;35.17842
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yechiel Yaakov Weinberg
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q214136-20280131@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280131
+DTEND;VALUE=DATE:20280201
+SUMMARY:Hilloula · Yechiel Yaakov Weinberg
+DESCRIPTION:3 Chevat · mont des Répits\, Israël. La hilloula commence la
+  veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q214136
+LOCATION:mont des Répits\, Israël
+GEO:31.79862;35.17842
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yechiel Yaakov Weinberg
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q212589-20271010@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:Hilloula · Yehouda Ashlag
+DESCRIPTION:9 Tichri · mont des Répits\, Israël. La hilloula commence la
+  veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q212589
+LOCATION:mont des Répits\, Israël
+GEO:31.79813;35.17795
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yehouda Ashlag
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q212589-20280929@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280929
+DTEND;VALUE=DATE:20280930
+SUMMARY:Hilloula · Yehouda Ashlag
+DESCRIPTION:9 Tichri · mont des Répits\, Israël. La hilloula commence la
+  veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q212589
+LOCATION:mont des Répits\, Israël
+GEO:31.79813;35.17795
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yehouda Ashlag
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q809632-20271006@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Hilloula · Baruch Ashlag
+DESCRIPTION:5 Tichri · mont des Répits\, Israël. La hilloula commence la
+  veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q809632
+LOCATION:mont des Répits\, Israël
+GEO:31.79781;35.17776
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Baruch Ashlag
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q809632-20280925@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280925
+DTEND;VALUE=DATE:20280926
+SUMMARY:Hilloula · Baruch Ashlag
+DESCRIPTION:5 Tichri · mont des Répits\, Israël. La hilloula commence la
+  veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q809632
+LOCATION:mont des Répits\, Israël
+GEO:31.79781;35.17776
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Baruch Ashlag
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q733669-20270107@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Hilloula · Itzhak Kadouri
+DESCRIPTION:28 Tevet · mont des Répits\, Israël. La hilloula commence la
+  veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q733669
+LOCATION:mont des Répits\, Israël
+GEO:31.79831;35.1775
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Itzhak Kadouri
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q733669-20280127@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+SUMMARY:Hilloula · Itzhak Kadouri
+DESCRIPTION:28 Tevet · mont des Répits\, Israël. La hilloula commence la
+  veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q733669
+LOCATION:mont des Répits\, Israël
+GEO:31.79831;35.1775
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Itzhak Kadouri
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2891446-20270608@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Hilloula · Uri Zohar
+DESCRIPTION:3 Sivan · mont des Répits\, Israël. La hilloula commence la 
+ veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q2891446
+LOCATION:mont des Répits\, Israël
+GEO:31.79842;35.178
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Uri Zohar
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2891446-20280528@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280528
+DTEND;VALUE=DATE:20280529
+SUMMARY:Hilloula · Uri Zohar
+DESCRIPTION:3 Sivan · mont des Répits\, Israël. La hilloula commence la 
+ veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q2891446
+LOCATION:mont des Répits\, Israël
+GEO:31.79842;35.178
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Uri Zohar
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2891199-20271130@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Hilloula · Eliezer Waldenberg
+DESCRIPTION:30 Heshvan · mont des Répits\, Israël. La hilloula commence 
+ la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q2891
+ 199
+LOCATION:mont des Répits\, Israël
+GEO:31.79748;35.17709
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Eliezer Waldenberg
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2891199-20281118@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281118
+DTEND;VALUE=DATE:20281119
+SUMMARY:Hilloula · Eliezer Waldenberg
+DESCRIPTION:30 Heshvan · mont des Répits\, Israël. La hilloula commence 
+ la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q2891
+ 199
+LOCATION:mont des Répits\, Israël
+GEO:31.79748;35.17709
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Eliezer Waldenberg
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q3923981-20270318@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Hilloula · Shmuel Auerbach
+DESCRIPTION:9 Adar · mont des Répits\, Israël. La hilloula commence la v
+ eille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q3923981
+LOCATION:mont des Répits\, Israël
+GEO:31.79816;35.17681
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Shmuel Auerbach
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q3923981-20280307@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280307
+DTEND;VALUE=DATE:20280308
+SUMMARY:Hilloula · Shmuel Auerbach
+DESCRIPTION:9 Adar · mont des Répits\, Israël. La hilloula commence la v
+ eille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q3923981
+LOCATION:mont des Répits\, Israël
+GEO:31.79816;35.17681
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Shmuel Auerbach
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2393836-20271210@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Hilloula · Isser Zalman Meltzer
+DESCRIPTION:10 Kislev · mont des Répits\, Israël. La hilloula commence l
+ a veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q23938
+ 36
+LOCATION:mont des Répits\, Israël
+GEO:31.79756;35.1784
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Isser Zalman Meltzer
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2393836-20281128@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281128
+DTEND;VALUE=DATE:20281129
+SUMMARY:Hilloula · Isser Zalman Meltzer
+DESCRIPTION:10 Kislev · mont des Répits\, Israël. La hilloula commence l
+ a veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q23938
+ 36
+LOCATION:mont des Répits\, Israël
+GEO:31.79756;35.1784
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Isser Zalman Meltzer
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1981562-20271010@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:Hilloula · Yitzchok Zev Soloveitchik
+DESCRIPTION:9 Tichri · mont des Répits\, Israël. La hilloula commence la
+  veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q198156
+ 2
+LOCATION:mont des Répits\, Israël
+GEO:31.79835;35.17709
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yitzchok Zev Soloveitchik
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1981562-20280929@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280929
+DTEND;VALUE=DATE:20280930
+SUMMARY:Hilloula · Yitzchok Zev Soloveitchik
+DESCRIPTION:9 Tichri · mont des Répits\, Israël. La hilloula commence la
+  veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q198156
+ 2
+LOCATION:mont des Répits\, Israël
+GEO:31.79835;35.17709
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yitzchok Zev Soloveitchik
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1962940-20270519@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Hilloula · Nahum Rabinovich
+DESCRIPTION:12 Iyar · mont des Répits\, Israël. La hilloula commence la 
+ veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q1962940
+LOCATION:mont des Répits\, Israël
+GEO:31.79766;35.17745
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Nahum Rabinovich
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1962940-20280508@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+SUMMARY:Hilloula · Nahum Rabinovich
+DESCRIPTION:12 Iyar · mont des Répits\, Israël. La hilloula commence la 
+ veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q1962940
+LOCATION:mont des Répits\, Israël
+GEO:31.79766;35.17745
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Nahum Rabinovich
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q733629-20271214@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Hilloula · Manasse ben Israël
+DESCRIPTION:14 Kislev · Ouderkerk-sur-l'Amstel\, Pays-Bas. La hilloula com
+ mence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/
+ #q733629
+LOCATION:Ouderkerk-sur-l'Amstel\, Pays-Bas
+GEO:52.29694;4.90417
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Manasse ben Israël
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q733629-20281202@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281202
+DTEND;VALUE=DATE:20281203
+SUMMARY:Hilloula · Manasse ben Israël
+DESCRIPTION:14 Kislev · Ouderkerk-sur-l'Amstel\, Pays-Bas. La hilloula com
+ mence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/
+ #q733629
+LOCATION:Ouderkerk-sur-l'Amstel\, Pays-Bas
+GEO:52.29694;4.90417
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Manasse ben Israël
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1175973-20271008@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Hilloula · David Oppenheimer
+DESCRIPTION:7 Tichri · cimetière juif de Prague\, Tchéquie. La hilloula 
+ commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadik
+ im/#q1175973
+LOCATION:cimetière juif de Prague\, Tchéquie
+GEO:50.09005;14.41665
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de David Oppenheimer
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1175973-20280927@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280927
+DTEND;VALUE=DATE:20280928
+SUMMARY:Hilloula · David Oppenheimer
+DESCRIPTION:7 Tichri · cimetière juif de Prague\, Tchéquie. La hilloula 
+ commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadik
+ im/#q1175973
+LOCATION:cimetière juif de Prague\, Tchéquie
+GEO:50.09005;14.41665
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de David Oppenheimer
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2891483-20270316@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Hilloula · Keli Yakar
+DESCRIPTION:7 Adar · cimetière juif de Prague\, Tchéquie. La hilloula co
+ mmence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim
+ /#q2891483
+LOCATION:cimetière juif de Prague\, Tchéquie
+GEO:50.08972;14.41777
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Keli Yakar
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2891483-20280305@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280305
+DTEND;VALUE=DATE:20280306
+SUMMARY:Hilloula · Keli Yakar
+DESCRIPTION:7 Adar · cimetière juif de Prague\, Tchéquie. La hilloula co
+ mmence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim
+ /#q2891483
+LOCATION:cimetière juif de Prague\, Tchéquie
+GEO:50.08972;14.41777
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Keli Yakar
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q83960-20271222@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Hilloula · Šlomo ben Yehî'el Lûrîa
+DESCRIPTION:22 Kislev · Vieux cimetière juif\, Pologne. La hilloula comme
+ nce la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q
+ 83960
+LOCATION:Vieux cimetière juif\, Pologne
+GEO:51.25222;22.58
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Šlomo ben Yehî'el Lûrîa
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q83960-20281210@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281210
+DTEND;VALUE=DATE:20281211
+SUMMARY:Hilloula · Šlomo ben Yehî'el Lûrîa
+DESCRIPTION:22 Kislev · Vieux cimetière juif\, Pologne. La hilloula comme
+ nce la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q
+ 83960
+LOCATION:Vieux cimetière juif\, Pologne
+GEO:51.25222;22.58
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Šlomo ben Yehî'el Lûrîa
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q66439-20270927@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Hilloula · Yom-Tov Lipman Heller
+DESCRIPTION:25 Eloul · cimetière Rem"ou\, Pologne. La hilloula commence l
+ a veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q66439
+LOCATION:cimetière Rem"ou\, Pologne
+GEO:50.0525;19.94749
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yom-Tov Lipman Heller
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q66439-20280916@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280916
+DTEND;VALUE=DATE:20280917
+SUMMARY:Hilloula · Yom-Tov Lipman Heller
+DESCRIPTION:25 Eloul · cimetière Rem"ou\, Pologne. La hilloula commence l
+ a veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q66439
+LOCATION:cimetière Rem"ou\, Pologne
+GEO:50.0525;19.94749
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yom-Tov Lipman Heller
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1691747-20270329@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Hilloula · Yô'el Sirkes
+DESCRIPTION:20 Adar · cimetière Rem"ou\, Pologne. La hilloula commence la
+  veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q169174
+ 7
+LOCATION:cimetière Rem"ou\, Pologne
+GEO:50.05283;19.94637
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yô'el Sirkes
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1691747-20280318@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280318
+DTEND;VALUE=DATE:20280319
+SUMMARY:Hilloula · Yô'el Sirkes
+DESCRIPTION:20 Adar · cimetière Rem"ou\, Pologne. La hilloula commence la
+  veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q169174
+ 7
+LOCATION:cimetière Rem"ou\, Pologne
+GEO:50.05283;19.94637
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yô'el Sirkes
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q140074-20271210@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Hilloula · Zadoc Kahn
+DESCRIPTION:10 Kislev · cimetière du Montparnasse\, France. La hilloula c
+ ommence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadiki
+ m/#q140074
+LOCATION:cimetière du Montparnasse\, France
+GEO:48.83778;2.32886
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Zadoc Kahn
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q140074-20281128@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281128
+DTEND;VALUE=DATE:20281129
+SUMMARY:Hilloula · Zadoc Kahn
+DESCRIPTION:10 Kislev · cimetière du Montparnasse\, France. La hilloula c
+ ommence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadiki
+ m/#q140074
+LOCATION:cimetière du Montparnasse\, France
+GEO:48.83778;2.32886
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Zadoc Kahn
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q735103-20270729@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Hilloula · Alfred Lévy
+DESCRIPTION:24 Tamouz · cimetière du Montparnasse\, France. La hilloula c
+ ommence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadiki
+ m/#q735103
+LOCATION:cimetière du Montparnasse\, France
+GEO:48.83811;2.32778
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Alfred Lévy
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q735103-20280718@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280718
+DTEND;VALUE=DATE:20280719
+SUMMARY:Hilloula · Alfred Lévy
+DESCRIPTION:24 Tamouz · cimetière du Montparnasse\, France. La hilloula c
+ ommence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadiki
+ m/#q735103
+LOCATION:cimetière du Montparnasse\, France
+GEO:48.83811;2.32778
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Alfred Lévy
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q88948-20271224@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Hilloula · Jakob Ettlinger
+DESCRIPTION:24 Kislev · cimetière juif d'Altona\, Allemagne. La hilloula 
+ commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadik
+ im/#q88948
+LOCATION:cimetière juif d'Altona\, Allemagne
+GEO:53.55033;9.94939
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Jakob Ettlinger
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q88948-20281212@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281212
+DTEND;VALUE=DATE:20281213
+SUMMARY:Hilloula · Jakob Ettlinger
+DESCRIPTION:24 Kislev · cimetière juif d'Altona\, Allemagne. La hilloula 
+ commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadik
+ im/#q88948
+LOCATION:cimetière juif d'Altona\, Allemagne
+GEO:53.55033;9.94939
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Jakob Ettlinger
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q473756-20270507@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Hilloula · Jacob Emden
+DESCRIPTION:30 Nissan · cimetière juif d'Altona\, Allemagne. La hilloula 
+ commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadik
+ im/#q473756
+LOCATION:cimetière juif d'Altona\, Allemagne
+GEO:53.55;9.95059
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Jacob Emden
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q473756-20280426@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280426
+DTEND;VALUE=DATE:20280427
+SUMMARY:Hilloula · Jacob Emden
+DESCRIPTION:30 Nissan · cimetière juif d'Altona\, Allemagne. La hilloula 
+ commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadik
+ im/#q473756
+LOCATION:cimetière juif d'Altona\, Allemagne
+GEO:53.55;9.95059
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Jacob Emden
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q67885-20270929@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Hilloula · Nathan Adler
+DESCRIPTION:27 Eloul · cimetière juif de la Battonnstraße\, Allemagne. L
+ a hilloula commence la veille au coucher du soleil.\nhttps://eserraf.githu
+ b.io/tsadikim/#q67885
+LOCATION:cimetière juif de la Battonnstraße\, Allemagne
+GEO:50.1124;8.69035
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Nathan Adler
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q67885-20280918@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280918
+DTEND;VALUE=DATE:20280919
+SUMMARY:Hilloula · Nathan Adler
+DESCRIPTION:27 Eloul · cimetière juif de la Battonnstraße\, Allemagne. L
+ a hilloula commence la veille au coucher du soleil.\nhttps://eserraf.githu
+ b.io/tsadikim/#q67885
+LOCATION:cimetière juif de la Battonnstraße\, Allemagne
+GEO:50.1124;8.69035
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Nathan Adler
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1977082-20271124@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Hilloula · Abraham Azoulay
+DESCRIPTION:24 Heshvan · Vieux cimetière juif d'Hébron\, Cisjordanie. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#q1977082
+LOCATION:Vieux cimetière juif d'Hébron\, Cisjordanie
+GEO:31.52533;35.09931
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Abraham Azoulay
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1977082-20281113@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281113
+DTEND;VALUE=DATE:20281114
+SUMMARY:Hilloula · Abraham Azoulay
+DESCRIPTION:24 Heshvan · Vieux cimetière juif d'Hébron\, Cisjordanie. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#q1977082
+LOCATION:Vieux cimetière juif d'Hébron\, Cisjordanie
+GEO:31.52533;35.09931
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Abraham Azoulay
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q472619-20270208@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Hilloula · Shabbetai ben Meir
+DESCRIPTION:1 Adar I · Cimetière juif de Holešov\, Tchéquie. La hilloul
+ a commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsad
+ ikim/#q472619
+LOCATION:Cimetière juif de Holešov\, Tchéquie
+GEO:49.33559;17.57649
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Shabbetai ben Meir
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q472619-20280228@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280228
+DTEND;VALUE=DATE:20280229
+SUMMARY:Hilloula · Shabbetai ben Meir
+DESCRIPTION:1 Adar I · Cimetière juif de Holešov\, Tchéquie. La hilloul
+ a commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsad
+ ikim/#q472619
+LOCATION:Cimetière juif de Holešov\, Tchéquie
+GEO:49.33559;17.57649
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Shabbetai ben Meir
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q12408762-20270428@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Hilloula · Meir Mazuz
+DESCRIPTION:21 Nissan · cimetière de Ponevezh\, Israël. La hilloula comm
+ ence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#
+ q12408762
+LOCATION:cimetière de Ponevezh\, Israël
+GEO:32.07182;34.83394
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Meir Mazuz
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q12408762-20280417@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Hilloula · Meir Mazuz
+DESCRIPTION:21 Nissan · cimetière de Ponevezh\, Israël. La hilloula comm
+ ence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#
+ q12408762
+LOCATION:cimetière de Ponevezh\, Israël
+GEO:32.07182;34.83394
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Meir Mazuz
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1324942-20271116@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:Hilloula · Elazar Shach
+DESCRIPTION:16 Heshvan · cimetière de Ponevezh\, Israël. La hilloula com
+ mence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/
+ #q1324942
+LOCATION:cimetière de Ponevezh\, Israël
+GEO:32.07242;34.83429
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Elazar Shach
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1324942-20281105@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281105
+DTEND;VALUE=DATE:20281106
+SUMMARY:Hilloula · Elazar Shach
+DESCRIPTION:16 Heshvan · cimetière de Ponevezh\, Israël. La hilloula com
+ mence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/
+ #q1324942
+LOCATION:cimetière de Ponevezh\, Israël
+GEO:32.07242;34.83429
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Elazar Shach
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2350552-20271224@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Hilloula · Aharon Leib Shteinman
+DESCRIPTION:24 Kislev · cimetière de Ponevezh\, Israël. La hilloula comm
+ ence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#
+ q2350552
+LOCATION:cimetière de Ponevezh\, Israël
+GEO:32.07275;34.83345
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Aharon Leib Shteinman
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2350552-20281212@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281212
+DTEND;VALUE=DATE:20281213
+SUMMARY:Hilloula · Aharon Leib Shteinman
+DESCRIPTION:24 Kislev · cimetière de Ponevezh\, Israël. La hilloula comm
+ ence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#
+ q2350552
+LOCATION:cimetière de Ponevezh\, Israël
+GEO:32.07275;34.83345
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Aharon Leib Shteinman
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q4802688-20270416@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Hilloula · Aryeh Levin
+DESCRIPTION:9 Nissan · cimetière de Sanhédriah\, Israël. La hilloula co
+ mmence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim
+ /#q4802688
+LOCATION:cimetière de Sanhédriah\, Israël
+GEO:31.7964;35.22106
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Aryeh Levin
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q4802688-20280405@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280405
+DTEND;VALUE=DATE:20280406
+SUMMARY:Hilloula · Aryeh Levin
+DESCRIPTION:9 Nissan · cimetière de Sanhédriah\, Israël. La hilloula co
+ mmence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim
+ /#q4802688
+LOCATION:cimetière de Sanhédriah\, Israël
+GEO:31.7964;35.22106
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Aryeh Levin
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q592433-20270425@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Hilloula · Meir Bar-Ilan
+DESCRIPTION:18 Nissan · cimetière de Sanhédriah\, Israël. La hilloula c
+ ommence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadiki
+ m/#q592433
+LOCATION:cimetière de Sanhédriah\, Israël
+GEO:31.79733;35.22057
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Meir Bar-Ilan
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q592433-20280414@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Hilloula · Meir Bar-Ilan
+DESCRIPTION:18 Nissan · cimetière de Sanhédriah\, Israël. La hilloula c
+ ommence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadiki
+ m/#q592433
+LOCATION:cimetière de Sanhédriah\, Israël
+GEO:31.79733;35.22057
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Meir Bar-Ilan
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1391502-20270724@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Hilloula · Yitzhak HaLevi Herzog
+DESCRIPTION:19 Tamouz · cimetière de Sanhédriah\, Israël. La hilloula c
+ ommence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadiki
+ m/#q1391502
+LOCATION:cimetière de Sanhédriah\, Israël
+GEO:31.797;35.22141
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yitzhak HaLevi Herzog
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1391502-20280713@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280713
+DTEND;VALUE=DATE:20280714
+SUMMARY:Hilloula · Yitzhak HaLevi Herzog
+DESCRIPTION:19 Tamouz · cimetière de Sanhédriah\, Israël. La hilloula c
+ ommence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadiki
+ m/#q1391502
+LOCATION:cimetière de Sanhédriah\, Israël
+GEO:31.797;35.22141
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yitzhak HaLevi Herzog
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2894948-20270420@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Hilloula · Leib Groner
+DESCRIPTION:13 Nissan · Cimetière Montefiore\, États-Unis. La hilloula c
+ ommence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadiki
+ m/#q2894948
+LOCATION:Cimetière Montefiore\, États-Unis
+GEO:40.68583;-73.74204
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Leib Groner
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2894948-20280409@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280409
+DTEND;VALUE=DATE:20280410
+SUMMARY:Hilloula · Leib Groner
+DESCRIPTION:13 Nissan · Cimetière Montefiore\, États-Unis. La hilloula c
+ ommence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadiki
+ m/#q2894948
+LOCATION:Cimetière Montefiore\, États-Unis
+GEO:40.68583;-73.74204
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Leib Groner
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q384859-20270709@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Hilloula · Azriel Hildesheimer
+DESCRIPTION:4 Tamouz · Adass Jisroel cemetery\, Allemagne. La hilloula com
+ mence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/
+ #q384859
+LOCATION:Adass Jisroel cemetery\, Allemagne
+GEO:52.55806;13.47694
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Azriel Hildesheimer
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q384859-20280628@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280628
+DTEND;VALUE=DATE:20280629
+SUMMARY:Hilloula · Azriel Hildesheimer
+DESCRIPTION:4 Tamouz · Adass Jisroel cemetery\, Allemagne. La hilloula com
+ mence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/
+ #q384859
+LOCATION:Adass Jisroel cemetery\, Allemagne
+GEO:52.55806;13.47694
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Azriel Hildesheimer
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q92387950-20270811@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Hilloula · Rabbi Abraham Azoulay
+DESCRIPTION:8 Av · cimetière juif de Marrakech\, Maroc. La hilloula comme
+ nce la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q
+ 92387950
+LOCATION:cimetière juif de Marrakech\, Maroc
+GEO:31.61988;-7.97888
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Abraham Azoulay
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q92387950-20280731@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280731
+DTEND;VALUE=DATE:20280801
+SUMMARY:Hilloula · Rabbi Abraham Azoulay
+DESCRIPTION:8 Av · cimetière juif de Marrakech\, Maroc. La hilloula comme
+ nce la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q
+ 92387950
+LOCATION:cimetière juif de Marrakech\, Maroc
+GEO:31.61988;-7.97888
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Abraham Azoulay
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q96518-20270415@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Hilloula · Joseph Carlebach
+DESCRIPTION:8 Nissan · Biķernieki Memorial\, Lettonie. La hilloula commen
+ ce la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q9
+ 6518
+LOCATION:Biķernieki Memorial\, Lettonie
+GEO:56.96297;24.21033
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Joseph Carlebach
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q96518-20280404@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280404
+DTEND;VALUE=DATE:20280405
+SUMMARY:Hilloula · Joseph Carlebach
+DESCRIPTION:8 Nissan · Biķernieki Memorial\, Lettonie. La hilloula commen
+ ce la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q9
+ 6518
+LOCATION:Biķernieki Memorial\, Lettonie
+GEO:56.96297;24.21033
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Joseph Carlebach
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q8065529-20270902@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Hilloula · Zalman Nechemia Goldberg
+DESCRIPTION:30 Av · cimetière juif du mont des Oliviers\, Israël. La hil
+ loula commence la veille au coucher du soleil.\nhttps://eserraf.github.io/
+ tsadikim/#q8065529
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77422;35.24295
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Zalman Nechemia Goldberg
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q8065529-20280822@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280822
+DTEND;VALUE=DATE:20280823
+SUMMARY:Hilloula · Zalman Nechemia Goldberg
+DESCRIPTION:30 Av · cimetière juif du mont des Oliviers\, Israël. La hil
+ loula commence la veille au coucher du soleil.\nhttps://eserraf.github.io/
+ tsadikim/#q8065529
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77422;35.24295
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Zalman Nechemia Goldberg
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q8053925-20270812@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Hilloula · Yitzhak Nissim
+DESCRIPTION:9 Av · cimetière juif du mont des Oliviers\, Israël. La hill
+ oula commence la veille au coucher du soleil.\nhttps://eserraf.github.io/t
+ sadikim/#q8053925
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77339;35.24332
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yitzhak Nissim
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q8053925-20280801@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280801
+DTEND;VALUE=DATE:20280802
+SUMMARY:Hilloula · Yitzhak Nissim
+DESCRIPTION:9 Av · cimetière juif du mont des Oliviers\, Israël. La hill
+ oula commence la veille au coucher du soleil.\nhttps://eserraf.github.io/t
+ sadikim/#q8053925
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77339;35.24332
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yitzhak Nissim
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2299213-20271127@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Hilloula · Salomon Hirschel
+DESCRIPTION:27 Heshvan · Cimetière de Brady Street\, Londres\, Royaume-Un
+ i. La hilloula commence la veille au coucher du soleil.\nhttps://eserraf.g
+ ithub.io/tsadikim/#q2299213
+LOCATION:Cimetière de Brady Street\, Londres\, Royaume-Uni
+GEO:51.5219;-0.0608
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Salomon Hirschel
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2299213-20281116@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281116
+DTEND;VALUE=DATE:20281117
+SUMMARY:Hilloula · Salomon Hirschel
+DESCRIPTION:27 Heshvan · Cimetière de Brady Street\, Londres\, Royaume-Un
+ i. La hilloula commence la veille au coucher du soleil.\nhttps://eserraf.g
+ ithub.io/tsadikim/#q2299213
+LOCATION:Cimetière de Brady Street\, Londres\, Royaume-Uni
+GEO:51.5219;-0.0608
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Salomon Hirschel
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2909560-20271005@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Hilloula · Abraham ben Jehiel Michal Danzig
+DESCRIPTION:4 Tichri · Cimetière juif de Šnipiškės\, Vilnius\, Lituani
+ e. La hilloula commence la veille au coucher du soleil.\nhttps://eserraf.g
+ ithub.io/tsadikim/#q2909560
+LOCATION:Cimetière juif de Šnipiškės\, Vilnius\, Lituanie
+GEO:54.69167;25.29111
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Abraham ben Jehiel Michal Danzi
+ g
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2909560-20280924@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280924
+DTEND;VALUE=DATE:20280925
+SUMMARY:Hilloula · Abraham ben Jehiel Michal Danzig
+DESCRIPTION:4 Tichri · Cimetière juif de Šnipiškės\, Vilnius\, Lituani
+ e. La hilloula commence la veille au coucher du soleil.\nhttps://eserraf.g
+ ithub.io/tsadikim/#q2909560
+LOCATION:Cimetière juif de Šnipiškės\, Vilnius\, Lituanie
+GEO:54.69167;25.29111
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Abraham ben Jehiel Michal Danzi
+ g
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1239915-20271121@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Hilloula · Immanuel Jakobovits
+DESCRIPTION:21 Heshvan · cimetière juif du mont des Oliviers\, Israël. L
+ a hilloula commence la veille au coucher du soleil.\nhttps://eserraf.githu
+ b.io/tsadikim/#q1239915
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77358;35.2431
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Immanuel Jakobovits
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1239915-20281110@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281110
+DTEND;VALUE=DATE:20281111
+SUMMARY:Hilloula · Immanuel Jakobovits
+DESCRIPTION:21 Heshvan · cimetière juif du mont des Oliviers\, Israël. L
+ a hilloula commence la veille au coucher du soleil.\nhttps://eserraf.githu
+ b.io/tsadikim/#q1239915
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77358;35.2431
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Immanuel Jakobovits
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2748654-20271016@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Hilloula · Avraham Shapira
+DESCRIPTION:15 Tichri · cimetière juif du mont des Oliviers\, Israël. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#q2748654
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77433;35.24325
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Avraham Shapira
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2748654-20281005@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281005
+DTEND;VALUE=DATE:20281006
+SUMMARY:Hilloula · Avraham Shapira
+DESCRIPTION:15 Tichri · cimetière juif du mont des Oliviers\, Israël. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#q2748654
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77433;35.24325
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Avraham Shapira
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q4530047-20270725@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Hilloula · Vierge de Ludomir
+DESCRIPTION:20 Tamouz · cimetière juif du mont des Oliviers\, Israël. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#q4530047
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77347;35.24284
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Vierge de Ludomir
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q4530047-20280714@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280714
+DTEND;VALUE=DATE:20280715
+SUMMARY:Hilloula · Vierge de Ludomir
+DESCRIPTION:20 Tamouz · cimetière juif du mont des Oliviers\, Israël. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#q4530047
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77347;35.24284
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Vierge de Ludomir
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q682957-20271102@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Hilloula · Shlomo Goren
+DESCRIPTION:2 Heshvan · cimetière juif du mont des Oliviers\, Israël. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#q682957
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77384;35.24325
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Shlomo Goren
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q682957-20281022@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281022
+DTEND;VALUE=DATE:20281023
+SUMMARY:Hilloula · Shlomo Goren
+DESCRIPTION:2 Heshvan · cimetière juif du mont des Oliviers\, Israël. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#q682957
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77384;35.24325
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Shlomo Goren
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q651247-20271005@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Hilloula · Yéhouda Hay Alkalay
+DESCRIPTION:4 Tichri · cimetière juif du mont des Oliviers\, Israël. La 
+ hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github.
+ io/tsadikim/#q651247
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77398;35.24289
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yéhouda Hay Alkalay
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q651247-20280924@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280924
+DTEND;VALUE=DATE:20280925
+SUMMARY:Hilloula · Yéhouda Hay Alkalay
+DESCRIPTION:4 Tichri · cimetière juif du mont des Oliviers\, Israël. La 
+ hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github.
+ io/tsadikim/#q651247
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77398;35.24289
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yéhouda Hay Alkalay
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q591507-20270924@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Hilloula · Joseph Sitruk
+DESCRIPTION:22 Eloul · cimetière juif du mont des Oliviers\, Israël. La 
+ hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github.
+ io/tsadikim/#q591507
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77431;35.24268
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Joseph Sitruk
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q591507-20280913@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280913
+DTEND;VALUE=DATE:20280914
+SUMMARY:Hilloula · Joseph Sitruk
+DESCRIPTION:22 Eloul · cimetière juif du mont des Oliviers\, Israël. La 
+ hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github.
+ io/tsadikim/#q591507
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77431;35.24268
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Joseph Sitruk
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q500484-20270201@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Hilloula · Isser Yehuda Unterman
+DESCRIPTION:24 Chevat · cimetière juif du mont des Oliviers\, Israël. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#q500484
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77399;35.24356
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Isser Yehuda Unterman
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q500484-20280221@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280221
+DTEND;VALUE=DATE:20280222
+SUMMARY:Hilloula · Isser Yehuda Unterman
+DESCRIPTION:24 Chevat · cimetière juif du mont des Oliviers\, Israël. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#q500484
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77399;35.24356
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Isser Yehuda Unterman
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q467529-20270711@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Hilloula · Jacob Saphir
+DESCRIPTION:6 Tamouz · cimetière juif du mont des Oliviers\, Israël. La 
+ hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github.
+ io/tsadikim/#q467529
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77357;35.24252
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Jacob Saphir
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q467529-20280630@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280630
+DTEND;VALUE=DATE:20280701
+SUMMARY:Hilloula · Jacob Saphir
+DESCRIPTION:6 Tamouz · cimetière juif du mont des Oliviers\, Israël. La 
+ hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github.
+ io/tsadikim/#q467529
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77357;35.24252
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Jacob Saphir
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1828731-20270502@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Hilloula · Meir Just
+DESCRIPTION:25 Nissan · cimetière juif du mont des Oliviers\, Israël. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#q1828731
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77325;35.24298
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Meir Just
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1828731-20280421@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280421
+DTEND;VALUE=DATE:20280422
+SUMMARY:Hilloula · Meir Just
+DESCRIPTION:25 Nissan · cimetière juif du mont des Oliviers\, Israël. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#q1828731
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77325;35.24298
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Meir Just
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1706746-20270226@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Hilloula · Yossef Haïm Sonnenfeld
+DESCRIPTION:19 Adar I · cimetière juif du mont des Oliviers\, Israël. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#q1706746
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77691;35.241043
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yossef Haïm Sonnenfeld
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1706746-20280317@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280317
+DTEND;VALUE=DATE:20280318
+SUMMARY:Hilloula · Yossef Haïm Sonnenfeld
+DESCRIPTION:19 Adar I · cimetière juif du mont des Oliviers\, Israël. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#q1706746
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77691;35.241043
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yossef Haïm Sonnenfeld
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1686101-20270315@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Hilloula · Yehiel Mikhal Pines
+DESCRIPTION:6 Adar II · cimetière juif du mont des Oliviers\, Israël. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#q1686101
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77364;35.24343
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yehiel Mikhal Pines
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1686101-20280304@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280304
+DTEND;VALUE=DATE:20280305
+SUMMARY:Hilloula · Yehiel Mikhal Pines
+DESCRIPTION:6 Adar II · cimetière juif du mont des Oliviers\, Israël. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#q1686101
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77364;35.24343
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yehiel Mikhal Pines
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2778216-20270107@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Hilloula · Yehoshua Leib Diskin
+DESCRIPTION:28 Tevet · cimetière juif du mont des Oliviers\, Israël. La 
+ hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github.
+ io/tsadikim/#q2778216
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77424;35.24362
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yehoshua Leib Diskin
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2778216-20280127@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+SUMMARY:Hilloula · Yehoshua Leib Diskin
+DESCRIPTION:28 Tevet · cimetière juif du mont des Oliviers\, Israël. La 
+ hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github.
+ io/tsadikim/#q2778216
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77424;35.24362
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yehoshua Leib Diskin
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2704231-20270323@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Hilloula · Zvi Yehouda Kook
+DESCRIPTION:14 Adar · cimetière juif du mont des Oliviers\, Israël. La h
+ illoula commence la veille au coucher du soleil.\nhttps://eserraf.github.i
+ o/tsadikim/#q2704231
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77408;35.24328
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Zvi Yehouda Kook
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2704231-20280312@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280312
+DTEND;VALUE=DATE:20280313
+SUMMARY:Hilloula · Zvi Yehouda Kook
+DESCRIPTION:14 Adar · cimetière juif du mont des Oliviers\, Israël. La h
+ illoula commence la veille au coucher du soleil.\nhttps://eserraf.github.i
+ o/tsadikim/#q2704231
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77408;35.24328
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Zvi Yehouda Kook
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2091430-20270206@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Hilloula · Nosson Tzvi Finkel
+DESCRIPTION:29 Chevat · cimetière juif du mont des Oliviers\, Israël. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#q2091430
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77378;35.24268
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Nosson Tzvi Finkel
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2091430-20280226@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:Hilloula · Nosson Tzvi Finkel
+DESCRIPTION:29 Chevat · cimetière juif du mont des Oliviers\, Israël. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#q2091430
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77378;35.24268
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Nosson Tzvi Finkel
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2090979-20270805@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Hilloula · Yitzchok Tuvia Weiss
+DESCRIPTION:2 Av · cimetière juif du mont des Oliviers\, Israël. La hill
+ oula commence la veille au coucher du soleil.\nhttps://eserraf.github.io/t
+ sadikim/#q2090979
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77387;35.24233
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yitzchok Tuvia Weiss
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q2090979-20280725@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280725
+DTEND;VALUE=DATE:20280726
+SUMMARY:Hilloula · Yitzchok Tuvia Weiss
+DESCRIPTION:2 Av · cimetière juif du mont des Oliviers\, Israël. La hill
+ oula commence la veille au coucher du soleil.\nhttps://eserraf.github.io/t
+ sadikim/#q2090979
+LOCATION:cimetière juif du mont des Oliviers\, Israël
+GEO:31.77387;35.24233
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Yitzchok Tuvia Weiss
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q937451-20271014@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Hilloula · Shmuel Schneersohn
+DESCRIPTION:13 Tichri · Cimetière juif de Loubavitch\, Russie. La hilloul
+ a commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsad
+ ikim/#q937451
+LOCATION:Cimetière juif de Loubavitch\, Russie
+GEO:54.83367;30.95707
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Shmuel Schneersohn
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q937451-20281003@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281003
+DTEND;VALUE=DATE:20281004
+SUMMARY:Hilloula · Shmuel Schneersohn
+DESCRIPTION:13 Tichri · Cimetière juif de Loubavitch\, Russie. La hilloul
+ a commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsad
+ ikim/#q937451
+LOCATION:Cimetière juif de Loubavitch\, Russie
+GEO:54.83367;30.95707
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Shmuel Schneersohn
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q76985-20270106@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Hilloula · Samson Raphael Hirsch
+DESCRIPTION:27 Tevet · ancien cimetière juif\, Allemagne. La hilloula com
+ mence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/
+ #q76985
+LOCATION:ancien cimetière juif\, Allemagne
+GEO:50.1329;8.69225
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Samson Raphael Hirsch
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q76985-20280126@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Hilloula · Samson Raphael Hirsch
+DESCRIPTION:27 Tevet · ancien cimetière juif\, Allemagne. La hilloula com
+ mence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/
+ #q76985
+LOCATION:ancien cimetière juif\, Allemagne
+GEO:50.1329;8.69225
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Samson Raphael Hirsch
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q4663644-20271212@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:Hilloula · Abba Hillel Silver
+DESCRIPTION:12 Kislev · Cimetière Mayfield\, États-Unis. La hilloula com
+ mence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/
+ #q4663644
+LOCATION:Cimetière Mayfield\, États-Unis
+GEO:41.51386;-81.58228
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Abba Hillel Silver
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q4663644-20281130@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281130
+DTEND;VALUE=DATE:20281201
+SUMMARY:Hilloula · Abba Hillel Silver
+DESCRIPTION:12 Kislev · Cimetière Mayfield\, États-Unis. La hilloula com
+ mence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/
+ #q4663644
+LOCATION:Cimetière Mayfield\, États-Unis
+GEO:41.51386;-81.58228
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Abba Hillel Silver
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q1968142-20280104@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:Hilloula · Levi Yitzchak Schneerson
+DESCRIPTION:5 Tevet · Cimetière central\, Kazakhstan. La hilloula commenc
+ e la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q19
+ 68142
+LOCATION:Cimetière central\, Kazakhstan
+GEO:43.27131;76.90581
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Levi Yitzchak Schneerson
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q16128983-20270525@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Hilloula · Rabbi Avner Israël HaTsarfati
+DESCRIPTION:18 Iyar · Lag BaOmer · Cimetière juif de Fès\, Maroc. La hi
+ lloula commence la veille au coucher du soleil.\nhttps://eserraf.github.io
+ /tsadikim/#q16128983
+LOCATION:Cimetière juif de Fès\, Maroc
+GEO:34.0516;-4.99353
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Avner Israël HaTsarfati
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q16128983-20280514@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:Hilloula · Rabbi Avner Israël HaTsarfati
+DESCRIPTION:18 Iyar · Lag BaOmer · Cimetière juif de Fès\, Maroc. La hi
+ lloula commence la veille au coucher du soleil.\nhttps://eserraf.github.io
+ /tsadikim/#q16128983
+LOCATION:Cimetière juif de Fès\, Maroc
+GEO:34.0516;-4.99353
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Avner Israël HaTsarfati
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q6119534-20280101@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Hilloula · Rabbi Yaakov Ibn Tsour
+DESCRIPTION:2 Tevet · Cimetière juif de Fès\, Maroc. La hilloula commenc
+ e la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q61
+ 19534
+LOCATION:Cimetière juif de Fès\, Maroc
+GEO:34.05127;-4.99267
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yaakov Ibn Tsour
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-raphael-moshe-elbaz-20270525@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Hilloula · Rabbi Raphaël Moché Elbaz
+DESCRIPTION:18 Iyar · Lag BaOmer · Cimetière juif de Sefrou\, Maroc. La 
+ hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github.
+ io/tsadikim/#ma-raphael-moshe-elbaz
+LOCATION:Cimetière juif de Sefrou\, Maroc
+GEO:33.83131;-4.83757
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Raphaël Moché Elbaz
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-raphael-moshe-elbaz-20280514@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:Hilloula · Rabbi Raphaël Moché Elbaz
+DESCRIPTION:18 Iyar · Lag BaOmer · Cimetière juif de Sefrou\, Maroc. La 
+ hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github.
+ io/tsadikim/#ma-raphael-moshe-elbaz
+LOCATION:Cimetière juif de Sefrou\, Maroc
+GEO:33.83131;-4.83757
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Raphaël Moché Elbaz
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-yehouda-elbaz-20270123@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Hilloula · Rabbi Yehouda Elbaz
+DESCRIPTION:15 Chevat · Cimetière juif de Sefrou\, Maroc. La hilloula com
+ mence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/
+ #ma-yehouda-elbaz
+LOCATION:Cimetière juif de Sefrou\, Maroc
+GEO:33.82881;-4.83632
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yehouda Elbaz
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-yehouda-elbaz-20280212@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280212
+DTEND;VALUE=DATE:20280213
+SUMMARY:Hilloula · Rabbi Yehouda Elbaz
+DESCRIPTION:15 Chevat · Cimetière juif de Sefrou\, Maroc. La hilloula com
+ mence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/
+ #ma-yehouda-elbaz
+LOCATION:Cimetière juif de Sefrou\, Maroc
+GEO:33.82881;-4.83632
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yehouda Elbaz
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-amor-abitbol-20270109@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Hilloula · Rabbi Amor Abitbol
+DESCRIPTION:1 Chevat · Cimetière juif de Sefrou\, Maroc. La hilloula comm
+ ence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#
+ ma-amor-abitbol
+LOCATION:Cimetière juif de Sefrou\, Maroc
+GEO:33.83215;-4.83498
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Amor Abitbol
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-amor-abitbol-20280129@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280129
+DTEND;VALUE=DATE:20280130
+SUMMARY:Hilloula · Rabbi Amor Abitbol
+DESCRIPTION:1 Chevat · Cimetière juif de Sefrou\, Maroc. La hilloula comm
+ ence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#
+ ma-amor-abitbol
+LOCATION:Cimetière juif de Sefrou\, Maroc
+GEO:33.83215;-4.83498
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Amor Abitbol
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-shaoul-abitbol-20270927@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Hilloula · Rabbi Chaoul Yechoua Abitbol
+DESCRIPTION:25 Eloul · Cimetière juif de Sefrou\, Maroc. La hilloula comm
+ ence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#
+ ma-shaoul-abitbol
+LOCATION:Cimetière juif de Sefrou\, Maroc
+GEO:33.83008;-4.83935
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Chaoul Yechoua Abitbol
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-shaoul-abitbol-20280916@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280916
+DTEND;VALUE=DATE:20280917
+SUMMARY:Hilloula · Rabbi Chaoul Yechoua Abitbol
+DESCRIPTION:25 Eloul · Cimetière juif de Sefrou\, Maroc. La hilloula comm
+ ence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#
+ ma-shaoul-abitbol
+LOCATION:Cimetière juif de Sefrou\, Maroc
+GEO:33.83008;-4.83935
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Chaoul Yechoua Abitbol
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-raphael-berdugo-20271022@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Hilloula · Rabbi Raphaël Berdugo
+DESCRIPTION:21 Tichri · Cimetière juif de Meknès\, Maroc. La hilloula co
+ mmence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim
+ /#ma-raphael-berdugo
+LOCATION:Cimetière juif de Meknès\, Maroc
+GEO:33.88831;-5.55557
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Raphaël Berdugo
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-raphael-berdugo-20281011@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281011
+DTEND;VALUE=DATE:20281012
+SUMMARY:Hilloula · Rabbi Raphaël Berdugo
+DESCRIPTION:21 Tichri · Cimetière juif de Meknès\, Maroc. La hilloula co
+ mmence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim
+ /#ma-raphael-berdugo
+LOCATION:Cimetière juif de Meknès\, Maroc
+GEO:33.88831;-5.55557
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Raphaël Berdugo
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-david-ben-hassine-20270715@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Hilloula · Rabbi David ben Hassine
+DESCRIPTION:10 Tamouz · Cimetière juif de Meknès\, Maroc. La hilloula co
+ mmence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim
+ /#ma-david-ben-hassine
+LOCATION:Cimetière juif de Meknès\, Maroc
+GEO:33.88581;-5.55432
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi David ben Hassine
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-david-ben-hassine-20280704@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280704
+DTEND;VALUE=DATE:20280705
+SUMMARY:Hilloula · Rabbi David ben Hassine
+DESCRIPTION:10 Tamouz · Cimetière juif de Meknès\, Maroc. La hilloula co
+ mmence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim
+ /#ma-david-ben-hassine
+LOCATION:Cimetière juif de Meknès\, Maroc
+GEO:33.88581;-5.55432
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi David ben Hassine
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-yaakov-berdugo-20270901@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Hilloula · Rabbi Yaakov Berdugo
+DESCRIPTION:29 Av · Cimetière juif de Meknès\, Maroc. La hilloula commen
+ ce la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#ma
+ -yaakov-berdugo
+LOCATION:Cimetière juif de Meknès\, Maroc
+GEO:33.88708;-5.55735
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yaakov Berdugo
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-yaakov-berdugo-20280821@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280821
+DTEND;VALUE=DATE:20280822
+SUMMARY:Hilloula · Rabbi Yaakov Berdugo
+DESCRIPTION:29 Av · Cimetière juif de Meknès\, Maroc. La hilloula commen
+ ce la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#ma
+ -yaakov-berdugo
+LOCATION:Cimetière juif de Meknès\, Maroc
+GEO:33.88708;-5.55735
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yaakov Berdugo
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-petahia-berdugo-20270326@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Hilloula · Rabbi Peta’hia Mordekhaï Berdugo
+DESCRIPTION:17 Adar · Cimetière juif de Meknès\, Maroc. La hilloula comm
+ ence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#
+ ma-petahia-berdugo
+LOCATION:Cimetière juif de Meknès\, Maroc
+GEO:33.88606;-5.55177
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Peta’hia Mordekhaï Ber
+ dugo
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-petahia-berdugo-20280315@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280315
+DTEND;VALUE=DATE:20280316
+SUMMARY:Hilloula · Rabbi Peta’hia Mordekhaï Berdugo
+DESCRIPTION:17 Adar · Cimetière juif de Meknès\, Maroc. La hilloula comm
+ ence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#
+ ma-petahia-berdugo
+LOCATION:Cimetière juif de Meknès\, Maroc
+GEO:33.88606;-5.55177
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Peta’hia Mordekhaï Ber
+ dugo
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-eliezer-davila-20270210@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Hilloula · Rabbi Éliézer Davila
+DESCRIPTION:3 Adar I · Cimetière juif de Rabat\, Maroc. La hilloula comme
+ nce la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#m
+ a-eliezer-davila
+LOCATION:Cimetière juif de Rabat\, Maroc
+GEO:34.02431;-6.83557
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Éliézer Davila
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-eliezer-davila-20280301@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280301
+DTEND;VALUE=DATE:20280302
+SUMMARY:Hilloula · Rabbi Éliézer Davila
+DESCRIPTION:3 Adar I · Cimetière juif de Rabat\, Maroc. La hilloula comme
+ nce la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#m
+ a-eliezer-davila
+LOCATION:Cimetière juif de Rabat\, Maroc
+GEO:34.02431;-6.83557
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Éliézer Davila
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-shalom-zaoui-20271229@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:Hilloula · Rabbi Chalom Zaoui
+DESCRIPTION:29 Kislev · Cimetière juif de Rabat\, Maroc. La hilloula comm
+ ence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#
+ ma-shalom-zaoui
+LOCATION:Cimetière juif de Rabat\, Maroc
+GEO:34.02181;-6.83432
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Chalom Zaoui
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-shalom-zaoui-20281217@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281217
+DTEND;VALUE=DATE:20281218
+SUMMARY:Hilloula · Rabbi Chalom Zaoui
+DESCRIPTION:29 Kislev · Cimetière juif de Rabat\, Maroc. La hilloula comm
+ ence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#
+ ma-shalom-zaoui
+LOCATION:Cimetière juif de Rabat\, Maroc
+GEO:34.02181;-6.83432
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Chalom Zaoui
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-moul-ness-20270525@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Hilloula · Rabbi Abraham Moul Ness
+DESCRIPTION:18 Iyar · Lag BaOmer · Azemmour\, Maroc. La hilloula commence
+  la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#ma-m
+ oul-ness
+LOCATION:Azemmour\, Maroc
+GEO:33.28781;-8.34306
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Abraham Moul Ness
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-moul-ness-20280514@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:Hilloula · Rabbi Abraham Moul Ness
+DESCRIPTION:18 Iyar · Lag BaOmer · Azemmour\, Maroc. La hilloula commence
+  la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#ma-m
+ oul-ness
+LOCATION:Azemmour\, Maroc
+GEO:33.28781;-8.34306
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Abraham Moul Ness
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-baroukh-assabag-20270311@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Hilloula · Rabbi Baroukh Assabag
+DESCRIPTION:2 Adar · Safi\, Maroc. La hilloula commence la veille au couch
+ er du soleil.\nhttps://eserraf.github.io/tsadikim/#ma-baroukh-assabag
+LOCATION:Safi\, Maroc
+GEO:32.29771;-9.23702
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Baroukh Assabag
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-baroukh-assabag-20280229@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280229
+DTEND;VALUE=DATE:20280301
+SUMMARY:Hilloula · Rabbi Baroukh Assabag
+DESCRIPTION:2 Adar · Safi\, Maroc. La hilloula commence la veille au couch
+ er du soleil.\nhttps://eserraf.github.io/tsadikim/#ma-baroukh-assabag
+LOCATION:Safi\, Maroc
+GEO:32.29771;-9.23702
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Baroukh Assabag
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-awrioual-20270525@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Hilloula · Rabbi Abraham Awrioual
+DESCRIPTION:18 Iyar · Lag BaOmer · Colline près de Settat\, Maroc. La hi
+ lloula commence la veille au coucher du soleil.\nhttps://eserraf.github.io
+ /tsadikim/#ma-awrioual
+LOCATION:Colline près de Settat\, Maroc
+GEO:33.00181;-7.61766
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Abraham Awrioual
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-awrioual-20280514@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:Hilloula · Rabbi Abraham Awrioual
+DESCRIPTION:18 Iyar · Lag BaOmer · Colline près de Settat\, Maroc. La hi
+ lloula commence la veille au coucher du soleil.\nhttps://eserraf.github.io
+ /tsadikim/#ma-awrioual
+LOCATION:Colline près de Settat\, Maroc
+GEO:33.00181;-7.61766
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Abraham Awrioual
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-yahia-lakhdar-20270525@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Hilloula · Rabbi Yahia Lakhdar
+DESCRIPTION:18 Iyar · Lag BaOmer · Sidi Eddahbi\, près de Ben Ahmed\, Ma
+ roc. La hilloula commence la veille au coucher du soleil.\nhttps://eserraf
+ .github.io/tsadikim/#ma-yahia-lakhdar
+LOCATION:Sidi Eddahbi\, près de Ben Ahmed\, Maroc
+GEO:33.06751;-7.25106
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yahia Lakhdar
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-yahia-lakhdar-20280514@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:Hilloula · Rabbi Yahia Lakhdar
+DESCRIPTION:18 Iyar · Lag BaOmer · Sidi Eddahbi\, près de Ben Ahmed\, Ma
+ roc. La hilloula commence la veille au coucher du soleil.\nhttps://eserraf
+ .github.io/tsadikim/#ma-yahia-lakhdar
+LOCATION:Sidi Eddahbi\, près de Ben Ahmed\, Maroc
+GEO:33.06751;-7.25106
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yahia Lakhdar
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-ben-walid-20270318@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Hilloula · Rabbi Its’hak Ben Walid
+DESCRIPTION:9 Adar · Cimetière juif de Tétouan (mont Dersa)\, Maroc. La 
+ hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github.
+ io/tsadikim/#ma-ben-walid
+LOCATION:Cimetière juif de Tétouan (mont Dersa)\, Maroc
+GEO:35.57781;-5.36109
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Its’hak Ben Walid
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-ben-walid-20280307@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280307
+DTEND;VALUE=DATE:20280308
+SUMMARY:Hilloula · Rabbi Its’hak Ben Walid
+DESCRIPTION:9 Adar · Cimetière juif de Tétouan (mont Dersa)\, Maroc. La 
+ hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github.
+ io/tsadikim/#ma-ben-walid
+LOCATION:Cimetière juif de Tétouan (mont Dersa)\, Maroc
+GEO:35.57781;-5.36109
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Its’hak Ben Walid
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-pinhas-hacohen-20261224@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Hilloula · Rabbi Pin’has HaCohen
+DESCRIPTION:14 Tevet · Cimetière juif de Marrakech (Miâara)\, Maroc. La 
+ hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github.
+ io/tsadikim/#ma-pinhas-hacohen
+LOCATION:Cimetière juif de Marrakech (Miâara)\, Maroc
+GEO:31.6202;-7.97929
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Pin’has HaCohen
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-pinhas-hacohen-20280113@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280113
+DTEND;VALUE=DATE:20280114
+SUMMARY:Hilloula · Rabbi Pin’has HaCohen
+DESCRIPTION:14 Tevet · Cimetière juif de Marrakech (Miâara)\, Maroc. La 
+ hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github.
+ io/tsadikim/#ma-pinhas-hacohen
+LOCATION:Cimetière juif de Marrakech (Miâara)\, Maroc
+GEO:31.6202;-7.97929
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Pin’has HaCohen
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-hanania-hacohen-20270525@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Hilloula · Rabbi Hanania HaCohen
+DESCRIPTION:18 Iyar · Lag BaOmer · Cimetière juif de Marrakech (Miâara)
+ \, Maroc. La hilloula commence la veille au coucher du soleil.\nhttps://es
+ erraf.github.io/tsadikim/#ma-hanania-hacohen
+LOCATION:Cimetière juif de Marrakech (Miâara)\, Maroc
+GEO:31.61974;-7.97994
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Hanania HaCohen
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-hanania-hacohen-20280514@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:Hilloula · Rabbi Hanania HaCohen
+DESCRIPTION:18 Iyar · Lag BaOmer · Cimetière juif de Marrakech (Miâara)
+ \, Maroc. La hilloula commence la veille au coucher du soleil.\nhttps://es
+ erraf.github.io/tsadikim/#ma-hanania-hacohen
+LOCATION:Cimetière juif de Marrakech (Miâara)\, Maroc
+GEO:31.61974;-7.97994
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Hanania HaCohen
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-elazar-halevi-20271031@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Hilloula · Rabbi Élazar HaLévi
+DESCRIPTION:30 Tichri · Cimetière juif de Marrakech (Miâara)\, Maroc. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#ma-elazar-halevi
+LOCATION:Cimetière juif de Marrakech (Miâara)\, Maroc
+GEO:31.61927;-7.97883
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Élazar HaLévi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-elazar-halevi-20281020@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281020
+DTEND;VALUE=DATE:20281021
+SUMMARY:Hilloula · Rabbi Élazar HaLévi
+DESCRIPTION:30 Tichri · Cimetière juif de Marrakech (Miâara)\, Maroc. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#ma-elazar-halevi
+LOCATION:Cimetière juif de Marrakech (Miâara)\, Maroc
+GEO:31.61927;-7.97883
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Élazar HaLévi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-abraham-abitbol-mk-20270319@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Hilloula · Rabbi Abraham Abitbol
+DESCRIPTION:10 Adar · Cimetière juif de Marrakech (Miâara)\, Maroc. La h
+ illoula commence la veille au coucher du soleil.\nhttps://eserraf.github.i
+ o/tsadikim/#ma-abraham-abitbol-mk
+LOCATION:Cimetière juif de Marrakech (Miâara)\, Maroc
+GEO:31.62052;-7.97834
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Abraham Abitbol
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-abraham-abitbol-mk-20280308@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280308
+DTEND;VALUE=DATE:20280309
+SUMMARY:Hilloula · Rabbi Abraham Abitbol
+DESCRIPTION:10 Adar · Cimetière juif de Marrakech (Miâara)\, Maroc. La h
+ illoula commence la veille au coucher du soleil.\nhttps://eserraf.github.i
+ o/tsadikim/#ma-abraham-abitbol-mk
+LOCATION:Cimetière juif de Marrakech (Miâara)\, Maroc
+GEO:31.62052;-7.97834
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Abraham Abitbol
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-habib-mizrahi-20270525@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Hilloula · Rabbi Habib HaMizra’hi
+DESCRIPTION:18 Iyar · Lag BaOmer · Aït Ourir\, au sud-est de Marrakech\,
+  Maroc. La hilloula commence la veille au coucher du soleil.\nhttps://eser
+ raf.github.io/tsadikim/#ma-habib-mizrahi
+LOCATION:Aït Ourir\, au sud-est de Marrakech\, Maroc
+GEO:31.56481;-7.66604
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Habib HaMizra’hi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-habib-mizrahi-20280514@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:Hilloula · Rabbi Habib HaMizra’hi
+DESCRIPTION:18 Iyar · Lag BaOmer · Aït Ourir\, au sud-est de Marrakech\,
+  Maroc. La hilloula commence la veille au coucher du soleil.\nhttps://eser
+ raf.github.io/tsadikim/#ma-habib-mizrahi
+LOCATION:Aït Ourir\, au sud-est de Marrakech\, Maroc
+GEO:31.56481;-7.66604
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Habib HaMizra’hi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-moul-lma-20270525@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Hilloula · Rabbi Yaakov Na’hmias Ashkénazi\, Moul Lma
+DESCRIPTION:18 Iyar · Lag BaOmer · Sidi Rahal\, route de Demnate\, Maroc.
+  La hilloula commence la veille au coucher du soleil.\nhttps://eserraf.git
+ hub.io/tsadikim/#ma-moul-lma
+LOCATION:Sidi Rahal\, route de Demnate\, Maroc
+GEO:31.65081;-7.46774
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yaakov Na’hmias Ashkén
+ azi\, Moul Lma
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-moul-lma-20280514@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:Hilloula · Rabbi Yaakov Na’hmias Ashkénazi\, Moul Lma
+DESCRIPTION:18 Iyar · Lag BaOmer · Sidi Rahal\, route de Demnate\, Maroc.
+  La hilloula commence la veille au coucher du soleil.\nhttps://eserraf.git
+ hub.io/tsadikim/#ma-moul-lma
+LOCATION:Sidi Rahal\, route de Demnate\, Maroc
+GEO:31.65081;-7.46774
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yaakov Na’hmias Ashkén
+ azi\, Moul Lma
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-moulay-ighi-20270525@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Hilloula · Rabbi David Lashkar\, Moulay Ighi
+DESCRIPTION:18 Iyar · Lag BaOmer · Moulay Ighi\, Haut Atlas (route Marrak
+ ech-Ouarzazate)\, Maroc. La hilloula commence la veille au coucher du sole
+ il.\nhttps://eserraf.github.io/tsadikim/#ma-moulay-ighi
+LOCATION:Moulay Ighi\, Haut Atlas (route Marrakech-Ouarzazate)\, Maroc
+GEO:31.40081;-7.36104
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi David Lashkar\, Moulay Ig
+ hi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-moulay-ighi-20280514@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:Hilloula · Rabbi David Lashkar\, Moulay Ighi
+DESCRIPTION:18 Iyar · Lag BaOmer · Moulay Ighi\, Haut Atlas (route Marrak
+ ech-Ouarzazate)\, Maroc. La hilloula commence la veille au coucher du sole
+ il.\nhttps://eserraf.github.io/tsadikim/#ma-moulay-ighi
+LOCATION:Moulay Ighi\, Haut Atlas (route Marrakech-Ouarzazate)\, Maroc
+GEO:31.40081;-7.36104
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi David Lashkar\, Moulay Ig
+ hi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-daniel-hashomer-20270903@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Hilloula · Rabbi Daniel HaChomer Ashkénazi
+DESCRIPTION:1 Eloul · Touama\, Haouz de Marrakech\, Maroc. La hilloula com
+ mence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/
+ #ma-daniel-hashomer
+LOCATION:Touama\, Haouz de Marrakech\, Maroc
+GEO:31.53081;-7.48104
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Daniel HaChomer Ashkénaz
+ i
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-daniel-hashomer-20280823@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280823
+DTEND;VALUE=DATE:20280824
+SUMMARY:Hilloula · Rabbi Daniel HaChomer Ashkénazi
+DESCRIPTION:1 Eloul · Touama\, Haouz de Marrakech\, Maroc. La hilloula com
+ mence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/
+ #ma-daniel-hashomer
+LOCATION:Touama\, Haouz de Marrakech\, Maroc
+GEO:31.53081;-7.48104
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Daniel HaChomer Ashkénaz
+ i
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-david-draa-20270525@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Hilloula · Rabbi David HaLévi Drâa
+DESCRIPTION:18 Iyar · Lag BaOmer · Cimetière juif de Demnate\, Maroc. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#ma-david-draa
+LOCATION:Cimetière juif de Demnate\, Maroc
+GEO:31.73191;-7.03714
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi David HaLévi Drâa
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-david-draa-20280514@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:Hilloula · Rabbi David HaLévi Drâa
+DESCRIPTION:18 Iyar · Lag BaOmer · Cimetière juif de Demnate\, Maroc. La
+  hilloula commence la veille au coucher du soleil.\nhttps://eserraf.github
+ .io/tsadikim/#ma-david-draa
+LOCATION:Cimetière juif de Demnate\, Maroc
+GEO:31.73191;-7.03714
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi David HaLévi Drâa
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-david-ben-yamin-20270525@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Hilloula · Rabbi David ben Yamin
+DESCRIPTION:18 Iyar · Lag BaOmer · Beni Mellal\, Maroc. La hilloula comme
+ nce la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#m
+ a-david-ben-yamin
+LOCATION:Beni Mellal\, Maroc
+GEO:32.33811;-6.35085
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi David ben Yamin
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-david-ben-yamin-20280514@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:Hilloula · Rabbi David ben Yamin
+DESCRIPTION:18 Iyar · Lag BaOmer · Beni Mellal\, Maroc. La hilloula comme
+ nce la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#m
+ a-david-ben-yamin
+LOCATION:Beni Mellal\, Maroc
+GEO:32.33811;-6.35085
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi David ben Yamin
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-abraham-wazana-20280102@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280102
+DTEND;VALUE=DATE:20280103
+SUMMARY:Hilloula · Rabbi Abraham Wazana
+DESCRIPTION:3 Tevet · Région de Ouarzazate\, Maroc. La hilloula commence 
+ la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#ma-ab
+ raham-wazana
+LOCATION:Région de Ouarzazate\, Maroc
+GEO:30.91971;-6.89443
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Abraham Wazana
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-messod-abehssera-20270519@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Hilloula · Rabbi Messod Abehssera
+DESCRIPTION:12 Iyar · Rissani (Tafilalet)\, Maroc. La hilloula commence la
+  veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#ma-mess
+ od-abehssera
+LOCATION:Rissani (Tafilalet)\, Maroc
+GEO:31.28501;-4.26524
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Messod Abehssera
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-messod-abehssera-20280508@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+SUMMARY:Hilloula · Rabbi Messod Abehssera
+DESCRIPTION:12 Iyar · Rissani (Tafilalet)\, Maroc. La hilloula commence la
+  veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#ma-mess
+ od-abehssera
+LOCATION:Rissani (Tafilalet)\, Maroc
+GEO:31.28501;-4.26524
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Messod Abehssera
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-david-abehssera-20271214@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Hilloula · Rabbi David Abehssera
+DESCRIPTION:14 Kislev · Rissani (Tafilalet)\, Maroc. La hilloula commence 
+ la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#ma-da
+ vid-abehssera
+LOCATION:Rissani (Tafilalet)\, Maroc
+GEO:31.28251;-4.26403
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi David Abehssera
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-david-abehssera-20281202@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281202
+DTEND;VALUE=DATE:20281203
+SUMMARY:Hilloula · Rabbi David Abehssera
+DESCRIPTION:14 Kislev · Rissani (Tafilalet)\, Maroc. La hilloula commence 
+ la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#ma-da
+ vid-abehssera
+LOCATION:Rissani (Tafilalet)\, Maroc
+GEO:31.28251;-4.26403
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi David Abehssera
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-david-elkayam-20270417@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Hilloula · Rabbi David Elkayam
+DESCRIPTION:10 Nissan · Cimetière juif d’Essaouira\, Maroc. La hilloula
+  commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadi
+ kim/#ma-david-elkayam
+LOCATION:Cimetière juif d’Essaouira\, Maroc
+GEO:31.5177;-9.76469
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi David Elkayam
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-david-elkayam-20280406@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280406
+DTEND;VALUE=DATE:20280407
+SUMMARY:Hilloula · Rabbi David Elkayam
+DESCRIPTION:10 Nissan · Cimetière juif d’Essaouira\, Maroc. La hilloula
+  commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadi
+ kim/#ma-david-elkayam
+LOCATION:Cimetière juif d’Essaouira\, Maroc
+GEO:31.5177;-9.76469
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi David Elkayam
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-yossef-knafo-20271228@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Hilloula · Rabbi Yossef Knafo
+DESCRIPTION:28 Kislev · Cimetière juif d’Essaouira\, Maroc. La hilloula
+  commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadi
+ kim/#ma-yossef-knafo
+LOCATION:Cimetière juif d’Essaouira\, Maroc
+GEO:31.51677;-9.76423
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yossef Knafo
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-yossef-knafo-20281216@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281216
+DTEND;VALUE=DATE:20281217
+SUMMARY:Hilloula · Rabbi Yossef Knafo
+DESCRIPTION:28 Kislev · Cimetière juif d’Essaouira\, Maroc. La hilloula
+  commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadi
+ kim/#ma-yossef-knafo
+LOCATION:Cimetière juif d’Essaouira\, Maroc
+GEO:31.51677;-9.76423
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Yossef Knafo
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-baroukh-hacohen-20270905@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Hilloula · Rabbi Baroukh HaCohen
+DESCRIPTION:3 Eloul · Cimetière juif de Taroudant\, Maroc. La hilloula co
+ mmence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim
+ /#ma-baroukh-hacohen
+LOCATION:Cimetière juif de Taroudant\, Maroc
+GEO:30.46861;-8.87683
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Baroukh HaCohen
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-baroukh-hacohen-20280825@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280825
+DTEND;VALUE=DATE:20280826
+SUMMARY:Hilloula · Rabbi Baroukh HaCohen
+DESCRIPTION:3 Eloul · Cimetière juif de Taroudant\, Maroc. La hilloula co
+ mmence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim
+ /#ma-baroukh-hacohen
+LOCATION:Cimetière juif de Taroudant\, Maroc
+GEO:30.46861;-8.87683
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Baroukh HaCohen
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-baba-dodo-20270403@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Hilloula · Rabbi David ben Baroukh HaCohen\, Baba Dodo
+DESCRIPTION:25 Adar · Cimetière juif de Taroudant\, Maroc. La hilloula co
+ mmence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim
+ /#ma-baba-dodo
+LOCATION:Cimetière juif de Taroudant\, Maroc
+GEO:30.47111;-8.87803
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi David ben Baroukh HaCohen
+ \, Baba Dodo
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-baba-dodo-20280323@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280323
+DTEND;VALUE=DATE:20280324
+SUMMARY:Hilloula · Rabbi David ben Baroukh HaCohen\, Baba Dodo
+DESCRIPTION:25 Adar · Cimetière juif de Taroudant\, Maroc. La hilloula co
+ mmence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadikim
+ /#ma-baba-dodo
+LOCATION:Cimetière juif de Taroudant\, Maroc
+GEO:30.47111;-8.87803
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi David ben Baroukh HaCohen
+ \, Baba Dodo
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-shlomo-dana-20270704@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Hilloula · Rabbi Chlomo Dana
+DESCRIPTION:29 Sivan · Cimetière du Borgel\, Tunis\, Tunisie. La hilloula
+  commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadi
+ kim/#tn-shlomo-dana
+LOCATION:Cimetière du Borgel\, Tunis\, Tunisie
+GEO:36.8238;10.19009
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Chlomo Dana
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-shlomo-dana-20280623@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280623
+DTEND;VALUE=DATE:20280624
+SUMMARY:Hilloula · Rabbi Chlomo Dana
+DESCRIPTION:29 Sivan · Cimetière du Borgel\, Tunis\, Tunisie. La hilloula
+  commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadi
+ kim/#tn-shlomo-dana
+LOCATION:Cimetière du Borgel\, Tunis\, Tunisie
+GEO:36.8238;10.19009
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Chlomo Dana
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dz-rivash-20270904@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Hilloula · Rabbi Its’hak bar Chéchet\, le Rivach
+DESCRIPTION:2 Eloul · Cimetière de Saint-Eugène (Bologhine)\, Alger\, Al
+ gérie. La hilloula commence la veille au coucher du soleil.\nhttps://eser
+ raf.github.io/tsadikim/#dz-rivash
+LOCATION:Cimetière de Saint-Eugène (Bologhine)\, Alger\, Algérie
+GEO:36.79831;3.03789
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Its’hak bar Chéchet\, 
+ le Rivach
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dz-rivash-20280824@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280824
+DTEND;VALUE=DATE:20280825
+SUMMARY:Hilloula · Rabbi Its’hak bar Chéchet\, le Rivach
+DESCRIPTION:2 Eloul · Cimetière de Saint-Eugène (Bologhine)\, Alger\, Al
+ gérie. La hilloula commence la veille au coucher du soleil.\nhttps://eser
+ raf.github.io/tsadikim/#dz-rivash
+LOCATION:Cimetière de Saint-Eugène (Bologhine)\, Alger\, Algérie
+GEO:36.79831;3.03789
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Its’hak bar Chéchet\, 
+ le Rivach
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ly-shimon-lavi-20270818@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Hilloula · Rabbi Chimon Lavi
+DESCRIPTION:15 Av · Tripoli\, Libye. La hilloula commence la veille au cou
+ cher du soleil.\nhttps://eserraf.github.io/tsadikim/#ly-shimon-lavi
+LOCATION:Tripoli\, Libye
+GEO:32.88801;13.19025
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Chimon Lavi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ly-shimon-lavi-20280807@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280807
+DTEND;VALUE=DATE:20280808
+SUMMARY:Hilloula · Rabbi Chimon Lavi
+DESCRIPTION:15 Av · Tripoli\, Libye. La hilloula commence la veille au cou
+ cher du soleil.\nhttps://eserraf.github.io/tsadikim/#ly-shimon-lavi
+LOCATION:Tripoli\, Libye
+GEO:32.88801;13.19025
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Chimon Lavi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ly-rakkah-20270813@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Hilloula · Rabbi Messaoud ’Haï Rakka’h
+DESCRIPTION:10 Av · Tripoli\, Libye. La hilloula commence la veille au cou
+ cher du soleil.\nhttps://eserraf.github.io/tsadikim/#ly-rakkah
+LOCATION:Tripoli\, Libye
+GEO:32.88551;13.19148
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Messaoud ’Haï Rakka’
+ h
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ly-rakkah-20280802@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20280802
+DTEND;VALUE=DATE:20280803
+SUMMARY:Hilloula · Rabbi Messaoud ’Haï Rakka’h
+DESCRIPTION:10 Av · Tripoli\, Libye. La hilloula commence la veille au cou
+ cher du soleil.\nhttps://eserraf.github.io/tsadikim/#ly-rakkah
+LOCATION:Tripoli\, Libye
+GEO:32.88551;13.19148
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Rabbi Messaoud ’Haï Rakka’
+ h
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q319902-20271030@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Hilloula · Isaac Abravanel
+DESCRIPTION:29 Tichri · Padoue\, Italie. La hilloula commence la veille au
+  coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q319902
+LOCATION:Padoue\, Italie
+GEO:45.40778;11.87333
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Isaac Abravanel
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q319902-20281019@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281019
+DTEND;VALUE=DATE:20281020
+SUMMARY:Hilloula · Isaac Abravanel
+DESCRIPTION:29 Tichri · Padoue\, Italie. La hilloula commence la veille au
+  coucher du soleil.\nhttps://eserraf.github.io/tsadikim/#q319902
+LOCATION:Padoue\, Italie
+GEO:45.40778;11.87333
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de Isaac Abravanel
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q358291-20271207@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Hilloula · David Sintzheim
+DESCRIPTION:7 Kislev · cimetière du Père-Lachaise\, France. La hilloula 
+ commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadik
+ im/#q358291
+LOCATION:cimetière du Père-Lachaise\, France
+GEO:48.86111;2.3947
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de David Sintzheim
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:q358291-20281125@tsadikim
+DTSTAMP:20261220T153817Z
+DTSTART;VALUE=DATE:20281125
+DTEND;VALUE=DATE:20281126
+SUMMARY:Hilloula · David Sintzheim
+DESCRIPTION:7 Kislev · cimetière du Père-Lachaise\, France. La hilloula 
+ commence la veille au coucher du soleil.\nhttps://eserraf.github.io/tsadik
+ im/#q358291
+LOCATION:cimetière du Père-Lachaise\, France
+GEO:48.86111;2.3947
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ce soir commence la hilloula de David Sintzheim
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
