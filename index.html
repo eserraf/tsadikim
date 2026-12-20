@@ -639,6 +639,7 @@ blockquote{margin:0;padding:16px 18px;border-radius:18px;background:var(--gold-s
 .zhome{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;text-align:start;background:var(--card);border-radius:20px;padding:14px 16px;box-shadow:inset 0 0 0 1px var(--line);margin:-16px 0 16px}
 .zhome>svg{width:26px;height:26px;color:var(--gold-ink)}.zhome .k{display:block;font-size:13px;font-weight:700;color:var(--gold-ink)}
 .zhome b{display:block;font-size:17px}.zhome small{display:block;font-size:13.5px;color:var(--mute)}.zhome .go{font-size:26px;color:var(--mute)}
+.zhk{margin:0 0 16px}.zhk h3{font-size:21px}.zhk>p{line-height:1.5}.zhk .zhkn{font-size:12.5px;opacity:.85}.zhk .zacts{margin-top:10px}
 </style>
 </head>
 <body>
@@ -940,6 +941,7 @@ function renderHome(){
   <div class="cards2">${nextCard(up)}
    ${d?`<div class="disc" data-act="open" data-id="${esc(d.id)}"><div class="k">Découverte du jour</div><div class="he" lang="he">${esc(d.he)}</div><h3>${esc(d.n)}</h3><p>${esc(d.b)}</p><div class="acts"><button class="go pri" data-act="open" data-id="${esc(d.id)}">Lire la fiche</button><button class="go" data-act="random">Au hasard</button></div></div>`:''}</div>
   ${zHomeHTML()}
+  ${hkHomeHTML()}
   ${toolsHTML()}
   <h2 class="sec">Cette semaine<button data-tab="hilloulot" data-cv="hill">Toutes les hilloulot</button></h2>
   <div class="week">${week.length?week.map(({s,e})=>`<div class="row"><div class="day"><b>${e.dt.getDate()}</b><small>${FWD.format(e.dt)}</small></div><div class="txt" data-act="open" data-id="${esc(s.id)}"><b>${esc(s.n)}${s.v?SEAL:''}</b><small>${esc(hDate(s))}${s.hn?' · '+esc(s.hn):''} · ${esc(s.p)}</small></div>${chk(s.id)}</div>`).join(''):'<p class="empty">Aucune hilloula connue cette semaine.</p>'}</div>
@@ -2016,7 +2018,7 @@ function settingsHTML(){
   <div class="setp"><b>Rabbi Chimon bar Yohaï</b><span>Repose à Méron. Sa hilloula, Lag BaOmer, rassemble chaque année des centaines de milliers de personnes.</span></div>
   <h3 class="sh3">L’appli</h3>
   <div class="links"><button class="btn" data-sheet="zreg">${IC2.sun}Horaires et calendrier</button><button class="btn" data-sheet="installer">${IC2.phone}Installer l’appli</button><button class="btn" data-do="app-share">${IC2.share}Partager l’appli</button><button class="btn" data-sheet="sauvegarde">${IC.save}Sauvegarde</button><button class="btn" data-do="welcome">Revoir la présentation</button></div>
-  <p class="note">Tsadikim · version 8 · ${fmt(SITES.length)} lieux. Les mises à jour arrivent toutes seules.</p>`;
+  <p class="note">Tsadikim · version 9 · ${fmt(SITES.length)} lieux. Les mises à jour arrivent toutes seules.</p>`;
 }
 
 /* installation guidée */
@@ -2437,6 +2439,7 @@ function zDayHTML(P,today){
   const mv=w==6&&ZM.mevarchim(dn);
   if(mv){const two=ZM.toH(mv.first).d==30,days=two?[mv.first,mv.first+1]:[mv.first],m=mv.molad;
     h+=`<div class="zcard"><div class="k">Chabbat Mevarekhim</div><h3>Roch ’Hodech ${esc(mv.fr)}</h3><p>${days.map(d=>ZDL.format(zD(d))).join(' et ')}</p><p class="note">Molad : ${ZWL.format(zD(m.dn))} ${m.h} h ${m.min} min et ${m.ch} ’halakim (heure de Jérusalem).</p></div>`}
+  h+=hkCard(dn);
   // hilloulot du jour
   const hT=hillOn(dn),hN=hillOn(dn+1).filter(s=>!hT.includes(s));
   if(hT.length||hN.length){
@@ -2636,8 +2639,29 @@ document.addEventListener('change',e=>{
 });
 document.addEventListener('input',e=>{if(e.target.id=='zl-q'){zQ=e.target.value;const l=$('#zl-list');if(l)l.innerHTML=zCityList()}});
 // les horaires avancent avec l'heure
-setInterval(()=>{if(document.hidden||!ZM)return;if(tab=='hilloulot'&&cv=='jour'&&zFollow&&!sheetK)renderCal();if(tab=='accueil'){const z=$('#zhome');if(z)z.outerHTML=zHomeHTML()}},6e4);
-document.addEventListener('visibilitychange',()=>{if(document.hidden||!ZM)return;if(tab=='hilloulot')renderCal();if(tab=='accueil'){const z=$('#zhome');if(z)z.outerHTML=zHomeHTML()}});
+setInterval(()=>{if(document.hidden||!ZM)return;if(tab=='hilloulot'&&cv=='jour'&&zFollow&&!sheetK)renderCal();if(tab=='accueil'){const z=$('#zhome');if(z)z.outerHTML=zHomeHTML();const q=$('#hkhome');if(q&&q.querySelector('[data-v]')&&+q.querySelector('[data-v]').dataset.v!=ZM.todayIn(zBase().tz))q.outerHTML=hkHomeHTML()}},6e4);
+document.addEventListener('visibilitychange',()=>{if(document.hidden||!ZM)return;if(tab=='hilloulot')renderCal();if(tab=='accueil'){const z=$('#zhome');if(z)z.outerHTML=zHomeHTML();const q=$('#hkhome');if(q&&q.querySelector('[data-v]')&&+q.querySelector('[data-v]').dataset.v!=ZM.todayIn(zBase().tz))q.outerHTML=hkHomeHTML()}});
+
+/* halakha du jour */
+let HK=null,HKP=null;const HKY=new Map(),HMN={Tishri:7,Heshvan:8,Kislev:9,Tevet:10,Shevat:11,Nisan:1,Iyar:2,Sivan:3,Tamuz:4,Av:5,Elul:6};
+const HKN='Résumé rédigé pour l’appli, d’après les décisions de Rav Ovadia Yossef (Yalkout Yossef, ’Hazon Ovadia…). Pour un cas précis, demande à un rav.';
+function hkLoad(){if(HK||HKP)return;HKP=fetch('halakha.json').then(r=>r.ok?r.json():null).then(j=>{if(j&&j.g&&j.s){HK=j;hkRe()}}).catch(()=>{}).finally(()=>{if(!HK)setTimeout(()=>{HKP=null},3e4)})}
+function hkRe(){const z=$('#hkhome');if(z)z.outerHTML=hkHomeHTML();if(tab=='hilloulot'&&cv=='jour'&&!sheetK)renderCal()}
+function hkYear(y){let a=HKY.get(y);if(a)return a;const r=ZM.rh(y),n=ZM.ylen(y);a=new Array(n).fill(null);
+  for(const g of HK.s){const m=g.m=='Adar'?(ZM.leap(y)?13:12):HMN[g.m],st=m&&ZM.fromH(y,m,g.d);if(st==null)continue;
+    g.h.forEach((x,i)=>{const j=st-r+i;if(j>=0&&j<n&&!a[j])a[j]=x})}
+  let k=0;for(let j=0;j<n;j++)if(!a[j])a[j]=HK.g[k++%HK.g.length];
+  HKY.set(y,a);return a}
+function hkOf(dn){if(!HK||!ZM){hkLoad();return null}const y=ZM.toH(dn).y;return hkYear(y)[dn-ZM.rh(y)]||null}
+function hkCard(dn,home){const x=hkOf(dn);if(!x)return '';
+  return `<div class="zcard zhk"${home?' id="hkhome"':''}><div class="k">Halakha du jour · d’après Rav Ovadia Yossef</div><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p><p class="note">Source : ${esc(x[2])}</p><p class="note zhkn">${HKN}</p><div class="links zacts"><button class="btn" data-do="zm-hks" data-v="${dn}">${IC2.share}Partager</button>${home?`<button class="btn" data-tab="hilloulot" data-cv="jour">${IC2.sun}Calendrier</button>`:''}</div></div>`}
+function hkHomeHTML(){try{if(!ZM)return '';return hkCard(ZM.todayIn(zBase().tz),1)||'<div id="hkhome" hidden></div>'}catch(e){return ''}}
+async function hkShare(dn){const x=hkOf(dn);if(!x)return;const u=siteURL();
+  const text=[`Halakha du jour · ${ZDF.format(zD(dn))}`,'',x[0],x[1],'',`Source : ${x[2]}`,`Résumé d’après les décisions de Rav Ovadia Yossef · appli Tsadikim${u?' · '+u:''}`].join('\n');
+  try{if(navigator.share){await navigator.share({text});return}}catch(e){if(e&&e.name=='AbortError')return}
+  try{await navigator.clipboard.writeText(text);toast('Halakha copiée : colle-la où tu veux')}catch(e){toast('Partage impossible ici')}}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-do="zm-hks"]');if(a)hkShare(+a.getAttribute('data-v'))});
+hkLoad();
 
 /* clics des nouveautés 2 */
 document.addEventListener('click',async e=>{
