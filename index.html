@@ -4,8 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Carte des tsadikim</title>
-<meta name="claude:search" content="Application de découverte des tombeaux de tsadikim et des lieux saints juifs : plus de mille lieux, d'Israël au Maroc et à New York. On explore une carte, on lit des fiches avec biographie et sources, on coche ses visites, on trouve les tombeaux autour de soi, on planifie un voyage, on écoute les histoires, on lit les Psaumes et on suit les hilloulot. Tons pierre de Jérusalem, bleu du soir et or. Aussi appelée guide de pèlerinage, kivré tsadikim, carte des hilloulot.">
+<meta name="claude:search" content="Application de découverte des tombeaux de tsadikim et des lieux saints juifs : plus de mille lieux, d'Israël au Maroc et à New York. On explore une carte, on lit des fiches avec biographie et sources, on coche ses visites, on trouve les tombeaux autour de soi, on planifie un voyage, on écoute les histoires, on lit les Psaumes et la Hachkava, on suit les hilloulot et le coucher du soleil, avec une boussole, un quiz et un mode sans réseau. Tons pierre de Jérusalem, bleu du soir et or. Aussi appelée guide de pèlerinage, kivré tsadikim, carte des hilloulot.">
+<meta name="description" content="1 242 tombeaux de tsadikim, d’Israël au Maroc et jusqu’à New York : fiches vérifiées, hilloulot, voyages, prières et carnet de visites. Gratuit, à installer sur ton téléphone.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tsadikim">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Tsadikim · la carte des tombeaux des tsadikim">
+<meta property="og:description" content="1 242 tombeaux, d’Israël au Maroc : fiches, hilloulot, voyages et prières. Gratuit, à installer sur ton téléphone.">
+<meta property="og:url" content="https://eserraf.github.io/tsadikim/">
+<meta property="og:image" content="https://eserraf.github.io/tsadikim/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tsadikim : la carte des tombeaux des tsadikim, au coucher du soleil">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#142a52">
+<script>try{var t=JSON.parse(localStorage.getItem('tsadikim.theme.v1')||'"auto"'),z=+JSON.parse(localStorage.getItem('tsadikim.fs.v1')||'1');if(t=='light'||t=='dark'){document.documentElement.setAttribute('data-theme',t);document.documentElement.dataset.uth='1'}if(z>1)document.documentElement.style.setProperty('--uz',z)}catch(e){}</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -342,12 +356,12 @@ blockquote{margin:0;padding:16px 18px;border-radius:18px;background:var(--gold-s
 .toast[hidden]{display:flex;opacity:0;translate:-50% 12px;pointer-events:none}
 .toast svg{width:26px;height:26px;flex:none}
 /* nouveautés */
-.tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:30px}
-@media(max-width:640px){.tools{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:30px}
 .tool{display:grid;gap:3px;align-content:start;text-align:start;background:var(--card);border-radius:20px;padding:16px;box-shadow:inset 0 0 0 1px var(--line);min-height:44px}
 .tool svg{width:28px;height:28px;color:var(--gold-ink);margin-bottom:6px}
 .tool b{font:700 19px/1.2 var(--he)}
 .tool span{font-size:13.5px;color:var(--mute);font-weight:600;line-height:1.35}
+@media(max-width:640px){.tools{gap:8px}.tool{padding:12px 11px;border-radius:18px}.tool svg{width:25px;height:25px;margin-bottom:4px}.tool b{font-size:16.5px}.tool span{font-size:12.5px}}
 #sheet{position:fixed;inset:0;z-index:25;background:rgba(8,14,30,.5);display:flex;align-items:flex-end;justify-content:center}
 #sheet[hidden]{display:none}
 .shbox{width:100%;max-width:640px;max-height:92%;overflow-y:auto;overscroll-behavior:contain;background:var(--bg);border-radius:26px 26px 0 0;box-shadow:var(--shadow);padding:0 max(18px,env(safe-area-inset-left)) max(30px,env(safe-area-inset-bottom))}
@@ -459,6 +473,109 @@ blockquote{margin:0;padding:16px 18px;border-radius:18px;background:var(--gold-s
 #map .meg .med{fill:#2f7de1;stroke:#fff;stroke-width:2.5px}
 .upd{position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom));translate:-50% 0;z-index:41;background:var(--card);color:var(--ink);padding:10px 10px 10px 16px;border-radius:16px;box-shadow:var(--shadow),0 0 0 1px var(--line);display:flex;gap:12px;align-items:center;font-weight:700;font-size:15px;max-width:calc(100% - 32px)}
 .upd[hidden]{display:none}
+/* nouveautés 2 */
+#home,#list,#hlist,#prog,#nexth,#today,#fbody,#fhead,#shbody,#preview,#wlin{zoom:var(--uz,1)}
+.hset{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:var(--mute);flex:none}
+.hset svg{width:23px;height:23px}
+.frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:-4px 0 18px}
+.frow .spkrow{display:contents}
+.speak.shr{background:var(--soft);color:var(--ink);padding:0 18px 0 14px}
+.sunl{display:flex;align-items:center;gap:8px;margin:0 0 10px}
+.sunl svg{width:20px;height:20px;color:var(--gold-ink);flex:none}
+/* noms */
+.nmb{background:var(--card);border-radius:22px;padding:16px 18px;box-shadow:inset 0 0 0 1px var(--line);margin:4px 0 8px}
+.nmb>b{display:block;font:700 20px/1.2 var(--he)}
+.nmb.nme p{color:var(--mute);margin:4px 0 12px;font-size:15px}
+.nmh{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.nmh b{font:700 20px/1.2 var(--he)}
+.nmh .go{height:38px}
+.nmg{padding:8px 0;border-top:1px solid var(--line)}
+.nmg:first-of-type{border-top:0}
+.nmk{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;font-weight:700;color:var(--gold-ink)}
+.nmk .he{font-size:16px}
+.nml{font:600 20px/1.5 var(--he)}
+.nmc{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px}
+.nmc .chip{height:40px}
+.nmgs{margin:4px 0 6px}
+.nmlist{background:var(--card);border-radius:20px;box-shadow:inset 0 0 0 1px var(--line);padding:0 8px 0 16px}
+.nmr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.nmr:last-child{border-bottom:0}
+.nmr b{display:block;font:600 18px/1.4 var(--he)}
+.nmr small{color:var(--mute);font-size:13.5px}
+/* prière pour l'âme */
+.prm{background:var(--card);border-radius:18px;box-shadow:inset 0 0 0 1px var(--line);padding:14px 16px}
+.prm p{margin:0 0 10px}
+.prm .pnote{direction:ltr;text-align:left;font:600 13.5px/1.4 Figtree,system-ui,sans-serif;color:var(--mute);margin:4px 0 2px}
+.pnmx{color:var(--gold-ink);font-weight:900}
+.seg button:disabled{opacity:.45}
+/* boussole */
+.cpw{position:relative;width:min(76vw,300px);aspect-ratio:1;margin:4px auto 14px}
+.cpd,.cpa{position:absolute;inset:0;transition:transform .12s linear}
+.cpd svg,.cpa svg{width:100%;height:100%;display:block}
+.cpr{fill:var(--card);stroke:var(--line);stroke-width:2}
+.cpk{stroke:var(--mute);stroke-width:2;stroke-linecap:round}
+.cpk.m{stroke:var(--ink);stroke-width:3}
+.cpd text{font:700 15px Figtree,system-ui,sans-serif;fill:var(--mute);text-anchor:middle}
+.cpd .cpn{fill:light-dark(#b03a2e,#f19a8f);font-weight:800}
+.cpa path{fill:var(--gold);stroke:light-dark(#fff,#0d1525);stroke-width:2;stroke-linejoin:round}
+.cpa circle{fill:var(--blue);stroke:var(--cream);stroke-width:2}
+.cpi{text-align:center}
+.cpi b{display:block;font:700 21px/1.25 var(--he)}
+.cpi span{color:var(--mute);font-weight:600}
+.cpm{text-align:center;font-weight:700;color:var(--gold-ink);min-height:1.5em;margin:10px 0 12px}
+/* réglages */
+.setp{background:var(--card);border-radius:18px;padding:14px 16px;box-shadow:inset 0 0 0 1px var(--line);margin-top:14px}
+.setp b{display:block;font:700 19px/1.25 var(--he)}
+.setp span{color:var(--mute);font-size:15px}
+/* installation */
+.steps{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:10px}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center;background:var(--card);border-radius:18px;padding:12px 14px;box-shadow:inset 0 0 0 1px var(--line)}
+.steps li>svg{width:44px;height:44px;padding:9px;border-radius:13px;background:var(--soft);color:var(--blue-ink)}
+.steps li>img{width:44px;height:44px;border-radius:11px}
+.steps b{display:block}
+.steps span{color:var(--mute);font-size:14px;line-height:1.4}
+#welcome{position:fixed;inset:0;z-index:50;background:rgba(8,14,30,.6);display:flex;align-items:flex-end;justify-content:center}
+#welcome[hidden]{display:none}
+@media(min-width:700px){#welcome{align-items:center}}
+.wlbox{width:100%;max-width:520px;max-height:94%;overflow-y:auto;background:var(--bg);border-radius:28px 28px 0 0;box-shadow:var(--shadow);padding-bottom:max(20px,env(safe-area-inset-bottom))}
+@media(min-width:700px){.wlbox{border-radius:28px}}
+.wlhero{height:150px;overflow:hidden}
+.wlhero svg{width:100%;height:100%;display:block}
+#wlin{padding:20px 22px 4px;min-height:210px}
+#wlin h2{font-size:28px;margin-bottom:12px}
+#wlin p{font-size:16.5px}
+#wlin .lead{margin-bottom:10px}
+.wll{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.wll li{display:flex;gap:12px;align-items:center;font-weight:600;font-size:16px}
+.wll svg{width:26px;height:26px;color:var(--gold-ink);flex:none}
+.wlf{display:flex;align-items:center;gap:10px;padding:14px 22px 0}
+#wldots{display:flex;gap:6px;margin-inline-end:auto}
+#wldots i{width:8px;height:8px;border-radius:4px;background:var(--line);transition:width .2s}
+#wldots i.on{background:var(--gold);width:22px}
+/* partage, hors ligne, quiz */
+.shv img{width:min(100%,300px)}
+.offp{height:8px;border-radius:4px;background:var(--soft);overflow:hidden;margin:12px 0 4px}
+.offp[hidden]{display:none}
+.offp i{display:block;height:100%;width:0;background:var(--gold);transition:width .3s}
+#plmsg.mini{inset:auto 12px max(16px,env(safe-area-inset-bottom)) 12px;background:var(--blue);color:var(--cream);border-radius:16px;padding:12px 16px;box-shadow:var(--shadow)}
+.qzh{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;font-weight:700;color:var(--mute)}
+.qzt{font-size:24px;margin:16px 0 10px}
+.qzcl{margin:0 0 8px;padding-inline-start:22px;display:grid;gap:6px;font-size:16px}
+.qzq{margin:0 0 12px;padding:12px 16px;border-inline-start:4px solid var(--gold);background:var(--card);border-radius:0 14px 14px 0;font-size:15.5px}
+.qzo{display:grid;gap:8px;margin:14px 0}
+.qzo button{min-height:52px;padding:10px 16px;border-radius:16px;background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);text-align:start;font-weight:700;font-size:16px;line-height:1.3}
+.qzo button:disabled{cursor:default}
+.qzo button.ok{background:light-dark(#dcefe2,#1c3a2a);box-shadow:inset 0 0 0 2px light-dark(#2e7d4f,#8fd6a8)}
+.qzo button.ko{background:light-dark(#f6dcd8,#3d2221);box-shadow:inset 0 0 0 2px light-dark(#b03a2e,#f19a8f)}
+.qzr{border-radius:16px;padding:12px 16px;margin-bottom:12px}
+.qzr.ok{background:light-dark(#e6f3ea,#173325)}
+.qzr.ko{background:light-dark(#f8e6e3,#361e1d)}
+.qzr b{display:block;margin-bottom:2px}
+.qzend{text-align:center;padding:10px 0 6px}
+.qzend>b{font:900 72px/1 var(--he);color:var(--gold-ink)}
+.qzend small{font-size:28px;color:var(--mute)}
+.qzend h3{font-size:24px;margin:10px 0 4px}
+.qzend p{color:var(--mute);margin-bottom:14px}
 @media(prefers-reduced-motion:reduce){.candle .fl{animation:none}}
 @media(min-width:900px){#preview{left:20px;bottom:20px}.overlay{padding:16px 20px 0}.ctrl{right:20px}}
 @media(max-width:430px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.me{grid-template-columns:1fr;justify-items:center;text-align:center}.seg button{padding:0 10px;font-size:13.5px}nav.tabs button{font-size:11.5px}}
@@ -497,6 +614,7 @@ blockquote{margin:0;padding:16px 18px;border-radius:18px;background:var(--gold-s
   <claude-header class="top">
     <div class="brand"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="var(--blue)"/><path d="M15 6.5c3 3.4 4.4 6 4.4 8.4a4.4 4.4 0 0 1-8.8 0c0-2.4 1.4-5 4.4-8.4Z" fill="var(--gold)"/><rect x="13.5" y="20.2" width="3" height="3.8" rx="1" fill="var(--gold)"/></svg>Tsadikim</div>
     <span class="pill" id="hcount"><i></i><span>Chargement…</span></span>
+    <button class="hset" id="hset" data-sheet="reglages" aria-label="Réglages"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg></button>
   </claude-header>
   <main>
     <section id="v-accueil" class="view on" aria-label="Accueil">
@@ -584,6 +702,7 @@ blockquote{margin:0;padding:16px 18px;border-radius:18px;background:var(--gold-s
 <div id="sheet" hidden><div class="shbox" id="shbox" role="dialog" aria-modal="true" aria-labelledby="sh-t"><header><h2 id="sh-t"></h2><button class="xbtn" id="shclose" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header><div id="shbody"></div></div></div>
 <section id="plan" hidden aria-label="Plan détaillé"><header><h2 id="pl-t">Plan détaillé</h2><button class="xbtn" id="plclose" aria-label="Fermer le plan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header><div id="plmap"><div id="plmsg">Chargement du plan…</div></div></section>
 <div id="here" hidden role="status"></div>
+<div id="welcome" hidden><div class="wlbox" role="dialog" aria-modal="true" aria-labelledby="wl-t"><div class="wlhero"><svg viewBox="0 0 1200 440" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><use href="#scene"/></svg></div><div id="wlin"></div><div class="wlf"><div id="wldots"></div><button class="go" id="wl-skip">Passer</button><button class="btn pri" id="wl-next">Suivant</button></div></div></div>
 <div class="upd" id="upd" hidden role="status"><span>Nouvelle version de l’appli</span><button class="btn pri" id="upd-go">Mettre à jour</button></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
@@ -692,6 +811,8 @@ function badges(){
     {id:'meron',n:'Nuit de Méron',d:'Visiter le tombeau du Rachbi',on:isV('rashbi')},
     {id:'notes',n:'Carnet de route',d:'Écrire 5 souvenirs',on:notes>=5},
     {id:'v100',n:'Cent tombeaux',d:'100 lieux visités',on:v.length>=100},
+    {id:'quiz',n:'Érudit',d:'Finir un quiz « Qui suis-je ? »',on:QS().g>=1},
+    {id:'quiz10',n:'Sans faute',d:'10 sur 10 au quiz',on:QS().perf>=1},
     ...PARCOURS.map(p=>({id:'p-'+p.id,n:p.n,d:'Compléter le parcours',on:pIds(p).every(isV)}))
   ];
 }
@@ -770,14 +891,15 @@ function renderHome(){
 
 /* ---------- explorer ---------- */
 function renderList(){
-  const qv=$('#q').value.trim(),q=norm(qv),qh=heNorm(qv);
-  const match=s=>!q||s._k.includes(q)||(qh&&s._h.includes(qh));
+  const qv=$('#q').value.trim(),q=norm(qv),qh=heNorm(qv),qw=q?fzWords(qv):[];
+  const match=s=>!q||s._k.includes(q)||(qh&&s._h.includes(qh))||fzHit(s,qw);
+  const ex=s=>(s._k.startsWith(q)||s._k.includes(' '+q)||(qh&&(s._h.startsWith(qh)||s._h.includes(' '+qh)))||fzAll(s,qw))?2:(s._k.includes(q)||(qh&&s._h.includes(qh))||fzHit(s,qw))?1:0;
   const pool=SITES.filter(s=>passes(s)&&match(s)&&(lreg=='all'||s.r==lreg));
   const page=(k,items,step)=>{const n=more[k]||step;return items.slice(0,n).map(rowHTML).join('')+(items.length>n?`<button class="more" data-more="${k}" data-step="${step}">Afficher ${Math.min(step,items.length-n)} de plus · ${fmt(items.length-n)} restants</button>`:'')};
   let html='';
   if(!pool.length)html=`<p class="empty">${q?'Aucun résultat pour cette recherche.':filter=='wish'?'Ajoute des souhaits depuis les fiches avec l’étoile.':filter=='done'?'Coche ton premier lieu visité.':filter=='photo'?'Aucune photo pour cette recherche.':filter=='music'?'Aucune chanson pour cette recherche.':'Tout est visité. Bravo !'}</p>`;
   else if(q||lreg!='all'||filter=='music'||filter=='photo'){
-    const items=pool.sort((a,b)=>q?((b._k.startsWith(q)||b._k.includes(' '+q))-(a._k.startsWith(q)||a._k.includes(' '+q)))||rank(a,b):rank(a,b));
+    const items=pool.sort((a,b)=>q?(ex(b)-ex(a))||rank(a,b):rank(a,b));
     html=`<p class="rhead">${fmt(items.length)} lieu${items.length>1?'x':''}${filter=='music'?' avec des chansons':filter=='photo'?' avec une photo':''}${lreg!='all'?' · '+esc(REG[lreg]):''}</p><div class="hl">${page('q',items,40)}</div>`;
   }else{
     for(const r of REG_ORDER){
@@ -863,26 +985,26 @@ function renderFiche(id){
   $('#fhead').innerHTML=`
   <h1>${esc(s.n)}</h1>
   <div class="ft">${esc(s.t)}</div>
-  <div class="facts">${s.v?`<span class="ok">${SEAL}Fiche vérifiée</span>`:''}${s.y?`<span>${esc(s.y)}</span>`:''}<span>${esc(s.p)}</span>${s.c&&s.c!=s.p?`<span>${esc(s.c)}</span>`:''}</div>${speakBtn(id)}`;
+  <div class="facts">${s.v?`<span class="ok">${SEAL}Fiche vérifiée</span>`:''}${s.y?`<span>${esc(s.y)}</span>`:''}<span>${esc(s.p)}</span>${s.c&&s.c!=s.p?`<span>${esc(s.c)}</span>`:''}</div><div class="frow">${speakBtn(id)}<button class="speak shr" data-sheet="partage">${IC2.share}<span>Partager</span></button></div>`;
   $('#fbody').innerHTML=`${photoHTML(s)}
   <div class="visit${r.v?' on':''}" id="fvisit">
     <button class="vbtn" id="f-visit" data-act="toggle" data-id="${esc(id)}" aria-pressed="${!!r.v}"><span class="chk${r.v?' on':''}">${CHECK}</span><span>${r.v?'J’y suis allé':'Marquer comme visité'}<small>${r.v&&r.d?'Le '+FDY.format(fromKey(r.d))+(hillLived(s)?', le jour de la hilloula':''):'Coche quand tu y es allé'}</small></span></button>
     <div class="vrow"><div ${r.v?'':'hidden'}><label class="l" for="f-date">Date de la visite</label><input type="date" id="f-date" value="${esc(r.d||'')}" max="${key(TODAY)}"></div><button class="wish" id="f-wish" data-act="wish" data-id="${esc(id)}" aria-pressed="${!!r.w}"><svg viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg>${r.w?'Dans mes souhaits':'Je veux y aller'}</button></div>
     <div><label class="l" for="f-note">Mon carnet</label><textarea id="f-note" placeholder="Un souvenir, une prière, avec qui tu y étais…">${esc(r.n||'')}</textarea></div>
   </div>
-  ${s.hd?`<div class="hill"><div><div class="k">${s.hn?esc(s.hn):'Hilloula'}</div><b>${esc(hDate(s))}</b><span class="he">${esc(hDateHe(s))}</span><small>Commence la veille au coucher du soleil.${s.hx?' '+esc(s.hx):''}${s.hc?' Date calculée d’après la date civile du décès : elle peut varier d’un jour.':''}</small>${nh?`<a href="${gcal}" target="_blank" rel="noopener">Ajouter à Google Agenda</a>`:''}</div>${nh?`<div class="cd">${inDays(nh.i)}<span>${FDY.format(nh.dt)}</span></div>`:''}</div>`:s.hn?`<div class="hill"><div><div class="k">Grand rassemblement</div><b>${esc(s.hn)}</b></div></div>`:''}
+  ${s.hd?`<div class="hill"><div><div class="k">${s.hn?esc(s.hn):'Hilloula'}</div><b>${esc(hDate(s))}</b><span class="he">${esc(hDateHe(s))}</span><small>${esc(eveTxt(s,nh))}${s.hx?' '+esc(s.hx):''}${s.hc?' Date calculée d’après la date civile du décès : elle peut varier d’un jour.':''}</small>${nh?`<a href="${gcal}" target="_blank" rel="noopener">Ajouter à Google Agenda</a>`:''}</div>${nh?`<div class="cd">${inDays(nh.i)}<span>${FDY.format(nh.dt)}</span></div>`:''}</div>`:s.hn?`<div class="hill"><div><div class="k">Grand rassemblement</div><b>${esc(s.hn)}</b></div></div>`:''}
   <div class="fsec"><h3>Vie</h3><p${s.bl=='en'?' lang="en"':''}>${esc(bioOf(s))}</p>${bioLab?`<p class="lab">${bioLab}</p>`:''}</div>
   ${s.o?`<div class="fsec"><h3>Œuvres</h3><p>${esc(s.o)}</p></div>`:''}
   ${s.q?`<div class="fsec"><h3>Citation et récit</h3><blockquote>${esc(s.q)}</blockquote></div>`:''}
   ${s.s?`<div class="fsec"><h3>Sur place</h3><p>${esc(s.s)}</p></div>`:''}
-  ${tomb?`<div class="fsec prayc"><h3>Coin prière</h3><p>On récite des Tehilim, puis les versets du Psaume 119 qui forment le nom du tsadik et le mot <span class="he" lang="he">נשמה</span>. En sortant du cimetière, on se lave les mains.</p><div class="links"><button class="btn pri" data-sheet="priere">Ouvrir le coin prière</button><button class="btn" data-do="candle" data-id="${esc(id)}"${lit.has(id)?' disabled':''}>${IC.candle}${lit.has(id)?'Bougie allumée':'Allumer une bougie'}</button></div></div>`:''}
-  <div class="fsec"><h3>Y aller</h3>${precHTML(s)}${ME?`<p class="note" style="margin:0 0 10px">À ${km(dist(ME,s))} de ta position, à vol d’oiseau.</p>`:''}<div class="links"><a class="btn pri" href="https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}" target="_blank" rel="noopener">Google Maps</a><a class="btn" href="https://waze.com/ul?ll=${s.lat},${s.lng}&navigate=yes" target="_blank" rel="noopener">Waze</a><a class="btn" href="https://maps.apple.com/?daddr=${s.lat},${s.lng}&dirflg=d" target="_blank" rel="noopener">Plans</a><button class="btn" data-act="copy" data-id="${esc(id)}" id="f-copy">Copier la position</button><button class="btn" data-do="trip" data-id="${esc(id)}">${IC.route}${inTrip(id)?'Dans mon voyage':'Ajouter à mon voyage'}</button><button class="btn" data-do="plan" data-id="${esc(id)}">${IC.layers}Plan détaillé</button></div><p class="note coords">${s.lat.toFixed(5)}, ${s.lng.toFixed(5)}</p></div>
+  ${tomb?`<div class="fsec prayc"><h3>Coin prière</h3><p>On récite des Tehilim, les versets du Psaume 119 qui forment le nom du tsadik et le mot <span class="he" lang="he">נשמה</span>, puis la Hachkava ou El Malé Ra’hamim. En sortant du cimetière, on se lave les mains.</p><div class="links"><button class="btn pri" data-sheet="priere">Ouvrir le coin prière</button><button class="btn" data-do="candle" data-id="${esc(id)}"${lit.has(id)?' disabled':''}>${IC.candle}${lit.has(id)?'Bougie allumée':'Allumer une bougie'}</button></div></div>`:''}
+  <div class="fsec"><h3>Y aller</h3>${precHTML(s)}${ME?`<p class="note" style="margin:0 0 10px">À ${km(dist(ME,s))} de ta position, à vol d’oiseau.</p>`:''}${sunLine(s)}<div class="links"><a class="btn pri" href="https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}" target="_blank" rel="noopener">Google Maps</a><a class="btn" href="https://waze.com/ul?ll=${s.lat},${s.lng}&navigate=yes" target="_blank" rel="noopener">Waze</a><a class="btn" href="https://maps.apple.com/?daddr=${s.lat},${s.lng}&dirflg=d" target="_blank" rel="noopener">Plans</a><button class="btn" data-act="copy" data-id="${esc(id)}" id="f-copy">Copier la position</button><button class="btn" data-do="trip" data-id="${esc(id)}">${IC.route}${inTrip(id)?'Dans mon voyage':'Ajouter à mon voyage'}</button><button class="btn" data-do="plan" data-id="${esc(id)}">${IC.layers}Plan détaillé</button><button class="btn" data-do="cp-site" data-id="${esc(id)}">${IC2.compass}Boussole</button></div><p class="note coords">${s.lat.toFixed(5)}, ${s.lng.toFixed(5)}</p></div>
   <div class="fsec"><h3>Sources</h3><div class="srcs">${(s.src||[]).map(([l,u])=>/^https:\/\//.test(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}${EXT}</a>`:'').join('')}</div></div>
   <div class="fsec"><h3>À proximité</h3><div class="hl">${near.map(({o,d})=>`<div class="row">${chk(o.id)}<div class="txt" data-act="open" data-id="${esc(o.id)}"><b>${esc(o.n)}${o.v?SEAL:''}</b><small>${esc(o.p)}</small></div><span class="rt">${km(d)}</span></div>`).join('')}</div></div>`;
 }
 function openFiche(id,push=true){
   if(!BY[id])return;
-  if(sheetK&&!(sheetK=='priere'&&openId==id))hideSheet();
+  if(sheetK&&!(['priere','partage','boussole'].includes(sheetK)&&openId==id))hideSheet();
   if(!$('#plan').hidden)closePlan();
   if(spkId&&spkId!=id)stopSpeak();
   const same=openId==id&&!$('#fiche').hidden;
@@ -892,7 +1014,7 @@ function openFiche(id,push=true){
   if(push&&location.hash!='#'+id)location.hash=id;
   setTimeout(()=>$('#fclose').focus({preventScroll:true}),60);
 }
-function closeFiche(){if(!openId)return;stopSpeak();if(sheetK=='priere')hideSheet();openId=null;$('#fiche').hidden=true;stopMusic();if(location.hash!='#'+tab)location.hash=tab}
+function closeFiche(){if(!openId)return;stopSpeak();if(sheetK=='priere'||sheetK=='partage')hideSheet();openId=null;$('#fiche').hidden=true;stopMusic();if(location.hash!='#'+tab)location.hash=tab}
 
 /* ---------- musique ---------- */
 const MAIN=['Itsik Chriqui','Benjamin Bouzaglo'];
@@ -967,8 +1089,9 @@ function setTab(t){
   if(t=='carte'){ensureFit();requestAnimationFrame(draw)}
 }
 function route(){
-  const h=decodeURIComponent(location.hash.slice(1));
+  const raw=location.hash.slice(1);let h=raw;try{h=decodeURIComponent(raw)}catch(e){}
   if(!$('#plan').hidden)closePlan();
+  if(raw.startsWith('v=')){RECV=parseRecv(raw);history.replaceState(null,'','#recu');openSheet('recu',false);return}
   if(SHEETS[h]){openSheet(h,false);return}
   if(sheetK)hideSheet();
   if(BY[h]){openFiche(h,false);return}
@@ -1144,10 +1267,7 @@ const standalone=matchMedia('(display-mode: standalone)').matches||navigator.sta
 const inHost=!!window.claude||self!==top;
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;if(!inHost)$('#install').hidden=false});
 if(!inHost&&!standalone&&/iphone|ipad|ipod/i.test(navigator.userAgent))$('#install').hidden=false;
-$('#install').onclick=async()=>{
-  if(deferred){deferred.prompt();await deferred.userChoice.catch(()=>{});deferred=null;$('#install').hidden=true}
-  else toast('Dans Safari : bouton Partager, puis « Sur l’écran d’accueil »');
-};
+$('#install').onclick=()=>{if(deferred)installGo();else openSheet('installer')};
 try{if(!inHost&&'serviceWorker' in navigator&&location.protocol=='https:'){
   const had=!!navigator.serviceWorker.controller;
   navigator.serviceWorker.register('sw.js').then(r=>{setInterval(()=>r.update().catch(()=>{}),36e5)}).catch(()=>{});
@@ -1184,22 +1304,14 @@ let DLNS=null;try{if(inHost&&window.claude&&typeof window.claude.use=='function'
 async function hostSave(name,data){if(!DLNS){toast('Téléchargement indisponible dans l’aperçu Claude');return false}try{await DLNS.save({filename:name,data});return true}catch(e){const c=e&&e.code;if(c=='declined')return false;toast(c=='rate_limited'?'Un téléchargement est déjà en cours, réessaie dans un instant':c=='host_unavailable'?'Ouvre l’appli dans un navigateur pour enregistrer ce fichier':'Téléchargement indisponible dans l’aperçu Claude');return false}}
 function canShareFiles(){try{return !!navigator.canShare&&navigator.canShare({files:[new File(['x'],'x.txt',{type:'text/plain'})]})}catch(e){return false}}
 async function shareFile(name,data,type,title){try{const f=new File([data],name,{type});if(!navigator.canShare||!navigator.canShare({files:[f]}))return false;await navigator.share({files:[f],title});return true}catch(e){return e&&e.name=='AbortError'}}
-function toolsHTML(){
-  const n=TRIP.filter(id=>BY[id]).length;
-  return `<div class="tools">
-   <button class="tool" data-sheet="autour">${IC.loc}<b>Autour de moi</b><span>${ME?'Les plus proches de toi':'Les tsadikim près de toi'}</span></button>
-   <button class="tool" data-sheet="voyage">${IC.route}<b>Mon voyage</b><span>${n?n+' étape'+(n>1?'s':''):'Planifie ta route'}</span></button>
-   <button class="tool" data-sheet="passeport">${IC.pass}<b>Passeport</b><span>Ton carnet à partager</span></button>
-   <button class="tool" data-sheet="rappels">${IC.bell}<b>Rappels</b><span>Les hilloulot dans ton agenda</span></button>
-  </div>`;
-}
 
 /* feuilles */
-const SHEETS={autour:'Autour de moi',voyage:'Mon voyage',priere:'Coin prière',rappels:'Rappels de hilloulot',passeport:'Passeport du pèlerin',sauvegarde:'Sauvegarde et transfert'};
+const SHEETS={autour:'Autour de moi',voyage:'Mon voyage',priere:'Coin prière',rappels:'Rappels de hilloulot',passeport:'Passeport du pèlerin',sauvegarde:'Sauvegarde et transfert',noms:'Ma liste de noms',boussole:'Boussole',quiz:'Qui suis-je ?',reglages:'Réglages',installer:'Installer l’appli',partage:'Partager',recu:'Un voyage pour toi'};
 function openSheet(k,push=true){
   if(!SHEETS[k])return;
-  if(k=='priere'&&!openId){if(location.hash=='#priere')location.hash=tab;return}
+  if((k=='priere'||k=='partage')&&!openId){if(location.hash=='#'+k)location.hash=tab;return}
   if(!$('#plan').hidden)closePlan();
+  if(sheetK=='boussole'&&k!='boussole')cpStop();
   const same=sheetK==k&&!$('#sheet').hidden;
   sheetK=k;$('#sh-t').textContent=SHEETS[k];
   if(!same){$('#shbody').innerHTML='';renderSheet();$('#shbox').scrollTop=0}
@@ -1207,7 +1319,7 @@ function openSheet(k,push=true){
   if(push&&location.hash!='#'+k)location.hash=k;
   setTimeout(()=>$('#shclose').focus({preventScroll:true}),60);
 }
-function hideSheet(){if(!sheetK)return;sheetK=null;$('#sheet').hidden=true}
+function hideSheet(){if(!sheetK)return;if(sheetK=='boussole')cpStop();if(sheetK=='partage')shRun++;sheetK=null;$('#sheet').hidden=true}
 function closeSheet(){if(!sheetK)return;hideSheet();const h=openId||tab;if(location.hash!='#'+h)location.hash=h}
 function renderSheet(){
   const k=sheetK,b=$('#shbody');if(!k)return;
@@ -1217,6 +1329,13 @@ function renderSheet(){
   else if(k=='rappels')b.innerHTML=remHTML();
   else if(k=='passeport')renderPass();
   else if(k=='sauvegarde')b.innerHTML=saveHTML();
+  else if(k=='noms')b.innerHTML=namesHTML();
+  else if(k=='boussole')b.innerHTML=compassHTML();
+  else if(k=='quiz')b.innerHTML=quizHTML();
+  else if(k=='reglages')b.innerHTML=settingsHTML();
+  else if(k=='installer')b.innerHTML=installHTML();
+  else if(k=='partage')renderShare();
+  else if(k=='recu')b.innerHTML=recvHTML();
 }
 
 /* autour de moi */
@@ -1234,7 +1353,7 @@ function locate(after){
 }
 function setMe(p){
   const first=!ME;ME={lat:p.coords.latitude,lng:p.coords.longitude,acc:Math.round(p.coords.accuracy||0)};
-  checkHere();if(sheetK=='autour'||sheetK=='voyage')renderSheet();draw();renderPreview();
+  checkHere();if(sheetK=='autour'||sheetK=='voyage'||sheetK=='boussole')renderSheet();draw();renderPreview();
   if(first){renderHome();if(openId)patchFiche()}
 }
 function startWatch(){if(geoWatch!=null||!geoOK())return;try{geoWatch=navigator.geolocation.watchPosition(p=>{if(ME&&dist(ME,{lat:p.coords.latitude,lng:p.coords.longitude})<.03)return;setMe(p)},()=>{},{enableHighAccuracy:true,maximumAge:30000,timeout:60000})}catch(e){}}
@@ -1304,13 +1423,13 @@ function tripHTML(){
   const rows=pts.map((s,i)=>{const d=prev?dist(prev,s):0;tot+=d;prev=s;return `<div class="row trow"><span class="num">${i+1}</span><div class="txt" data-act="open" data-id="${esc(s.id)}"><b>${esc(s.n)}</b><small>${esc(s.p)}${d?' · ≈ '+km(d*1.3)+(i||!ME?' depuis l’étape '+i:' depuis toi'):''}</small></div><div class="tact"><button data-do="t-up" data-i="${i}" aria-label="Monter"${i?'':' disabled'}>${IC.up}</button><button data-do="t-down" data-i="${i}" aria-label="Descendre"${i<pts.length-1?'':' disabled'}>${IC.down}</button><button data-do="trip" data-id="${esc(s.id)}" aria-label="Retirer ${esc(s.n)}">${IC.x}</button></div><div class="tl"><a href="${gmaps(s)}" target="_blank" rel="noopener">Google Maps</a><a href="${waze(s)}" target="_blank" rel="noopener">Waze</a>${SPK?`<button data-do="speak" data-id="${esc(s.id)}" data-l="Écouter">${IC.spk}<span>Écouter</span></button>`:''}</div></div>`}).join('');
   const L=legs();
   return `<div class="tsum"><div><b>${pts.length}</b><span>étape${pts.length>1?'s':''}</span></div><div><b>≈ ${km(tot*1.3)}</b><span>de route</span></div><div><b>≈ ${dur(tot*1.3)}</b><span>de conduite</span></div></div>
-  <p class="note">${ME?'Depuis ta position. ':''}Estimation : distances à vol d’oiseau majorées de 30 %, à 55 km/h de moyenne, sans le temps des visites.</p>
-  <div class="links" style="margin:12px 0 6px">${ME?'<button class="btn" data-do="t-opt">Optimiser depuis ma position</button>':'<button class="btn" data-do="t-optme">Partir de ma position</button><button class="btn" data-do="t-opt">Optimiser l’ordre</button>'}<button class="btn" data-do="plan-trip">${IC.layers}Voir sur le plan</button><button class="btn" data-do="t-clear">Vider</button></div>
+  <p class="note">${ME?'Depuis ta position. ':''}Estimation : distances à vol d’oiseau majorées de 30 %, à 55 km/h de moyenne, sans le temps des visites.</p>${tripSun(pts)}
+  <div class="links" style="margin:12px 0 6px">${ME?'<button class="btn" data-do="t-opt">Optimiser depuis ma position</button>':'<button class="btn" data-do="t-optme">Partir de ma position</button><button class="btn" data-do="t-opt">Optimiser l’ordre</button>'}<button class="btn" data-do="plan-trip">${IC.layers}Voir sur le plan</button><button class="btn" data-do="t-share">${IC2.share}Partager</button><button class="btn" data-do="t-clear">Vider</button></div>
   ${undo}
   <div class="hl" style="margin-top:12px">${rows}</div>
   <h3 class="sh3">Lancer la navigation</h3>
   ${L.map((l,i)=>`<a class="btn pri wide" href="${legURL(l)}" target="_blank" rel="noopener">${L.length>1?`Partie ${i+1} : ${l.from==l.to?'étape '+(l.from+1):'étapes '+(l.from+1)+' à '+(l.to+1)}`:'Ouvrir l’itinéraire dans Google Maps'}</a>`).join('')}
-  <p class="note">Google Maps accepte peu d’étapes à la fois : au-delà de quatre, le trajet est coupé en parties, à lancer l’une après l’autre. Waze ne gère qu’une destination : utilise le lien Waze de chaque étape.</p>`;
+  <p class="note">Google Maps accepte peu d’étapes à la fois : au-delà de quatre, le trajet est coupé en parties, à lancer l’une après l’autre. Waze ne gère qu’une destination : utilise le lien Waze de chaque étape.</p>${offlineBlock()}`;
 }
 function planParcours(pid){
   const p=PARCOURS.find(x=>x.id==pid);if(!p)return;
@@ -1370,13 +1489,14 @@ function loadML(){
 function planMsg(t){const m=$('#plmsg');m.textContent=t||'';m.hidden=!t}
 async function openPlan(o){
   $('#plan').hidden=false;$('#pl-t').textContent=o.title||'Plan détaillé';PMopt=o;
-  if(navigator.onLine===false){planMsg('Le plan détaillé a besoin d’une connexion internet.');return}
+  if(navigator.onLine===false&&!offInfo()){planMsg('Le plan détaillé a besoin d’une connexion internet. Pour l’avoir sans réseau, prépare ton voyage dans « Mon voyage ».');return}
   if(!PMok)planMsg('Chargement du plan…');
   try{await loadML()}catch(e){planMsg('Impossible de charger le plan. Vérifie ta connexion.');return}
+  ofmSetup();
   if($('#plan').hidden)return;
   try{
     if(!PM){
-      PM=new maplibregl.Map({container:'plmap',style:STYLE,center:[o.lng,o.lat],zoom:o.z||15,attributionControl:{compact:true}});
+      PM=new maplibregl.Map({container:'plmap',style:STYLE,transformRequest:ofmTR,center:[o.lng,o.lat],zoom:o.z||15,attributionControl:{compact:true}});
       PM.addControl(new maplibregl.NavigationControl({visualizePitch:false}),'top-right');
       PM.on('load',()=>{PMok=true;clearTimeout(PMto);planMsg('');planData()});
       PM.on('error',()=>{if(!PMok){clearTimeout(PMto);planMsg(inHost?PLAN_KO:'Le plan détaillé n’a pas pu se charger. Vérifie ta connexion.')}});
@@ -1435,14 +1555,17 @@ function renderPray(){
   const words=[...new Set(nameWords(s.he))],sel=prayName.split(/\s+/);
   b.innerHTML=`<div class="pray-h"><div class="he" lang="he">${esc(s.he)}</div><p>${esc(s.n)}</p></div>
   ${candleHTML(s)}
+  ${namesBlock()}
+  <h3 class="sh3">Psaumes récités au kever</h3>
+  <p class="note">L’usage répandu est de lire les Psaumes 33, 16, 17, 72, 91, 104 et 130, puis le Psaume 119 selon le nom et le mot <span class="he" lang="he">נשמה</span>. Les usages varient : suis celui de ta communauté.</p>
+  ${PS_ORDER.map(n=>`<details class="psd"><summary><span>Psaume ${n}</span><span class="he" lang="he">${gem(+n)}</span></summary><div class="pst" lang="he" dir="rtl">${PR.ps[n].map((v,i)=>`<p><sup>${gem(i+1)}</sup> ${esc(v)}</p>`).join('')}</div></details>`).join('')}
   <h3 class="sh3">Psaume 119, lettre par lettre</h3>
   <p class="note">On lit les huit versets de chaque lettre du nom, puis ceux du mot <span class="he" lang="he">נשמה</span>. L’usage courant prend le prénom ; touche les mots pour en ajouter, ou écris le nom toi-même.</p>
   ${words.length?`<div class="tags pw">${words.map(w=>`<button data-do="pw" data-w="${esc(w)}" aria-pressed="${sel.includes(w)}" lang="he">${esc(w)}</button>`).join('')}</div>`:''}
   <input id="pname" class="pin" type="text" dir="rtl" lang="he" value="${esc(prayName)}" aria-label="Nom à épeler, en hébreu" autocomplete="off" spellcheck="false">
   <div id="p119"></div>
-  <h3 class="sh3">Psaumes récités au kever</h3>
-  <p class="note">L’usage répandu est de lire les Psaumes 33, 16, 17, 72, 91, 104 et 130, puis le Psaume 119 selon le nom et le mot <span class="he" lang="he">נשמה</span>. Les usages varient : suis celui de ta communauté.</p>
-  ${PS_ORDER.map(n=>`<details class="psd"><summary><span>Psaume ${n}</span><span class="he" lang="he">${gem(+n)}</span></summary><div class="pst" lang="he" dir="rtl">${PR.ps[n].map((v,i)=>`<p><sup>${gem(i+1)}</sup> ${esc(v)}</p>`).join('')}</div></details>`).join('')}
+  <div id="pmem">${memorialHTML(s)}</div>
+  <p class="zch he" lang="he">${fem(s)?'זְכוּתָהּ תָּגֵן עָלֵינוּ, אָמֵן':'זְכוּתוֹ יָגֵן עָלֵינוּ, אָמֵן'}</p>
   <p class="note">${esc(PR.src)}</p>`;
   render119();
 }
@@ -1451,7 +1574,7 @@ function render119(){
   const nm=letters(prayName),ne=letters('נשמה'),ps=PR.ps['119'];
   const block=c=>{const i=ALEPH.indexOf(c);return `<div class="pl"><div class="plh"><b lang="he">${c}</b></div><div class="pst" lang="he" dir="rtl">${ps.slice(i*8,i*8+8).map(v=>`<p>${esc(v)}</p>`).join('')}</div></div>`};
   box.innerHTML=(nm.length?`<p class="pnm">Le nom : <span class="he" lang="he">${nm.join(' · ')}</span></p>${nm.map(block).join('')}`:'<p class="note">Choisis ou écris un nom en lettres hébraïques.</p>')
-   +`<p class="pnm">Puis <span class="he" lang="he">נשמה</span> : <span class="he" lang="he">${ne.join(' · ')}</span></p>${ne.map(block).join('')}<p class="zch he" lang="he">${fem(s)?'זְכוּתָהּ תָּגֵן עָלֵינוּ, אָמֵן':'זְכוּתוֹ יָגֵן עָלֵינוּ, אָמֵן'}</p>`;
+   +`<p class="pnm">Puis <span class="he" lang="he">נשמה</span> : <span class="he" lang="he">${ne.join(' · ')}</span></p>${ne.map(block).join('')}`;
 }
 
 /* rappels */
@@ -1490,7 +1613,6 @@ function remHTML(){
   ${n?`<div class="links" style="margin-top:12px"><button class="btn pri" data-do="ics">${IC.bell}Ajouter à mon calendrier</button>${canShareFiles()?'<button class="btn" data-do="ics-share">Partager le fichier</button>':''}</div>`
      :`<p class="empty">${remSet=='mine'?'Ajoute des souhaits avec l’étoile sur les fiches, ou coche tes visites.':'Aucune date pour cette sélection.'}</p>`}
   ${feed?`<h3 class="sh3">S’abonner aux grandes hilloulot</h3><p class="note">Le calendrier des hilloulot les plus connues, mis à jour avec l’appli.</p><div class="links"><a class="btn" href="webcal://${esc(feed)}">iPhone, iPad, Mac</a><a class="btn" href="https://calendar.google.com/calendar/r?cid=${encodeURIComponent('webcal://'+feed)}" target="_blank" rel="noopener">Google Agenda</a></div>`:''}
-  ${inHost?'<p class="note">Dans l’aperçu Claude, les téléchargements sont bloqués : utilise l’appli installée sur ton téléphone.</p>':''}
   <p class="note">Les dates calculées d’après la date civile du décès peuvent varier d’un jour.</p>`;
 }
 
@@ -1558,7 +1680,7 @@ async function drawPass(){
 /* sauvegarde */
 const b64u=u8=>{let s='';for(let i=0;i<u8.length;i+=8192)s+=String.fromCharCode.apply(null,u8.subarray(i,i+8192));return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')};
 const unb64u=t=>{const s=atob(t.replace(/-/g,'+').replace(/_/g,'/')+'==='.slice((t.length+3)%4));const u=new Uint8Array(s.length);for(let i=0;i<s.length;i++)u[i]=s.charCodeAt(i);return u};
-const packData=()=>({app:'tsadikim',v:1,date:key(TODAY),visits:S,trip:TRIP,candles:CANDLES,name:lsGet(NK,'')||''});
+const packData=()=>({app:'tsadikim',v:1,date:key(TODAY),visits:S,trip:TRIP,candles:CANDLES,name:lsGet(NK,'')||'',names:NAMES,quiz:QS()});
 async function packCode(){
   const json=JSON.stringify(packData());
   if(window.CompressionStream){try{const st=new Blob([json]).stream().pipeThrough(new CompressionStream('deflate-raw'));return 'TSK1'+b64u(new Uint8Array(await new Response(st).arrayBuffer()))}catch(e){}}
@@ -1579,6 +1701,8 @@ function mergeData(d){
   if(Array.isArray(d.trip)){for(const id of d.trip)if(typeof id=='string'&&!TRIP.includes(id))TRIP.push(id);saveTrip()}
   if(d.candles&&typeof d.candles=='object'){for(const [id,c] of Object.entries(d.candles))CANDLES[id]=Math.max(CANDLES[id]||0,+c||0);lsSet(CK,CANDLES)}
   if(d.name&&!lsGet(NK,''))lsSet(NK,String(d.name).slice(0,28));
+  if(Array.isArray(d.names)){for(const x of d.names){if(!x||typeof x.n!='string'||!x.n.trim())continue;const it={n:x.n.trim().slice(0,40),p:String(x.p||'').trim().slice(0,40),g:x.g=='f'?'f':'m',k:NCAT.some(c=>c[0]==x.k)?x.k:'refoua',t:+x.t||Date.now()};if(!NAMES.some(y=>y.n==it.n&&y.p==it.p&&y.k==it.k))NAMES.push(it)}saveNames()}
+  if(d.quiz&&typeof d.quiz=='object'){const q=QS();lsSet(QZK,{g:Math.max(q.g,+d.quiz.g||0),best:Math.max(q.best,Math.min(10,+d.quiz.best||0)),perf:Math.max(q.perf,+d.quiz.perf||0)})}
   refresh();announce(before);return n;
 }
 function saveHTML(){
@@ -1587,7 +1711,7 @@ function saveHTML(){
   <div class="tsum"><div><b>${v}</b><span>visite${v>1?'s':''}</span></div><div><b>${no}</b><span>souvenir${no>1?'s':''}</span></div><div><b>${w}</b><span>souhait${w>1?'s':''}</span></div></div>
   <h3 class="sh3">Sauvegarder</h3>
   <div class="links"><button class="btn pri" data-do="bk-copy">Copier mon code</button>${navigator.share?'<button class="btn" data-do="bk-share">Envoyer le code</button>':''}<button class="btn" data-do="bk-file">Télécharger le fichier</button></div>
-  <p class="note">Envoie-toi le code par WhatsApp ou par mail : il contient tes visites, tes souvenirs, tes souhaits, ton voyage et tes bougies.</p>
+  <p class="note">Envoie-toi le code par WhatsApp ou par mail : il contient tes visites, tes souvenirs, tes souhaits, ton voyage, tes bougies et ta liste de noms.</p>
   <h3 class="sh3">Restaurer</h3>
   <textarea id="bk-code" placeholder="Colle ici ton code de sauvegarde" spellcheck="false" autocomplete="off" aria-label="Code de sauvegarde"></textarea>
   <div class="links" style="margin-top:10px"><button class="btn pri" data-do="bk-load">Restaurer</button><label class="btn" for="bk-in">Choisir un fichier</label><input id="bk-in" type="file" accept=".json,.txt,application/json,text/plain" hidden></div>
@@ -1650,6 +1774,461 @@ document.addEventListener('change',e=>{
   else if(e.target.id=='bk-in'){const f=e.target.files&&e.target.files[0];if(!f)return;f.text().then(restore,()=>bkMsg('Lecture du fichier impossible.'));e.target.value=''}
 });
 
+/* ---------- nouveautés 2 : partage, prière, boussole, réglages, hors ligne, quiz ---------- */
+const APP_URL='https://eserraf.github.io/tsadikim/';
+const appURL=()=>siteURL()||APP_URL;
+const NMK='tsadikim.names.v1',QZK='tsadikim.quiz.v1',NUK='tsadikim.nusach.v1',WLK='tsadikim.welcome.v1',OFK='tsadikim.offline.v1';
+let NAMES=lsGet(NMK,[]);if(!Array.isArray(NAMES))NAMES=[];
+const saveNames=()=>lsSet(NMK,NAMES);
+const mod360=x=>((x%360)+360)%360;
+const IC2={
+  gear:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg>',
+  compass:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 5.5 14.6 12 12 18.5 9.4 12Z"/><path d="M12 5.5 14.6 12H9.4Z" fill="currentColor"/></svg>',
+  names:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10a2 2 0 0 1 2 2v15.5l-3-2-3 2-3-2-3 2V5a2 2 0 0 1 2-2Z"/><path d="M9 8h6M9 12h6"/></svg>',
+  quiz:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-.9.8-.9 1.5v.5"/><circle cx="12" cy="16.8" r=".9" fill="currentColor" stroke="none"/></svg>',
+  share:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>',
+  phone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M12 8v6M9.5 11.5 12 14l2.5-2.5"/></svg>',
+  sun:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18h18M7 18a5 5 0 0 1 10 0M12 6v3M5.6 10.4l1.8 1.3M18.4 10.4l-1.8 1.3M9 21h6"/></svg>',
+  ishare:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11M8 7l4-4 4 4"/><path d="M7.5 10.5H6a2 2 0 0 0-2 2V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6.5a2 2 0 0 0-2-2h-1.5"/></svg>',
+  iadd:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.5v7M8.5 12h7"/></svg>',
+  dots:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg>',
+  cloud:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4.5 4.5 0 0 1-.6-9 6 6 0 0 1 11.6 1.6A3.8 3.8 0 0 1 17.5 18"/><path d="M12 11v9M9 17l3 3 3-3"/></svg>',
+  link:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>'
+};
+async function shareLink(title,text,url){
+  if(navigator.share){try{await navigator.share({title,text,url});return}catch(e){if(e&&e.name=='AbortError')return}}
+  try{await navigator.clipboard.writeText(text+' '+url);toast('Lien copié : colle-le dans WhatsApp ou un message')}catch(e){toast('Copie impossible ici : '+url)}
+}
+
+/* recherche tolérante aux transcriptions : Baba Salé = baba sali, Abouhatseira = abuhatzeira, Chimon = shimon */
+const TTL=new Set(['rabbi','rabbenou','rabbenu','rabbeinu','rabeinu','rabbin','rabi','ribbi','rebbe','reb','rav','harav','hacham','hakham','haham','hagaon']);
+function fz(t){
+  return norm(String(t||'').replace(/['’‘ʼ`]/g,'')).replace(/[^a-z0-9]+/g,' ').split(' ').filter(w=>w&&!TTL.has(w)).map(w=>{
+    w=w.replace(/ph/g,'f').replace(/tz|ts/g,'C').replace(/sch|sh|ch|kh|h/g,'').replace(/c(?=[eiy])/g,'s').replace(/ck|c|q/g,'k')
+     .replace(/w/g,'u').replace(/v/g,'b').replace(/j/g,'y').replace(/ou|oo|o/g,'u').replace(/[eiy]/g,'i').replace(/(.)\1+/g,'$1');
+    return w}).filter(Boolean).join(' ');
+}
+const fzWords=q=>fz(q).split(' ').filter(w=>w.length>=2);
+const fzHit=(s,qw)=>qw.length>0&&qw.every(w=>s._f.includes(' '+w));
+const fzAll=(s,qw)=>qw.length>0&&qw.every(w=>(s._f+' ').includes(' '+w+' '));
+const ALIAS=[[/safed/i,'tsfat tzfat tsefat zfat'],[/tib[ée]riade/i,'tveria tiberias'],[/j[ée]rusalem|oliviers|sanh[ée]dri|r[ée]pits|menouhot|chaar[ée] ts[ée]dek/i,'yerouchalayim yerushalayim jerusalem'],[/r[ée]pits/i,'har hamenouhot har hamenuchot givat chaoul'],[/oliviers/i,'har hazeitim'],
+  [/h[ée]bron/i,'hevron'],[/m[ée]ron/i,'miron'],[/segula/i,'petah tikva petach tikva'],[/ponevezh/i,'bnei brak'],[/trumpeldor/i,'tel aviv'],[/bnei brak/i,'bne brak'],[/beer-sheva/i,'beersheba beer sheva'],
+  [/essaouira/i,'mogador'],[/\bf[èe]s\b/i,'fez'],[/marrakech/i,'marrakesh'],[/borgel/i,'tunis'],[/djerba/i,'jerba ghriba'],[/varsovie/i,'warszawa warsaw'],[/vienne/i,'wien'],[/prague/i,'praha'],[/battonnstra/i,'francfort frankfurt']];
+const aliasOf=s=>{const t=(s.p||'')+' '+(s.c||'');return ALIAS.filter(a=>a[0].test(t)).map(a=>a[1]).join(' ')};
+
+/* coucher du soleil, à l'heure du lieu */
+const TZC={'Israël':'Asia/Jerusalem','Cisjordanie':'Asia/Jerusalem','Maroc':'Africa/Casablanca','Tunisie':'Africa/Tunis','Algérie':'Africa/Algiers','Libye':'Africa/Tripoli','Égypte':'Africa/Cairo','Irak':'Asia/Baghdad','Iran':'Asia/Tehran','Turquie':'Europe/Istanbul','Pologne':'Europe/Warsaw','Allemagne':'Europe/Berlin','Tchéquie':'Europe/Prague','France':'Europe/Paris','Ukraine':'Europe/Kiev','Hongrie':'Europe/Budapest','Autriche':'Europe/Vienna','Royaume-Uni':'Europe/London','Russie':'Europe/Moscow','Roumanie':'Europe/Bucharest','Croatie':'Europe/Zagreb','Lituanie':'Europe/Vilnius','Biélorussie':'Europe/Minsk','Pays-Bas':'Europe/Amsterdam','Danemark':'Europe/Copenhagen','Grèce':'Europe/Athens','Slovaquie':'Europe/Bratislava','Lettonie':'Europe/Riga','Macédoine du Nord':'Europe/Skopje','Bulgarie':'Europe/Sofia','Kazakhstan':'Asia/Almaty','Italie':'Europe/Rome'};
+const tzOf=s=>s.c=='États-Unis'?(s.lng>-86?'America/New_York':s.lng>-102?'America/Chicago':s.lng>-114?'America/Denver':'America/Los_Angeles'):TZC[s.c]||null;
+const MYTZ=(()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){return ''}})();
+function sunsetAt(dt,lat,lng){
+  const r=Math.PI/180,n=Math.ceil(Date.UTC(dt.getFullYear(),dt.getMonth(),dt.getDate())/864e5+2440587.5-2451545+.0008);
+  const J=n-lng/360,M=mod360(357.5291+.98560028*J),C=1.9148*Math.sin(M*r)+.02*Math.sin(2*M*r)+.0003*Math.sin(3*M*r);
+  const L=mod360(M+C+180+102.9372),Jt=2451545+J+.0053*Math.sin(M*r)-.0069*Math.sin(2*L*r);
+  const sd=Math.sin(L*r)*Math.sin(23.4397*r),cd=Math.cos(Math.asin(sd));
+  const cw=(Math.sin(-.833*r)-Math.sin(lat*r)*sd)/(Math.cos(lat*r)*cd);
+  if(!(cw>=-1&&cw<=1))return null;
+  return new Date((Jt+Math.acos(cw)/r/360-2440587.5)*864e5);
+}
+function hhmm(d,tz){const o={hour:'2-digit',minute:'2-digit'};try{return new Intl.DateTimeFormat('fr-FR',tz?{...o,timeZone:tz}:o).format(d).replace(':',' h ')}catch(e){return new Intl.DateTimeFormat('fr-FR',o).format(d).replace(':',' h ')}}
+function sunTxt(s,dt){const d=sunsetAt(dt||TODAY,s.lat,s.lng);if(!d)return '';const tz=tzOf(s);return hhmm(d,tz)+(tz?(tz!=MYTZ?' (heure locale)':''):' (heure de ton téléphone)')}
+function sunLine(s){const t=sunTxt(s,TODAY);return t?`<p class="note sunl">${IC2.sun}<span>Coucher du soleil sur place aujourd’hui : vers ${esc(t)}.</span></p>`:''}
+function tripSun(pts){const s=pts[0],t=s&&sunTxt(s,TODAY);return t?`<p class="note sunl">${IC2.sun}<span>Coucher du soleil aujourd’hui à ${esc(s.p)} : vers ${esc(t)}.</span></p>`:''}
+function eveTxt(s,nh){
+  if(!nh)return 'Commence la veille au coucher du soleil.';
+  if(nh.i==0)return 'A commencé hier soir, au coucher du soleil.';
+  const ev=new Date(nh.dt);ev.setDate(ev.getDate()-1);const t=sunTxt(s,ev);
+  return `Commence la veille, ${FDL.format(ev)}, au coucher du soleil${t?', vers '+t:''}.`;
+}
+
+/* ma liste de noms */
+const NCAT=[['refoua','Guérison','לרפואה שלמה'],['zivoug','Mariage','לזיווג הגון'],['zera','Enfants','לזרע של קיימא'],['parnassa','Subsistance','לפרנסה טובה'],['hatslaha','Réussite','להצלחה'],['yeshoua','Délivrance','לישועה'],['iloui','Élévation de l’âme','לעילוי נשמת']];
+const isHe=t=>/[\u0590-\u05FF]/.test(t||'');
+const nameLine=x=>{const he=isHe(x.n)||isHe(x.p),rel=he?(x.g=='f'?'בת':'בן'):(x.g=='f'?'bat':'ben');return x.n+(x.p?' '+rel+' '+x.p:'')};
+let nmFrom=null,nmCat='refoua',nmG='m';
+function namesBlock(){
+  if(!NAMES.length)return `<div class="nmb nme"><b>Ma liste de noms</b><p>Note les personnes pour qui tu veux prier : leurs noms s’afficheront ici, sur chaque tombeau.</p><button class="btn" data-do="nm-edit">${IC2.names}Créer ma liste</button></div>`;
+  const by=NCAT.map(([k,l,h])=>[l,h,NAMES.filter(x=>x.k==k)]).filter(x=>x[2].length);
+  return `<div class="nmb"><div class="nmh"><b>Mes noms à prier</b><button class="go" data-do="nm-edit">Modifier</button></div>${by.map(([l,h,L])=>`<div class="nmg"><div class="nmk"><span>${esc(l)}</span><span class="he" lang="he">${esc(h)}</span></div>${L.map(x=>`<p class="nml" dir="auto">${esc(nameLine(x))}</p>`).join('')}</div>`).join('')}</div>`;
+}
+const nmPLab=()=>nmCat=='iloui'?'Prénom du père ou de la mère, selon ta coutume':'Prénom de sa mère';
+function namesHTML(){
+  return `<p class="lead">Les personnes pour qui tu pries : leurs noms s’affichent dans le Coin prière de chaque tombeau, pour les lire sur place.</p>
+  <label class="l">Pour</label>
+  <div class="nmc">${NCAT.map(([k,l])=>`<button class="chip" data-do="nm-cat" data-v="${k}" aria-pressed="${nmCat==k}">${esc(l)}</button>`).join('')}</div>
+  <label class="l" for="nm-n">Prénom</label><input id="nm-n" class="pin2" dir="auto" maxlength="40" autocomplete="off" spellcheck="false" placeholder="Par exemple : יוסף ou Yossef">
+  <div class="seg nmgs"><button data-do="nm-g" data-v="m" aria-pressed="${nmG=='m'}">Fils de · בן</button><button data-do="nm-g" data-v="f" aria-pressed="${nmG=='f'}">Fille de · בת</button></div>
+  <label class="l" for="nm-p" id="nm-pl">${nmPLab()}</label><input id="nm-p" class="pin2" dir="auto" maxlength="40" autocomplete="off" spellcheck="false">
+  <button class="btn pri wide" data-do="nm-add">Ajouter à ma liste</button>
+  <p class="err" id="nm-err" hidden></p>
+  ${NAMES.length?`<h3 class="sh3">Ma liste · ${NAMES.length}</h3><div class="nmlist">${NAMES.map((x,i)=>`<div class="nmr"><div><b dir="auto">${esc(nameLine(x))}</b><small>${esc((NCAT.find(c=>c[0]==x.k)||[,''])[1])}</small></div><button class="xbtn" data-do="nm-del" data-i="${i}" aria-label="Retirer ${esc(x.n)}">${IC.x}</button></div>`).join('')}</div>`:''}
+  ${nmFrom=='priere'&&openId?`<button class="btn wide" data-sheet="priere">Retour au coin prière</button>`:''}
+  <p class="note">Ta liste reste sur ton téléphone et fait partie de ta sauvegarde.</p>`;
+}
+function addName(){
+  const n=($('#nm-n')?.value||'').trim().slice(0,40),p=($('#nm-p')?.value||'').trim().slice(0,40),er=$('#nm-err');
+  if(!n){if(er){er.textContent='Écris d’abord le prénom.';er.hidden=false}return}
+  if(NAMES.some(x=>x.n==n&&x.p==p&&x.k==nmCat)){if(er){er.textContent='Ce nom est déjà dans ta liste pour cette demande.';er.hidden=false}return}
+  NAMES.push({n,p,g:nmG,k:nmCat,t:Date.now()});saveNames();renderSheet();renderHome();toast('Ajouté à ta liste');
+  setTimeout(()=>$('#nm-n')?.focus({preventScroll:true}),50);
+}
+
+/* Hachkava et El Malé Ra'hamim */
+const nusach=s=>lsGet(NUK,'')||(['europe','amerique'].includes(s.r)?'ak':'sf');
+function memorialHTML(s){
+  if(!PR||!PR.hk||!PR.em)return '';
+  const f=fem(s),k=f?'ak':nusach(s),nm=esc(String(s.he||'').replace(/\s*\([^)]*\)\s*/g,' ').trim());
+  const ps=k=='sf'?PR.hk.m:PR.em[f?'f':'m'];
+  const tx=ps.map(p=>p.startsWith('§')?`<p class="pnote">Certains commencent ici :</p><p>${esc(p.slice(1))}</p>`:`<p>${esc(p).replace('{N}','<b class="pnmx">'+nm+'</b>')}</p>`).join('');
+  return `<h3 class="sh3">Prière pour l’élévation de l’âme</h3>
+  <div class="seg" style="margin-bottom:10px"><button data-do="nus" data-v="sf" aria-pressed="${k=='sf'}"${f?' disabled':''}>Séfarade · Hachkava</button><button data-do="nus" data-v="ak" aria-pressed="${k=='ak'}">Ashkénaze · El Malé Ra’hamim</button></div>
+  ${f?'<p class="note" style="margin:0 0 10px">La Hachkava pour une femme a son propre texte, qui commence par « Échet ‘hayil ». L’appli ne l’a pas encore : prends ton siddour.</p>':''}
+  <div class="pst prm" lang="he" dir="rtl">${tx}</div>
+  <p class="note">${k=='sf'?'Version longue, qu’on dit pour un sage. Suivant le Ari, certains omettent le passage « Menou’ha nekhona… » : suis l’usage de ta communauté. ':''}${esc(PR.src2||'')}</p>`;
+}
+
+/* boussole */
+const JER={lat:31.7781,lng:35.2354};
+let cpT=null,cpH=null,cpOn=false,cpTimer=0,cpOff=null,cpDen=false;
+function bearing(a,b){const r=Math.PI/180,y=Math.sin((b.lng-a.lng)*r)*Math.cos(b.lat*r),x=Math.cos(a.lat*r)*Math.sin(b.lat*r)-Math.sin(a.lat*r)*Math.cos(b.lat*r)*Math.cos((b.lng-a.lng)*r);return mod360(Math.atan2(y,x)/r)}
+const DIRS=['le nord','le nord-est','l’est','le sud-est','le sud','le sud-ouest','l’ouest','le nord-ouest'];
+const dirTxt=b=>DIRS[Math.round(b/45)%8];
+function cpTarget(){const s=cpT&&BY[cpT];return s?{lat:s.lat,lng:s.lng,n:s.n,s}:{...JER,n:'Jérusalem, le mont du Temple',jer:1}}
+function compassHTML(){
+  const t=cpTarget(),site=cpT&&BY[cpT];
+  const opts=`<div class="seg" style="margin-bottom:14px"><button data-do="cp-t" data-v="" aria-pressed="${!!t.jer}">Vers Jérusalem</button>${site?`<button data-do="cp-t" data-v="${esc(cpT)}" aria-pressed="${!t.jer}">${esc(short(site.n))}</button>`:ME?'<button data-do="cp-near">Le tombeau le plus proche</button>':''}</div>`;
+  if(!ME)return `${opts}<p class="lead">${t.jer?'La direction de Jérusalem, pour prier face au Temple, où que tu sois.':'Une flèche qui te guide jusqu’au tombeau, avec la distance.'}</p>
+   <button class="btn pri big" data-do="cp-start"${geoBusy?' disabled':''}>${IC2.compass}${geoBusy?'Recherche de ta position…':'Activer la boussole'}</button>${geoErr?`<p class="err">${esc(geoErr)}</p>`:''}
+   <p class="note">La boussole utilise ta position et l’orientation du téléphone. Rien n’est envoyé.</p>`;
+  const b=bearing(ME,t),d=dist(ME,t),H=cpH||0;
+  return `${opts}<div class="cpw"><div class="cpd" id="cpd" style="transform:rotate(${-H}deg)"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="cpr" cx="100" cy="100" r="94"/>${[...Array(36)].map((_,i)=>`<line class="cpk${i%9?'':' m'}" x1="100" y1="${i%9?10:8}" x2="100" y2="${i%9?18:24}" transform="rotate(${i*10} 100 100)"/>`).join('')}<text class="cpn" x="100" y="42">N</text><text x="160" y="107">E</text><text x="100" y="172">S</text><text x="40" y="107">O</text></svg></div>
+   <div class="cpa" id="cpa" style="transform:rotate(${b-H}deg)"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M100 34 121 112 100 101 79 112Z"/><circle cx="100" cy="100" r="7"/></svg></div></div>
+  <div class="cpi"><b>${esc(t.n)}</b><span>À ${km(d)}, vers ${dirTxt(b)} (${Math.round(b)}°)</span></div>
+  <p class="cpm" id="cpm">${cpOn&&cpH!=null?'':'Tourne-toi jusqu’à ce que la flèche pointe vers le haut de l’écran.'}</p>
+  ${!cpOn?`<button class="btn wide" data-do="cp-start">${IC2.compass}Suivre l’orientation du téléphone</button>`:''}
+  ${t.s&&t.s.a?`<p class="note">${t.s.an?'La position de ce lieu est approximative : la flèche mène vers la ville, pas jusqu’à la tombe.':'La position est celle du cimetière : la flèche mène au cimetière, pas jusqu’à la tombe exacte.'}</p>`:''}
+  <p class="note">Indicatif : éloigne le téléphone des objets métalliques. Si la flèche hésite, dessine un 8 dans l’air avec le téléphone pour le calibrer.</p>`;
+}
+function cpPaint(){
+  if(!ME||sheetK!='boussole')return;const t=cpTarget(),b=bearing(ME,t),H=cpH||0,d=$('#cpd'),a=$('#cpa');
+  if(d)d.style.transform=`rotate(${-H}deg)`;if(a)a.style.transform=`rotate(${b-H}deg)`;
+  const m=$('#cpm');if(m&&cpH!=null){const off=mod360(b-H+180)-180;m.textContent=Math.abs(off)<12?'Tu es face à la bonne direction.':off>0?'Tourne-toi un peu vers la droite.':'Tourne-toi un peu vers la gauche.'}
+}
+function setH(h){
+  const o=(screen.orientation&&screen.orientation.angle)||(typeof window.orientation=='number'?window.orientation:0)||0;h=mod360(h+o);
+  cpH=cpH==null?h:cpH+(mod360(h-cpH+180)-180)*.3;cpPaint();
+}
+function cpStart(){
+  if(cpOn)return;
+  const go=()=>{if(cpOn)return;cpOn=true;let abs=false;
+    const onAbs=e=>{if(e.alpha==null)return;abs=true;setH(360-e.alpha)};
+    const onRel=e=>{if(typeof e.webkitCompassHeading=='number')setH(e.webkitCompassHeading);else if(e.absolute&&e.alpha!=null&&!abs)setH(360-e.alpha)};
+    addEventListener('deviceorientationabsolute',onAbs);addEventListener('deviceorientation',onRel);
+    cpOff=()=>{removeEventListener('deviceorientationabsolute',onAbs);removeEventListener('deviceorientation',onRel)};
+    clearTimeout(cpTimer);cpTimer=setTimeout(()=>{if(cpH==null){const m=$('#cpm');if(m)m.textContent=cpDen?'L’accès à l’orientation a été refusé : le nord est en haut du cadran, et la flèche montre la direction à prendre. Pour l’autoriser, ferme puis rouvre l’appli.':'Ton téléphone ne donne pas son orientation : le nord est en haut du cadran, et la flèche montre la direction à prendre.'}},3500);
+    if(sheetK=='boussole')renderSheet()};
+  try{if(typeof DeviceOrientationEvent!='undefined'&&typeof DeviceOrientationEvent.requestPermission=='function'){DeviceOrientationEvent.requestPermission().then(r=>{cpDen=r=='denied';go()}).catch(()=>go());return}}catch(e){}
+  go();
+}
+function cpStop(){cpOn=false;cpH=null;clearTimeout(cpTimer);if(cpOff){cpOff();cpOff=null}}
+function openCompass(id){cpT=id&&BY[id]?id:null;openSheet('boussole')}
+
+/* réglages : thème et taille du texte */
+const THK='tsadikim.theme.v1',FSK='tsadikim.fs.v1';
+const HTH=document.documentElement.dataset.uth?null:document.documentElement.getAttribute('data-theme');
+function applyPrefs(){const t=lsGet(THK,'auto'),z=+lsGet(FSK,1)||1,de=document.documentElement;
+  if(t=='light'||t=='dark'){de.setAttribute('data-theme',t);de.dataset.uth='1'}
+  else if(de.dataset.uth){delete de.dataset.uth;if(HTH)de.setAttribute('data-theme',HTH);else de.removeAttribute('data-theme')}
+  de.style.setProperty('--uz',String(z))}
+applyPrefs();
+function settingsHTML(){
+  const t=lsGet(THK,'auto'),z=+lsGet(FSK,1)||1;
+  return `<label class="l">Thème</label><div class="seg"><button data-do="th" data-v="auto" aria-pressed="${t=='auto'}">Automatique</button><button data-do="th" data-v="light" aria-pressed="${t=='light'}">Clair</button><button data-do="th" data-v="dark" aria-pressed="${t=='dark'}">Sombre</button></div>
+  <p class="note">« Automatique » suit le réglage de ton téléphone : sombre le soir si ton téléphone l’est.</p>
+  <label class="l" style="margin-top:18px">Taille du texte</label><div class="seg"><button data-do="fs" data-v="1" aria-pressed="${z==1}">Normale</button><button data-do="fs" data-v="1.12" aria-pressed="${z==1.12}">Grande</button><button data-do="fs" data-v="1.25" aria-pressed="${z==1.25}">Très grande</button></div>
+  <div class="setp"><b>Rabbi Chimon bar Yohaï</b><span>Repose à Méron. Sa hilloula, Lag BaOmer, rassemble chaque année des centaines de milliers de personnes.</span></div>
+  <h3 class="sh3">L’appli</h3>
+  <div class="links"><button class="btn" data-sheet="installer">${IC2.phone}Installer l’appli</button><button class="btn" data-do="app-share">${IC2.share}Partager l’appli</button><button class="btn" data-sheet="sauvegarde">${IC.save}Sauvegarde</button><button class="btn" data-do="welcome">Revoir la présentation</button></div>
+  <p class="note">Tsadikim · version 7 · ${fmt(SITES.length)} lieux. Les mises à jour arrivent toutes seules.</p>`;
+}
+
+/* installation guidée */
+const UA=navigator.userAgent||'';
+const isIOS=/iphone|ipad|ipod/i.test(UA)||(navigator.platform=='MacIntel'&&navigator.maxTouchPoints>1);
+const isAndroid=/android/i.test(UA),inApp=/FBAN|FBAV|Instagram|Snapchat|TikTok|Line\//i.test(UA),iosOther=isIOS&&/CriOS|FxiOS|EdgiOS|OPiOS/i.test(UA);
+const ICON='<img src="icons/icon-192.png" alt="" width="40" height="40">';
+function installSteps(){
+  if(standalone)return `<p class="lead">L’appli est déjà installée sur ce téléphone. Ouvre-la toujours depuis son icône.</p>`;
+  if(inHost)return `<p class="lead">Pour l’installer, ouvre l’appli depuis son lien sur ton téléphone : <b>${esc(APP_URL.replace(/^https:\/\//,''))}</b></p>`;
+  if(inApp)return `<p class="lead">Tu es dans le navigateur d’une autre appli (Instagram, Facebook…). Ouvre d’abord le lien dans ${isIOS?'Safari':'Chrome'} : touche ⋯ puis « Ouvrir dans le navigateur ».</p>`;
+  if(isIOS)return `<ol class="steps"><li>${IC2.ishare}<div><b>Touche le bouton Partager</b><span>${iosOther?'Dans la barre d’adresse ou dans le menu ⋯.':'En bas de l’écran de Safari (en haut sur iPad).'}</span></div></li><li>${IC2.iadd}<div><b>Choisis « Sur l’écran d’accueil »</b><span>Fais défiler la liste si tu ne le vois pas tout de suite.</span></div></li><li>${ICON}<div><b>Touche « Ajouter »</b><span>L’icône Tsadikim rejoint tes applis.</span></div></li></ol>${iosOther?'<p class="note">Si l’option n’apparaît pas, ouvre ce lien dans Safari.</p>':''}`;
+  if(deferred)return `<p class="lead">Un geste suffit : l’appli s’ajoute à ton écran d’accueil, comme une vraie appli, et marche même sans réseau.</p><button class="btn pri big" data-do="install-go">${IC2.phone}Installer l’appli</button>`;
+  if(isAndroid)return `<ol class="steps"><li>${IC2.dots}<div><b>Ouvre le menu ⋮</b><span>En haut à droite du navigateur.</span></div></li><li>${IC2.phone}<div><b>« Installer l’application »</b><span>Ou « Ajouter à l’écran d’accueil ».</span></div></li><li>${ICON}<div><b>Confirme</b><span>L’icône Tsadikim rejoint tes applis.</span></div></li></ol>`;
+  return `<p class="lead">Sur ordinateur, dans Chrome ou Edge : clique sur l’icône d’installation à droite de la barre d’adresse. Sur téléphone, ouvre <b>${esc(APP_URL.replace(/^https:\/\//,''))}</b>.</p>`;
+}
+function installHTML(){return installSteps()+`<h3 class="sh3">Partager l’appli</h3><p class="note" style="margin-top:0">Envoie le lien à tes amis : ils l’installent de la même façon. Les mises à jour arrivent toutes seules, sans rien retélécharger.</p><div class="links"><button class="btn pri" data-do="app-share">${IC2.share}Partager le lien</button></div>`}
+let wlI=0;
+function wlSlides(){return [
+  {t:'Bienvenue sur Tsadikim',h:`<p>${fmt(SITES.length||1242)} tombeaux de tsadikim, d’Israël au Maroc et jusqu’à New York, avec leur histoire, leurs hilloulot et leurs chansons.</p>`},
+  {t:'Ton pèlerinage, pas à pas',h:`<ul class="wll"><li>${IC.loc}<span>Trouve les tombeaux autour de toi</span></li><li>${IC.route}<span>Prépare ton voyage et pars avec Waze</span></li><li>${IC.candle}<span>Prie sur place avec les Psaumes</span></li><li>${IC.pass}<span>Coche tes visites, gagne des badges</span></li></ul>`},
+  {t:'Installe l’appli',h:installSteps()}]}
+function paintWelcome(){
+  const S2=wlSlides(),sl=S2[wlI];
+  $('#wlin').innerHTML=`<h2 id="wl-t">${esc(sl.t)}</h2>${sl.h}`;
+  $('#wldots').innerHTML=S2.map((_,i)=>`<i class="${i==wlI?'on':''}"></i>`).join('');
+  $('#wl-next').textContent=wlI==S2.length-1?'C’est parti':'Suivant';$('#wl-skip').hidden=wlI==S2.length-1;
+}
+function showWelcome(){wlI=0;paintWelcome();$('#welcome').hidden=false;setTimeout(()=>$('#wl-next').focus({preventScroll:true}),60)}
+function closeWelcome(){$('#welcome').hidden=true;lsSet(WLK,1)}
+function maybeWelcome(){const h=decodeURIComponent(location.hash.slice(1));if(lsGet(WLK,0)||standalone||inHost||(h&&!TABS.includes(h)))return;showWelcome()}
+$('#wl-next').onclick=()=>{if(wlI<wlSlides().length-1){wlI++;paintWelcome()}else closeWelcome()};
+$('#wl-skip').onclick=closeWelcome;
+$('#welcome').addEventListener('click',e=>{const a=e.target.closest('[data-do=install-go]');if(a){e.stopPropagation();installGo()}});
+async function installGo(){if(!deferred){openSheet('installer');return}deferred.prompt();const c=await deferred.userChoice.catch(()=>null);deferred=null;$('#install').hidden=true;if(c&&c.outcome=='accepted'){toast('Appli installée');if(!$('#welcome').hidden)closeWelcome()}if(sheetK=='installer')renderSheet()}
+
+/* partager mon voyage */
+let RECV=null;
+function tripLink(){const nm=String(lsGet(NK,'')||'').trim();return appURL()+'#v='+tripSites().map(s=>s.id).join(',')+(nm?'&de='+encodeURIComponent(nm):'')}
+function shareTrip(){const pts=tripSites();if(!pts.length)return;const places=[...new Set(pts.map(s=>s.p))];shareLink('Mon voyage Tsadikim',`Mon voyage sur la route des tsadikim : ${pts.length} étape${pts.length>1?'s':''} (${places.slice(0,3).join(', ')}${places.length>3?'…':''}). Ouvre le lien pour l’ajouter à ton appli :`,tripLink())}
+function parseRecv(h){const m=h.match(/^v=([a-z0-9,-]+)(?:&de=(.*))?$/);if(!m)return null;let de='';try{de=decodeURIComponent(m[2]||'').slice(0,40)}catch(e){}const all=[...new Set(m[1].split(',').filter(Boolean))],ids=all.filter(id=>BY[id]);return {ids,de,miss:all.length-ids.length}}
+function recvHTML(){
+  if(RECV&&RECV.done)return `<p class="lead">C’est fait : ce voyage est dans « Mon voyage ».</p><button class="btn pri wide" data-sheet="voyage">${IC.route}Voir mon voyage</button>`;
+  if(!RECV||!RECV.ids.length)return `<p class="lead">Ce lien de voyage est vide ou n’est plus valable.</p>`;
+  const pts=RECV.ids.map(id=>BY[id]),has=tripSites().length;
+  return `<p class="lead">${RECV.de?esc(RECV.de)+' t’a envoyé':'On t’a envoyé'} un voyage de ${pts.length} étape${pts.length>1?'s':''}.</p>
+  <div class="hl">${pts.map((s,i)=>`<div class="row"><span class="num">${i+1}</span><div class="txt" data-act="open" data-id="${esc(s.id)}"><b>${esc(s.n)}</b><small>${esc(place(s))}</small></div><span></span></div>`).join('')}</div>
+  ${RECV.miss?`<p class="note">${RECV.miss} étape${RECV.miss>1?'s n’existent':' n’existe'} plus dans l’appli.</p>`:''}
+  <div class="links" style="margin-top:14px">${has?'<button class="btn pri" data-do="rv-rep">Remplacer mon voyage</button><button class="btn" data-do="rv-add">Ajouter à la suite</button>':'<button class="btn pri" data-do="rv-rep">Ajouter à mon voyage</button>'}</div>
+  ${!standalone&&!inHost?`<p class="note">Installe l’appli pour garder ton voyage sous la main, même sans réseau.</p><div class="links"><button class="btn" data-sheet="installer">${IC2.phone}Installer l’appli</button></div>`:''}`;
+}
+function takeRecv(add){if(!RECV||!RECV.ids.length||RECV.done)return;TRIP_PREV=tripSites().length?TRIP.slice():null;TRIP=add?[...TRIP,...RECV.ids.filter(id=>!TRIP.includes(id))]:RECV.ids.slice();RECV={...RECV,done:true};saveTrip();openSheet('voyage');refresh();toast('Voyage ajouté · '+tripSites().length+' étape'+(tripSites().length>1?'s':''))}
+
+/* image à partager : « Hilloula ce soir » */
+if(typeof CanvasRenderingContext2D!='undefined'&&!CanvasRenderingContext2D.prototype.roundRect)CanvasRenderingContext2D.prototype.roundRect=function(x,y,w,h,r){r=Math.min(+r||0,w/2,h/2);this.moveTo(x+r,y);this.arcTo(x+w,y,x+w,y+h,r);this.arcTo(x+w,y+h,x,y+h,r);this.arcTo(x,y+h,x,y,r);this.arcTo(x,y,x+w,y,r);this.closePath();return this};
+let shURL=null,shBlob=null,shRun=0;
+function shareLab(s){const nh=nextHill(s);return !nh?'Sur la route des tsadikim':nh.i==0?'Hilloula aujourd’hui':nh.i==1?'Hilloula ce soir':'Prochaine hilloula'}
+function renderShare(){
+  const s=BY[openId],b=$('#shbody');if(!s){closeSheet();return}
+  const nh=nextHill(s);
+  b.innerHTML=`<p class="lead">${nh&&nh.i<=1?'Annonce la hilloula à tes proches':'Fais découvrir ce tsadik'} : une image pour ton statut WhatsApp ou tes groupes, avec le lien vers sa fiche.</p>
+  <div class="ppv shv"><p class="note" id="sh-wait">Préparation de l’image…</p><img id="sh-img" alt="Image à partager : ${esc(s.n)}" hidden></div>
+  <div class="links">${canShareFiles()?'<button class="btn pri" data-do="sh-img">Partager l’image</button>':''}<button class="btn${canShareFiles()?'':' pri'}" data-do="sh-link">${IC2.link}Envoyer le lien</button><button class="btn" data-do="sh-save">${IC.save}Enregistrer l’image</button></div>
+  <p class="note">Sur iPhone, tu peux aussi appuyer longuement sur l’image pour l’enregistrer dans Photos.</p>`;
+  drawShare(s);
+}
+async function drawShare(s){
+  const run=++shRun;shBlob=null;
+  try{await Promise.race([Promise.all(['900 80px "Frank Ruhl Libre"','700 40px "Frank Ruhl Libre"','700 40px Figtree','800 40px Figtree','600 30px Figtree'].map(f=>document.fonts.load(f))),new Promise(r=>setTimeout(r,2500))])}catch(e){}
+  let img=null;
+  if(s.ph&&!inHost&&!document.documentElement.classList.contains('nophoto'))img=await new Promise(res=>{const im=new Image();im.crossOrigin='anonymous';im.referrerPolicy='no-referrer';const t=setTimeout(()=>res(null),6000);im.onload=()=>{clearTimeout(t);res(im)};im.onerror=()=>{clearTimeout(t);res(null)};im.src=s.ph.r});
+  if(run!=shRun)return;
+  const W0=1080,H0=1920,cv=document.createElement('canvas');cv.width=W0;cv.height=H0;const c=cv.getContext('2d');
+  const FR='"Frank Ruhl Libre", Georgia, serif',FG='Figtree, system-ui, sans-serif',SKY=900;
+  const g=c.createLinearGradient(0,0,0,SKY);g.addColorStop(0,'#0f2246');g.addColorStop(.5,'#2c4a84');g.addColorStop(.82,'#b97a63');g.addColorStop(1,'#f2c780');c.fillStyle=g;c.fillRect(0,0,W0,SKY);
+  c.fillStyle='rgba(244,236,218,.85)';[[120,70],[300,150],[470,46],[640,120],[860,60],[980,170],[200,260],[800,240],[560,200],[90,330],[1000,330],[700,40]].forEach(([x,y])=>{c.beginPath();c.arc(x,y,2.4,0,7);c.fill()});
+  c.save();c.translate(0,SKY-396);c.scale(.9,.9);
+  const rg=c.createRadialGradient(690,300,10,690,300,190);rg.addColorStop(0,'rgba(245,189,87,.6)');rg.addColorStop(1,'rgba(245,189,87,0)');c.fillStyle=rg;c.beginPath();c.arc(690,300,190,0,7);c.fill();
+  c.fillStyle='#fff3cf';c.beginPath();c.arc(690,300,58,0,7);c.fill();
+  const F=(col,d)=>{c.fillStyle=col;c.fill(new Path2D(d))};
+  F('#c8916d','M0 290C150 262 300 250 420 270S600 300 700 297 900 250 1020 262 1150 286 1200 276V440H0Z');
+  F('#8d5f5b','M0 330C120 306 260 300 360 316S560 336 680 326 860 300 980 318 1130 336 1200 322V440H0Z');
+  F('#4b3341','M0 380C150 366 300 336 470 338S700 372 860 362 1080 342 1200 356V440H0Z');
+  F('#2a2229','M420.5 312a7.5 30 0 1 0 15 0a7.5 30 0 1 0-15 0M514 320a6 22 0 1 0 12 0a6 22 0 1 0-12 0');
+  F('#f4e9d4','M450 313h48v27h-48ZM452 314a22 22 0 0 1 44 0Z');F('#cdb998','M450 313h20v27h-20ZM452 314a22 22 0 0 1 22-22V314Z');
+  F('#271c2b','M0 408C220 392 420 386 620 398S980 418 1200 396V440H0Z');
+  c.restore();
+  c.fillStyle='#f3ead9';c.fillRect(0,SKY,W0,H0-SKY);
+  c.fillStyle='#d9b35f';c.beginPath();c.arc(100,100,30,0,7);c.fill();
+  c.fillStyle='#142a52';c.fill(new Path2D('M100 78c7 8 10 14 10 19.5a10 10 0 0 1-20 0c0-5.5 3-11.5 10-19.5ZM96.5 112h7v9h-7Z'));
+  c.textBaseline='middle';c.fillStyle='#f7efdf';c.font='700 46px '+FR;c.fillText('Tsadikim',148,102);
+  const nh=nextHill(s),lab=shareLab(s);
+  c.textAlign='center';c.font='800 34px '+FG;const lw=c.measureText(lab.toUpperCase()).width+64;
+  c.fillStyle='#f3cf86';c.beginPath();c.roundRect(540-lw/2,200,lw,64,32);c.fill();c.fillStyle='#241a0c';c.fillText(lab.toUpperCase(),540,233);
+  c.direction='rtl';let fs=104;do{c.font='900 '+fs+'px '+FR}while(c.measureText(s.he||'').width>960&&(fs-=6)>=56);c.fillStyle='#fff3cf';c.fillText(fitT(c,s.he||'',960),540,370);c.direction='ltr';
+  c.fillStyle='#f7efdf';c.font='700 60px '+FR;const ln=wrapT(c,s.n,940).slice(0,2);ln.forEach((t,i)=>c.fillText(fitT(c,t,960),540,476+i*70));
+  let y=476+ln.length*70;
+  if(s.t&&s.t!=s.n){c.font='600 34px '+FG;c.fillStyle='rgba(247,239,223,.82)';c.fillText(fitT(c,s.t,940),540,y+10);y+=56}
+  let top=SKY+60;
+  if(img&&img.naturalWidth){
+    const fw=760,fh=Math.round(Math.min(440,fw*img.naturalHeight/img.naturalWidth)),fx=(W0-fw)/2,fy=SKY-170;
+    c.save();c.shadowColor='rgba(40,25,10,.35)';c.shadowBlur=40;c.shadowOffsetY=14;c.fillStyle='#fbf7ef';c.beginPath();c.roundRect(fx-14,fy-14,fw+28,fh+28,30);c.fill();c.restore();
+    c.save();c.beginPath();c.roundRect(fx,fy,fw,fh,20);c.clip();const r=Math.max(fw/img.naturalWidth,fh/img.naturalHeight),iw=img.naturalWidth*r,ih=img.naturalHeight*r;try{c.drawImage(img,fx+(fw-iw)/2,fy+(fh-ih)/2,iw,ih)}catch(e){}c.restore();
+    top=fy+fh+86;
+  }else{
+    const cx=540,cy=SKY+150;const gl=c.createRadialGradient(cx,cy-50,6,cx,cy-50,110);gl.addColorStop(0,'rgba(245,189,87,.55)');gl.addColorStop(1,'rgba(245,189,87,0)');c.fillStyle=gl;c.beginPath();c.arc(cx,cy-50,110,0,7);c.fill();
+    c.fillStyle='#f5bd57';c.fill(new Path2D(`M${cx} ${cy-118}c20 26 30 44 30 60a30 30 0 0 1-60 0c0-16 10-34 30-60Z`));
+    c.fillStyle='#fff3cf';c.fill(new Path2D(`M${cx} ${cy-80}c9 12 14 20 14 28a14 14 0 0 1-28 0c0-8 5-16 14-28Z`));
+    c.fillStyle='#2b221d';c.fillRect(cx-3,cy-34,6,20);c.fillStyle='#fbf7ef';c.strokeStyle='#e2d4bf';c.lineWidth=4;c.beginPath();c.roundRect(cx-44,cy-16,88,180,12);c.fill();c.stroke();
+    top=cy+230;
+  }
+  c.fillStyle='#2b221d';
+  if(nh){
+    c.font='800 62px '+FG;c.fillText(fitT(c,hDate(s)+(s.hn?' · '+s.hn:''),960),540,top);
+    c.direction='rtl';c.font='700 54px '+FR;c.fillStyle='#8c6316';c.fillText(hDateHe(s),540,top+76);c.direction='ltr';
+    const ev=new Date(nh.dt);ev.setDate(ev.getDate()-1);const st=sunTxt(s,ev).replace(/ \(.*\)$/,'');
+    c.fillStyle='#5f5045';c.font='600 37px '+FG;
+    const when=nh.i==0?'Aujourd’hui, '+FDL.format(nh.dt):'Commence '+FDL.format(ev)+' au soir';
+    c.fillText(fitT(c,when,960),540,top+148);
+    if(st&&nh.i>0){c.fillText('au coucher du soleil, vers '+st,540,top+196);top+=48}
+    top+=236;
+  }else if(s.hn){c.font='800 58px '+FG;c.fillText(fitT(c,s.hn,960),540,top);top+=96}
+  c.fillStyle='#2b221d';c.font='700 41px '+FG;c.fillText(fitT(c,place(s),960),540,top);
+  c.fillStyle='#76665a';c.font='600 33px '+FG;
+  wrapT(c,nh&&nh.i<=1?'Allumons une bougie et lisons des Tehilim en son honneur.':'Son histoire, sa hilloula et la route jusqu’à son tombeau :',920).slice(0,2).forEach((t,i)=>{if(top+66+i*44<1690)c.fillText(t,540,top+66+i*44)});
+  c.fillStyle='#142a52';c.beginPath();c.roundRect(140,1730,800,110,55);c.fill();
+  c.fillStyle='#f7efdf';c.font='700 36px '+FG;c.fillText(appURL().replace(/^https:\/\//,'').replace(/\/$/,''),540,1786);
+  cv.toBlob(bl=>{if(run!=shRun||!bl)return;shBlob=bl;if(shURL)URL.revokeObjectURL(shURL);shURL=URL.createObjectURL(bl);const im=$('#sh-img'),w=$('#sh-wait');if(im){im.src=shURL;im.hidden=false}if(w)w.remove()},'image/png');
+}
+
+/* voyage sans réseau : les tuiles du plan passent par la page, que le service worker met en mémoire */
+const OFM='https://tiles.openfreemap.org/';
+let ofmOn=false,ofmPin=false;
+function ofmSetup(){
+  if(ofmOn||inHost||!window.maplibregl||!maplibregl.addProtocol||!('serviceWorker' in navigator)||!navigator.serviceWorker.controller)return;
+  try{maplibregl.addProtocol('ofm',async(p,ac)=>{let u='https://'+p.url.slice(6);if(ofmPin)u+=(u.includes('?')?'&':'?')+'tsk=pin';
+    const r=await fetch(u,{signal:ac&&ac.signal});if(!r.ok)throw new Error('HTTP '+r.status);return {data:p.type=='json'?await r.json():await r.arrayBuffer()}});ofmOn=true}catch(e){}
+}
+const ofmTR=(url,type)=>ofmOn&&type=='Tile'&&typeof url=='string'&&url.startsWith(OFM)?{url:'ofm://'+url.slice(8)}:undefined;
+let offBusy=false;
+const offInfo=()=>lsGet(OFK,null);
+function offlineBlock(){
+  if(inHost)return '';
+  const o=offInfo(),ready=o&&o.ids==TRIP.join(','),n=tripSites().length;
+  return `<h3 class="sh3">Sans réseau</h3>
+  <p class="note" style="margin-top:0">${ready?`Prêt depuis le ${FDY.format(fromKey(o.d))} : les photos et le plan détaillé de tes ${n} étape${n>1?'s':''} restent sur ton téléphone.`:o?'Ton voyage a changé depuis la dernière préparation : mets-le à jour avant de partir.':'Garde les photos et le plan détaillé de tes étapes sur le téléphone, pour les voir sans internet (au Maroc sans forfait, par exemple).'}</p>
+  <div class="links"><button class="btn${ready?'':' pri'}" data-do="t-off"${offBusy?' disabled':''}>${IC2.cloud}${offBusy?'Préparation…':ready?'Mettre à jour':'Préparer pour le hors ligne'}</button>${o&&!offBusy?'<button class="btn" data-do="t-offx">Effacer</button>':''}</div>
+  <div class="offp" id="offp" hidden><i></i></div><p class="note" id="offm" role="status"></p>`;
+}
+const pause=ms=>new Promise(r=>setTimeout(r,ms));
+async function prepareOffline(){
+  if(offBusy)return;const pts=tripSites();if(!pts.length)return;
+  if(navigator.onLine===false){toast('Connecte-toi à internet pour préparer le hors ligne');return}
+  if(!('serviceWorker' in navigator)||!navigator.serviceWorker.controller){toast('Recharge l’appli une fois, puis réessaie');return}
+  offBusy=true;renderSheet();
+  const Z=[14.5,13.5,12.5,10.5],steps=pts.length*Z.length+1;let k=0;
+  const tick=t=>{k++;const pc=Math.min(100,Math.round(k/steps*100)),p=$('#offp'),m=$('#offm');if(p){p.hidden=false;p.firstElementChild.style.width=pc+'%'}if(m&&t)m.textContent=t;planMsg(t?t+' · '+pc+' %':'')};
+  const done=(msg,ok)=>{offBusy=false;ofmPin=false;planMsg('');$('#plmsg').classList.remove('mini');closePlan();openSheet('voyage');renderSheet();if(ok)toast('Ton voyage est prêt hors ligne');const m=$('#offm');if(m)m.textContent=msg};
+  try{
+    try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist().catch(()=>{})}catch(e){}
+    await Promise.all(['lib/maplibre/maplibre-gl.js','lib/maplibre/maplibre-gl.css','prayer.json'].map(u=>fetch(u).catch(()=>{})));
+    const m0=$('#offm');if(m0)m0.textContent='Photos des étapes…';
+    for(const s of pts)if(s.ph)await fetch(s.ph.r,{mode:'cors',credentials:'omit',referrerPolicy:'no-referrer'}).catch(()=>fetch(s.ph.r,{mode:'no-cors',referrerPolicy:'no-referrer'}).catch(()=>{}));
+    try{await loadML();ofmSetup()}catch(e){}
+    if(PM){try{PM.remove()}catch(e){}PM=null;PMok=false}
+    ofmPin=true;hideSheet();$('#plmsg').classList.add('mini');planTrip();tick('Ouverture du plan');
+    const t0=Date.now();while(!(PM&&PMok)&&Date.now()-t0<20000)await pause(250);
+    if(!(PM&&PMok))throw new Error('plan');
+    const idle=ms=>new Promise(r=>{let ok=false;const f=()=>{if(!ok){ok=true;r()}};try{PM.once('idle',f)}catch(e){}setTimeout(f,ms)});
+    for(let i=0;i<pts.length;i++){const s=pts[i];
+      for(const z of Z){if($('#plan').hidden)throw new Error('stop');tick(`Mise en mémoire du plan : étape ${i+1} sur ${pts.length}`);PM.jumpTo({center:[s.lng,s.lat],zoom:z});await idle(9000)}}
+    lsSet(OFK,{ids:TRIP.join(','),d:key(TODAY)});planData();
+    let used='';try{const e=await navigator.storage.estimate();if(e&&e.usage)used=' ('+Math.round(e.usage/1048576)+' Mo en mémoire)'}catch(e){}
+    done('C’est prêt'+used+'. Teste en mode avion avant de partir.',true);
+  }catch(e){done(e&&e.message=='stop'?'Préparation interrompue : relance-la quand tu veux.':'La préparation n’a pas pu aller au bout. Vérifie ta connexion et réessaie.')}
+}
+async function clearOffline(){try{await Promise.all(['tsadikim-img-v1','tsadikim-tiles-v1'].map(k=>caches.delete(k)))}catch(e){}localStorage.removeItem(OFK);renderSheet();toast('Données hors ligne effacées')}
+
+/* quiz « Qui suis-je ? » */
+let QZ=null;
+const QS=()=>{const q=lsGet(QZK,null);return q&&typeof q=='object'?{g:+q.g||0,best:+q.best||0,perf:+q.perf||0}:{g:0,best:0,perf:0}};
+const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const GEN=new Set(['rabbi','rabbenou','rabban','rav','ben','bar','ibn','abou','de','la','le','les','des','du','et','grand','saint','haGadol','hakatan']);
+function maskName(t,s){
+  const toks=[...new Set([...s.n.split(/[\s'’-]+/),...String(s.t||'').split(/[\s'’-]+/)])].filter(w=>w.length>=3&&!GEN.has(w.toLowerCase()));
+  let out=String(t||'');
+  for(const w of toks){try{out=out.replace(new RegExp('(^|[^\\p{L}])'+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?=[^\\p{L}]|$)','giu'),'$1…')}catch(e){}}
+  return out;
+}
+const atP=p=>{const t=String(p||'');if(/^((vieux|ancien|nouveau) )?cimeti[eè]re|^mont |^caveau|^tombeau/i.test(t))return 'au '+t.charAt(0).toLowerCase()+t.slice(1);if(/^r[ée]gion/i.test(t))return 'dans la '+t.charAt(0).toLowerCase()+t.slice(1);return 'à '+t};
+const firstSent=t=>{const m=String(t||'').match(/^.{40,260}?[.!?](\s|$)/);return m?m[0].trim():String(t||'').slice(0,220)};
+function opts4(s,key){
+  const mine=key(s),seen=new Set([mine]),pool=shuf(SITES.filter(x=>x.v&&x.id!=s.id)),out=[];
+  for(const x of [...pool.filter(x=>x.r==s.r),...pool.filter(x=>x.r!=s.r)]){const v=key(x);if(v&&!seen.has(v)){seen.add(v);out.push(v)}if(out.length==3)break}
+  return out.length==3?shuf([mine,...out]):null;
+}
+const nickOK=s=>/^(Le|La|L’|L')\s?\S/.test(s.t||'')&&!s.n.split(/\s+/).filter(w=>w.length>3&&!/^Rabb/i.test(w)).some(w=>(s.t||'').includes(w));
+function makeQ(s){
+  const types=shuf([['who',4],['where',3],...(s.hd?[['when',2]]:[]),...(nickOK(s)?[['nick',2]]:[]),...(s.q?[['quote',1]]:[])].flatMap(([k,w])=>Array(w).fill(k)));
+  for(const k of types){
+    if(k=='who'){const cl=[`Époque : ${s.y||'inconnue'} · Pays : ${s.c}`];if(s.o)cl.push('Œuvre : '+maskName(s.o,s));else if(s.b)cl.push(maskName(firstSent(s.b),s));cl.push(`Je repose ${atP(s.p)}.`);const o=opts4(s,x=>x.n);if(o)return {k,s,cl,o,a:s.n}}
+    if(k=='where'){const o=opts4(s,x=>x.p);if(o)return {k,s,o,a:s.p}}
+    if(k=='when'){const o=opts4(s,x=>x.hd?hDate(x):null);if(o)return {k,s,o,a:hDate(s)}}
+    if(k=='nick'){const o=opts4(s,x=>x.n);if(o)return {k,s,o,a:s.n}}
+    if(k=='quote'){const o=opts4(s,x=>x.n);if(o)return {k,s,o,a:s.n,qt:maskName(s.q,s)}}
+  }
+  return null;
+}
+function newQuiz(){const qs=[];for(const s of shuf(SITES.filter(x=>x.v))){const q=makeQ(s);if(q)qs.push(q);if(qs.length==10)break}QZ={qs,i:0,score:0,pick:null,cl:1,done:false}}
+function quizHTML(){
+  const st=QS();
+  if(!QZ)return `<p class="lead">Dix questions sur les tsadikim, tirées des fiches vérifiées. À faire seul, en famille ou à la table du Chabbat.</p>
+   <div class="tsum"><div><b>${st.g}</b><span>partie${st.g>1?'s':''}</span></div><div><b>${st.best}/10</b><span>record</span></div><div><b>${st.perf}</b><span>sans faute</span></div></div>
+   <button class="btn pri big" data-do="qz-go" style="margin-top:12px">${IC2.quiz}Commencer</button>`;
+  if(QZ.done){const sc=QZ.score;return `<div class="qzend"><b>${sc}<small>/10</small></b><h3>${sc==10?'Sans faute, bravo !':sc>=8?'Excellent !':sc>=5?'Bien joué !':'Continue, les fiches t’attendent !'}</h3><p>Ton record : ${st.best}/10 · ${st.g} partie${st.g>1?'s':''}</p></div>
+   <div class="links"><button class="btn pri" data-do="qz-go">Rejouer</button><button class="btn" data-do="qz-share">${IC2.share}Défier un ami</button></div>`}
+  const q=QZ.qs[QZ.i],ans=QZ.pick!=null,ok=ans&&q.o[QZ.pick]==q.a;
+  const ask=q.k=='who'?'Qui suis-je ?':q.k=='where'?`Où repose ${esc(q.s.n)} ?`:q.k=='when'?`Quelle est la date de la hilloula de ${esc(q.s.n)} ?`:q.k=='nick'?`Qui est surnommé « ${esc(q.s.t)} » ?`:'De qui parle ce récit ?';
+  const body=q.k=='who'?`<ol class="qzcl">${q.cl.slice(0,ans?q.cl.length:QZ.cl).map(c=>`<li>${esc(c)}</li>`).join('')}</ol>${!ans&&QZ.cl<q.cl.length?'<button class="go" data-do="qz-clue">Un autre indice</button>':''}`:q.k=='quote'?`<blockquote class="qzq">${esc(q.qt)}</blockquote>`:'';
+  return `<div class="qzh"><span>Question ${QZ.i+1} sur ${QZ.qs.length}</span><span>${QZ.score} bonne${QZ.score>1?'s':''} réponse${QZ.score>1?'s':''}</span></div><div class="offp"><i style="width:${QZ.i/QZ.qs.length*100}%"></i></div>
+  <h3 class="qzt">${ask}</h3>${body}
+  <div class="qzo">${q.o.map((o,i)=>`<button data-do="qz-a" data-i="${i}"${ans?' disabled':''} class="${ans?(o==q.a?'ok':i==QZ.pick?'ko':''):''}">${esc(o)}</button>`).join('')}</div>
+  ${ans?`<div class="qzr ${ok?'ok':'ko'}"><b>${ok?(q.k=='who'&&QZ.cl==1?'Trouvé dès le premier indice !':'Bonne réponse !'):'Pas tout à fait.'}</b><p>${esc(q.s.n)} repose ${esc(atP(q.s.p))}${q.s.hd?', hilloula le '+esc(hDate(q.s)):''}.</p></div>
+  <div class="links"><button class="btn pri" data-do="qz-next">${QZ.i==QZ.qs.length-1?'Voir mon score':'Question suivante'}</button><button class="btn" data-act="open" data-id="${esc(q.s.id)}">Voir la fiche</button></div>`:''}`;
+}
+function quizAnswer(i){
+  if(!QZ||QZ.pick!=null)return;const q=QZ.qs[QZ.i];QZ.pick=i;if(q.o[i]==q.a)QZ.score++;renderSheet();
+}
+function quizNext(){
+  if(!QZ)return;
+  if(QZ.i<QZ.qs.length-1){QZ.i++;QZ.pick=null;QZ.cl=1;renderSheet();$('#shbox').scrollTop=0;return}
+  const before=snapshotGains(),st=QS();st.g++;st.best=Math.max(st.best,QZ.score);if(QZ.score==10)st.perf++;lsSet(QZK,st);QZ.done=true;renderSheet();renderProg();announce(before);
+}
+
+/* outils de l'accueil */
+function toolsHTML(){
+  const n=TRIP.filter(id=>BY[id]).length,nn=NAMES.length;
+  const T=[['autour',IC.loc,'Autour de moi',ME?'Les plus proches':'Près de toi'],['voyage',IC.route,'Mon voyage',n?n+' étape'+(n>1?'s':''):'Planifie ta route'],['boussole',IC2.compass,'Boussole','Vers Jérusalem'],
+    ['noms',IC2.names,'Mes noms',nn?nn+' nom'+(nn>1?'s':''):'Pour qui je prie'],['quiz',IC2.quiz,'Quiz','Qui suis-je ?'],['passeport',IC.pass,'Passeport','À partager'],
+    ['rappels',IC.bell,'Rappels','Les hilloulot'],standalone||inHost?['sauvegarde',IC.save,'Sauvegarde','Garde tes données']:['installer',IC2.phone,'Installer','Sur ton écran'],['reglages',IC2.gear,'Réglages','Thème et texte']];
+  return `<div class="tools">${T.map(([k,ic,b,s])=>`<button class="tool" data-sheet="${k}">${ic}<b>${b}</b><span>${s}</span></button>`).join('')}</div>`;
+}
+
+/* clics des nouveautés 2 */
+document.addEventListener('click',async e=>{
+  const a=e.target.closest('[data-do]');if(!a||a.closest('#welcome'))return;
+  const k=a.getAttribute('data-do'),id=a.getAttribute('data-id'),v=a.getAttribute('data-v');
+  if(k=='nm-edit'){nmFrom=sheetK;openSheet('noms')}
+  else if(k=='nm-cat'){nmCat=v;document.querySelectorAll('[data-do=nm-cat]').forEach(b=>b.setAttribute('aria-pressed',b.getAttribute('data-v')==v));const l=$('#nm-pl');if(l)l.textContent=nmPLab()}
+  else if(k=='nm-g'){nmG=v;document.querySelectorAll('[data-do=nm-g]').forEach(b=>b.setAttribute('aria-pressed',b.getAttribute('data-v')==v))}
+  else if(k=='nm-add')addName();
+  else if(k=='nm-del'){NAMES.splice(+a.getAttribute('data-i'),1);saveNames();renderSheet();renderHome()}
+  else if(k=='nus'){lsSet(NUK,v);const m=$('#pmem');if(m&&BY[openId])m.innerHTML=memorialHTML(BY[openId])}
+  else if(k=='cp-site')openCompass(id);
+  else if(k=='cp-t'){cpT=v||null;renderSheet()}
+  else if(k=='cp-near'){if(!ME)return;const p=SITES.filter(s=>!s.a).map(s=>({s,d:dist(ME,s)})).sort((x,y)=>x.d-y.d)[0]||nearList(1)[0];if(p){cpT=p.s.id;renderSheet()}}
+  else if(k=='cp-start'){cpStart();if(!ME)locate(()=>{if(sheetK=='boussole')renderSheet()})}
+  else if(k=='th'){lsSet(THK,v);applyPrefs();renderSheet()}
+  else if(k=='fs'){lsSet(FSK,+v);applyPrefs();renderSheet()}
+  else if(k=='app-share')shareLink('Tsadikim','Tsadikim, la carte des tombeaux des tsadikim : fiches, hilloulot, voyages et prières. Gratuit, à installer sur ton téléphone :',APP_URL);
+  else if(k=='welcome'){closeSheet();showWelcome()}
+  else if(k=='install-go')installGo();
+  else if(k=='t-share')shareTrip();
+  else if(k=='rv-rep')takeRecv(false);
+  else if(k=='rv-add')takeRecv(true);
+  else if(k=='sh-img'){const s=BY[openId];if(!shBlob||!s)return;try{const f=new File([shBlob],'tsadikim-'+s.id+'.png',{type:'image/png'});if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:s.n,text:shareLab(s)+' : '+s.n+' '+appURL()+'#'+s.id});return}}catch(err){if(err&&err.name=='AbortError')return}toast('Partage impossible ici')}
+  else if(k=='sh-link'){const s=BY[openId];if(s)shareLink(s.n,`${shareLab(s)} : ${s.n}${nextHill(s)?' · '+hDate(s):''} · ${place(s)}.`,appURL()+'#'+s.id)}
+  else if(k=='sh-save'){const s=BY[openId];if(!shBlob||!s)return;if(inHost){hostSave('tsadikim-'+s.id+'.png',shBlob).then(ok=>{if(ok)toast('Image enregistrée')});return}download('tsadikim-'+s.id+'.png',shBlob,'image/png')}
+  else if(k=='t-off')prepareOffline();
+  else if(k=='t-offx')clearOffline();
+  else if(k=='qz-go'){newQuiz();renderSheet();$('#shbox').scrollTop=0}
+  else if(k=='qz-clue'){if(QZ){QZ.cl++;renderSheet()}}
+  else if(k=='qz-a')quizAnswer(+a.getAttribute('data-i'));
+  else if(k=='qz-next')quizNext();
+  else if(k=='qz-share'){const sc=QZ?QZ.score:0;shareLink('Quiz des tsadikim',`J’ai eu ${sc}/10 au quiz des tsadikim. À toi de jouer :`,appURL()+'#quiz')}
+});
+document.addEventListener('keydown',e=>{
+  if(e.key=='Escape'&&!$('#welcome').hidden){closeWelcome();return}
+  if(e.key=='Enter'&&(e.target.id=='nm-n'||e.target.id=='nm-p')){e.preventDefault();if(e.target.id=='nm-n')$('#nm-p')?.focus();else addName()}});
+
 /* ---------- démarrage ---------- */
 async function getJSON(url,onProg){
   const r=await fetch(url);if(!r.ok)throw new Error(r.status);
@@ -1666,9 +2245,9 @@ function start(hot){
   renderSeg();renderRegions();
   getJSON('tsadikim.json',n=>{const m=$('#loadmsg');if(m)m.textContent='Chargement des lieux… '+Math.round(n/1024)+' Ko'}).then(d=>{
     SITES=d;BY=Object.fromEntries(d.map(s=>[s.id,s]));
-    for(const s of d){XY[s.id]=P([s.lng,s.lat]);s._k=norm([s.n,s.t,s.p,s.c,REG[s.r]].join(' '));s._h=heNorm(s.he)}
+    for(const s of d){XY[s.id]=P([s.lng,s.lat]);s._k=norm([s.n,s.t,s.p,s.c,REG[s.r]].join(' '));s._h=heNorm(s.he);s._f=' '+fz([s.n,s.t,s.p,s.c,aliasOf(s)].join(' '))}
     if(hot.tab)setTab(hot.tab);
-    refresh();route();
+    refresh();route();maybeWelcome();
     if(hot.open&&!openId)openFiche(hot.open,false);
     loadMap();connect();probePhoto();
   }).catch(()=>{$('#home').innerHTML='<p class="empty">Impossible de charger les données. Vérifie ta connexion puis recharge la page.</p>'});
